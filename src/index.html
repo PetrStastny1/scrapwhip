@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#141e36">
+<title>Scrapwhip</title>
+<style>
+@font-face{font-family:Racing;font-weight:700;font-style:normal;src:url(data:font/ttf;base64,@BOLD@) format('truetype');font-display:swap}
+@font-face{font-family:Racing;font-weight:700;font-style:italic;src:url(data:font/ttf;base64,@ITALIC@) format('truetype');font-display:swap}
+@STYLES@
+</style>
+@SDK@
+</head>
+<body>
+<canvas id="screen" aria-label="Scrapwhip" role="img"></canvas>
+<main id="ui"></main>
+<img alt="" hidden id="hero" src="data:image/webp;base64,@ART@">
+<noscript>Scrapwhip requires JavaScript.</noscript>
+<script>
+(function(){
+'use strict';
+const EDITION='@EDITION@';
+@CODE@
+})();
+</script>
+<!-- @LICENSE@ -->
+</body></html>

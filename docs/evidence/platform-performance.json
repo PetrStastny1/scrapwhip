@@ -1,0 +1,106 @@
+{
+  "date": "2026-12-26T06:58:48.041Z",
+  "chromium": "158.0.8127.0",
+  "fixture": "local delivery ZIPs extracted into fresh temporary directory",
+  "tested": {
+    "offline": {
+      "bytes": 976464,
+      "sha256": "4851ea03c08f6ba37cdff333133cc6c49528604a5922fd4af04bb9250955e228"
+    },
+    "html5": {
+      "bytes": 976460,
+      "sha256": "02e53f8b71354f1ece3ce15427e73ec3418d7e1a507237ab79d23c32ba1be2a4"
+    },
+    "crazygames-basic": {
+      "bytes": 976482,
+      "sha256": "06a10dff0ffb6a79e0385f74bd670be73e2dc05f9785f83aebb73bdf864be886"
+    },
+    "poki": {
+      "bytes": 976718,
+      "sha256": "a53ce9c9c8549a1ccda8da8f4160e75c4e7aedb8fdb9fc7a49bc51e68ba609e8"
+    }
+  },
+  "runs": [],
+  "cold": [
+    {
+      "interactiveMs": 2264.4000000000233,
+      "paintMs": 2368,
+      "encodedBodyBytes": 976460,
+      "transferBytes": 976760,
+      "wireBytes": 976652,
+      "mbps": 4,
+      "latencyMs": 80
+    },
+    {
+      "interactiveMs": 2279.70000000007,
+      "paintMs": 2408,
+      "encodedBodyBytes": 976460,
+      "transferBytes": 976760,
+      "wireBytes": 976652,
+      "mbps": 4,
+      "latencyMs": 80
+    },
+    {
+      "interactiveMs": 2217,
+      "paintMs": 2324,
+      "encodedBodyBytes": 976460,
+      "transferBytes": 976760,
+      "wireBytes": 976652,
+      "mbps": 4,
+      "latencyMs": 80
+    }
+  ],
+  "active": [
+    {
+      "w": 907,
+      "h": 510,
+      "dpr": 1,
+      "cpu": 1,
+      "touch": false,
+      "samples": 146,
+      "meanRafHz": 53.75,
+      "p95FrameGapMs": 16.8,
+      "worstGapMs": 183.3,
+      "callbackP95Ms": 4.5,
+      "inputSamples": 12,
+      "inputToNextCallbackP95Ms": 13.9,
+      "heapStart": 3684404,
+      "heapEnd": 4410704
+    },
+    {
+      "w": 390,
+      "h": 844,
+      "dpr": 2,
+      "cpu": 1,
+      "touch": true,
+      "samples": 162,
+      "meanRafHz": 54,
+      "p95FrameGapMs": 16.8,
+      "worstGapMs": 150,
+      "callbackP95Ms": 2.9,
+      "inputSamples": 12,
+      "inputToNextCallbackP95Ms": 10.2,
+      "heapStart": 3346860,
+      "heapEnd": 4664860
+    },
+    {
+      "w": 800,
+      "h": 450,
+      "dpr": 1,
+      "cpu": 4,
+      "touch": false,
+      "samples": 86,
+      "meanRafHz": 26.74,
+      "p95FrameGapMs": 50.1,
+      "worstGapMs": 300,
+      "callbackP95Ms": 27.7,
+      "inputSamples": 12,
+      "inputToNextCallbackP95Ms": 37,
+      "heapStart": 3728652,
+      "heapEnd": 5267968
+    }
+  ],
+  "pageErrors": [],
+  "unapprovedRemoteRequests": [],
+  "limitations": "Local Chromium headless, desktop and touch emulation. SDK mocked or blocked. Hidden/visibility events deliberately simulated. Shared Linux and software renderer; CDP network/CPU throttle not physical devices or live portal. FPS refers to real game requestAnimationFrame callbacks, not display hardware; memory is a short snapshot, not leak proof."
+}

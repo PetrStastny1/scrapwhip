@@ -1,0 +1,28 @@
+{
+  "before": {
+    "x": 100,
+    "y": 500,
+    "rx": 15,
+    "ry": 15,
+    "t": 941.3000000000466,
+    "stroke": "rgba(247, 222, 164, 0.792)"
+  },
+  "expectedBefore": {
+    "x": 100,
+    "y": 500
+  },
+  "moved": {
+    "x": 300,
+    "y": 610,
+    "rx": 15,
+    "ry": 15,
+    "t": 1118.1000000000931,
+    "stroke": "rgba(247, 222, 164, 0.792)"
+  },
+  "expectedAfter": {
+    "x": 300,
+    "y": 610
+  },
+  "pixelErrorBefore": 0,
+  "pixelErrorAfter": 0
+}
