@@ -1,5 +1,5 @@
 <!doctype html>
-<html data-edition="offline" lang="en">
+<html data-edition="html5" lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
@@ -207,7 +207,7 @@ svg.icon{display:inline-block;width:1em;height:1em;flex:none;vertical-align:-.15
 <script>
 (function(){
 'use strict';
-const EDITION='offline';
+const EDITION='html5';
 /* Scrapwhip | deterministic 120 Hz arena simulation. World coordinates are ground-plane pixels. */
 const SW = (() => {
 'use strict';
@@ -1835,13 +1835,33 @@ async function act(k){
   if(SW.upgrade(game,key)){scene.set(game,save.reduce);go('ready')}
  }
 }
+// The pause button accepts deliberate taps/clicks, not the end of a
+// steering gesture or a swipe that started on the button.
+let pausePress=null;
+function pauseMove(e){
+ if(!pausePress||pausePress.id!==e.pointerId)return;
+ if(Math.hypot(e.clientX-pausePress.x,e.clientY-pausePress.y)>12)pausePress.valid=false;
+}
 ui.addEventListener('pointerdown',e=>{
- const k=e.target.closest('button')?.dataset.action;
+ const button=e.target.closest('button'),k=button?.dataset.action;
+ if(k==='pause'&&e.button===0)pausePress={id:e.pointerId,x:e.clientX,y:e.clientY,button,valid:true,up:false};
  if(k==='nitro'){e.preventDefault();act('nitro')}
 });
+addEventListener('pointermove',pauseMove,true);
+addEventListener('pointerup',e=>{
+ if(!pausePress||pausePress.id!==e.pointerId)return;
+ pauseMove(e);
+ const b=pausePress.button.getBoundingClientRect();
+ pausePress.up=e.clientX>=b.left&&e.clientX<=b.right&&e.clientY>=b.top&&e.clientY<=b.bottom;
+},true);
+addEventListener('pointercancel',e=>{if(pausePress?.id===e.pointerId)pausePress=null},true);
 ui.addEventListener('click',e=>{
- const k=e.target.closest('button')?.dataset.action;
+ const button=e.target.closest('button'),k=button?.dataset.action;
  if(k==='nitro'&&e.detail>0)return;
+ if(k==='pause'){
+  const press=pausePress;pausePress=null;
+  if(e.detail>0&&!(press?.button===button&&press.valid&&press.up))return;
+ }
  act(k)
 });
 addEventListener('contextmenu',e=>e.preventDefault());
@@ -1977,9 +1997,19 @@ function sample(){
  }
  pending.fill(null);nitro.fill(false);return inputs
 }
+// Mobile browsers and embedded webviews can lose window focus during a
+// normal touch or browser-chrome interaction while the game stays visible.
+// Such a blur must not enter the manual pause screen or cancel a live drag.
+// Release keyboard/hover input to avoid stuck controls; genuine backgrounding
+// below still clears all input, stops sound, and prompts the player to resume.
+function blurInput(){
+ keys.clear();mouse=null;
+ for(const [id,s] of sticks)if(s.isMouse)sticks.delete(id);
+ for(let i=0;i<pending.length;i++)if(pending[i]?.keyboard)pending[i]=null;
+}
 function lose(){stopped=true;soundState();clearKeys();pause()}
-function back(){stopped=false;soundState()}
-addEventListener('blur',lose);addEventListener('focus',back);
+function back(){if(!document.hidden){stopped=false;soundState()}}
+addEventListener('blur',blurInput);addEventListener('focus',back);
 addEventListener('pagehide',()=>{deposit();lose()});
 addEventListener('pageshow',back);
 document.addEventListener('visibilitychange',()=>{if(document.hidden)lose();else back()});
