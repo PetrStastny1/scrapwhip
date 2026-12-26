@@ -1,0 +1,75 @@
+{
+  "source": "251fda0ab1316b9ffbb76aac2cb7fa9ca543e49786ee2b7db957da299c137a7a",
+  "initialization": "100 earned records restored from separate successful synthetic-pointer campaign run; 12000 test parts, not an earned currency amount.",
+  "bosses": [
+    [
+      "W01-10",
+      1,
+      "o"
+    ],
+    [
+      "W02-10",
+      1,
+      "o"
+    ],
+    [
+      "W03-10",
+      1,
+      "o"
+    ],
+    [
+      "W04-10",
+      1,
+      "o"
+    ],
+    [
+      "W05-10",
+      1,
+      "o"
+    ],
+    [
+      "W06-10",
+      1,
+      "o"
+    ],
+    [
+      "W07-10",
+      1,
+      "o"
+    ],
+    [
+      "W08-10",
+      1,
+      "o"
+    ],
+    [
+      "W09-10",
+      1,
+      "o"
+    ],
+    [
+      "W10-10",
+      1,
+      "o"
+    ]
+  ],
+  "errors": [],
+  "garage": {
+    "before": [
+      "yellowjacket",
+      "iron",
+      "stock"
+    ],
+    "after": [
+      "icebreaker",
+      "heavy",
+      "short"
+    ],
+    "loadedTraining": [
+      "icebreaker",
+      "heavy",
+      "short"
+    ]
+  },
+  "training": "TRAIN"
+}

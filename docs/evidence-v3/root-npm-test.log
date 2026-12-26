@@ -1,0 +1,61 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> scrapwhip@3.0.0 test
+> npm run test:platform && npm run test:core
+
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> scrapwhip@3.0.0 test:platform
+> node --test tests/platform.test.cjs tests/platform-v3.test.cjs
+
+✔ CG Basic no ads at all, correct load and gameplay events, locale, safe master mute (6.189951ms)
+✔ CG Full blocks inputs during ad; error/duplicate/start-after-finish and post-reward cooldown (1.091825ms)
+✔ CG read failure never overwrites existing data, read-before-write, cross-account isolation and UTF8 byte ceiling (6.925573ms)
+✔ GD one preroll only, SDK pause survives promise settling; only reward-complete grants reward (10.52749ms)
+✔ GD SDK standalone unsolicited pause/resume idempotent and no accidental resume by unrelated controls (0.717629ms)
+✔ missing SDK: standalone uses local fallback with no ad calls (7.403586ms)
+✔ loading and gameplay dedupe, init once, desired play deferred to SDK ready (3.979461ms)
+✔ failure or unresolved init never reports successful load and does not lock the game (26.791447ms)
+✔ late script loader init; failure and timeout never adopt later SDK (28.337038ms)
+✔ reward granted strictly on true, error/reject yields no grant; pending ad blocks overlap, stale start ignored (3.63585ms)
+✔ commercial ad never returns a reward; stop occurs before request, no time-based unlock (41.70723ms)
+✔ a stray host SDK loader cannot activate the offline candidate (1.809194ms)
+ℹ tests 12
+ℹ suites 0
+ℹ pass 12
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 399.646341
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> scrapwhip@3.0.0 test:core
+> node tests/physics-v3.cjs && node tests/progression-v3.cjs && node tests/campaign-playthrough.cjs && node tests/pause-lifecycle.cjs
+
+PASS 1,200 stationary target taps generate no kinetic energy or damage
+PASS drive responds in first fixed step; ball is towed, not teleported; stop preserves momentum
+PASS sustained carving and timed countersteer generate a higher-energy arc than towing
+PASS aim assist rotates existing momentum, cannot add kinetic energy
+PASS held directional input (even legacy repeat:true) does not issue automatic attacks
+PASS swept collisions, speed-based damage, non-tunnelling, separation and rebound
+PASS 12 rigs, 8 ball heads, four chains and six permanent upgrade paths reach the simulation
+PASS different vehicle/ball masses and cables yield measurably different dynamics
+PASS new late-wave perk synergies work with mass, twin head and boost
+PASS seeded replay remains identical; daily and duel ignore purchased power; finite state
+PASS 10 physics/input/equipment regression groups
+PASS 100 sequential gates, independent records/stars, five invalid saves/fallbacks, non-destructive v2 migration, idempotent rewards, 12 vehicles, 8 ball heads, 4 chains, 24 permanent upgrades, 1000 repeatable arena pay checks
+{"threeStarCampaign":13350,"allGear":12215,"allUpgrades":16680,"partsRemainingAfterAllGear":1135,"allCosts":{"vehicle":8735,"ball":3030,"chain":450,"part":16680},"gradeDefense":4}
+{"total":101,"won":101,"repeated":101,"stars":269,"min":0.84,"max":16.37,"failed":[]}
+PASS 30 foreground focus cycles, touch preservation, stuck-key cleanup, hidden/page lifecycle, manual pause
+PASS intentional pause tap and accessible click; reject stray, dragged, out-of-bounds, cancelled clicks
+npm notice
+npm notice New major version of npm available! 11.21.3 -> 12.2.3
+npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3
+npm notice To update run: npm install -g npm@12.2.3
+npm notice
+npm notice
+npm notice New major version of npm available! 11.21.3 -> 12.2.3
+npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3
+npm notice To update run: npm install -g npm@12.2.3
+npm notice

@@ -1,0 +1,2606 @@
+{
+  "seed": "24907+17*i",
+  "method": "Same fixed initial map/vehicle per contract; stationary taps nearest objective every 0.30s, deterministic random eight-way keys plus occasional nitro, or constant rotation of steering. All play until game ends.",
+  "total": {
+    "stationary": {
+      "trials": 100,
+      "wins": 0,
+      "worlds": [
+        {
+          "id": 1,
+          "trials": 10,
+          "wins": 0,
+          "stars": 0
+        },
+        {
+          "id": 2,
+          "trials": 10,
+          "wins": 0,
+          "stars": 0
+        },
+        {
+          "id": 3,
+          "trials": 10,
+          "wins": 0,
+          "stars": 0
+        },
+        {
+          "id": 4,
+          "trials": 10,
+          "wins": 0,
+          "stars": 0
+        },
+        {
+          "id": 5,
+          "trials": 10,
+          "wins": 0,
+          "stars": 0
+        },
+        {
+          "id": 6,
+          "trials": 10,
+          "wins": 0,
+          "stars": 0
+        },
+        {
+          "id": 7,
+          "trials": 10,
+          "wins": 0,
+          "stars": 0
+        },
+        {
+          "id": 8,
+          "trials": 10,
+          "wins": 0,
+          "stars": 0
+        },
+        {
+          "id": 9,
+          "trials": 10,
+          "wins": 0,
+          "stars": 0
+        },
+        {
+          "id": 10,
+          "trials": 10,
+          "wins": 0,
+          "stars": 0
+        }
+      ]
+    },
+    "random": {
+      "trials": 800,
+      "wins": 95,
+      "worlds": [
+        {
+          "id": 1,
+          "trials": 80,
+          "wins": 18,
+          "stars": 38
+        },
+        {
+          "id": 2,
+          "trials": 80,
+          "wins": 8,
+          "stars": 10
+        },
+        {
+          "id": 3,
+          "trials": 80,
+          "wins": 17,
+          "stars": 23
+        },
+        {
+          "id": 4,
+          "trials": 80,
+          "wins": 11,
+          "stars": 13
+        },
+        {
+          "id": 5,
+          "trials": 80,
+          "wins": 8,
+          "stars": 9
+        },
+        {
+          "id": 6,
+          "trials": 80,
+          "wins": 7,
+          "stars": 10
+        },
+        {
+          "id": 7,
+          "trials": 80,
+          "wins": 5,
+          "stars": 8
+        },
+        {
+          "id": 8,
+          "trials": 80,
+          "wins": 13,
+          "stars": 15
+        },
+        {
+          "id": 9,
+          "trials": 80,
+          "wins": 1,
+          "stars": 1
+        },
+        {
+          "id": 10,
+          "trials": 80,
+          "wins": 7,
+          "stars": 9
+        }
+      ]
+    },
+    "circle": {
+      "trials": 800,
+      "wins": 25,
+      "worlds": [
+        {
+          "id": 1,
+          "trials": 80,
+          "wins": 6,
+          "stars": 17
+        },
+        {
+          "id": 2,
+          "trials": 80,
+          "wins": 2,
+          "stars": 5
+        },
+        {
+          "id": 3,
+          "trials": 80,
+          "wins": 3,
+          "stars": 6
+        },
+        {
+          "id": 4,
+          "trials": 80,
+          "wins": 2,
+          "stars": 5
+        },
+        {
+          "id": 5,
+          "trials": 80,
+          "wins": 2,
+          "stars": 2
+        },
+        {
+          "id": 6,
+          "trials": 80,
+          "wins": 3,
+          "stars": 3
+        },
+        {
+          "id": 7,
+          "trials": 80,
+          "wins": 1,
+          "stars": 1
+        },
+        {
+          "id": 8,
+          "trials": 80,
+          "wins": 5,
+          "stars": 10
+        },
+        {
+          "id": 9,
+          "trials": 80,
+          "wins": 1,
+          "stars": 1
+        },
+        {
+          "id": 10,
+          "trials": 80,
+          "wins": 0,
+          "stars": 0
+        }
+      ]
+    }
+  },
+  "levels": [
+    {
+      "id": "W01-01",
+      "kind": "stationary",
+      "trials": 1,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 0
+    },
+    {
+      "id": "W01-02",
+      "kind": "stationary",
+      "trials": 1,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 0
+    },
+    {
+      "id": "W01-03",
+      "kind": "stationary",
+      "trials": 1,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 0
+    },
+    {
+      "id": "W01-04",
+      "kind": "stationary",
+      "trials": 1,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 0
+    },
+    {
+      "id": "W01-05",
+      "kind": "stationary",
+      "trials": 1,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 0
+    },
+    {
+      "id": "W01-06",
+      "kind": "stationary",
+      "trials": 1,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 0
+    },
+    {
+      "id": "W01-07",
+      "kind": "stationary",
+      "trials": 1,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 0
+    },
+    {
+      "id": "W01-08",
+      "kind": "stationary",
+      "trials": 1,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 0
+    },
+    {
+      "id": "W01-09",
+      "kind": "stationary",
+      "trials": 1,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 0
+    },
+    {
+      "id": "W01-10",
+      "kind": "stationary",
+      "trials": 1,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 0
+    },
+    {
+      "id": "W02-01",
+      "kind": "stationary",
+      "trials": 1,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 0
+    },
+    {
+      "id": "W02-02",
+      "kind": "stationary",
+      "trials": 1,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 0
+    },
+    {
+      "id": "W02-03",
+      "kind": "stationary",
+      "trials": 1,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 0
+    },
+    {
+      "id": "W02-04",
+      "kind": "stationary",
+      "trials": 1,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 0
+    },
+    {
+      "id": "W02-05",
+      "kind": "stationary",
+      "trials": 1,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 0
+    },
+    {
+      "id": "W02-06",
+      "kind": "stationary",
+      "trials": 1,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 0
+    },
+    {
+      "id": "W02-07",
+      "kind": "stationary",
+      "trials": 1,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 0
+    },
+    {
+      "id": "W02-08",
+      "kind": "stationary",
+      "trials": 1,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 0
+    },
+    {
+      "id": "W02-09",
+      "kind": "stationary",
+      "trials": 1,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 0
+    },
+    {
+      "id": "W02-10",
+      "kind": "stationary",
+      "trials": 1,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 0
+    },
+    {
+      "id": "W03-01",
+      "kind": "stationary",
+      "trials": 1,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 0
+    },
+    {
+      "id": "W03-02",
+      "kind": "stationary",
+      "trials": 1,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 0
+    },
+    {
+      "id": "W03-03",
+      "kind": "stationary",
+      "trials": 1,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 0
+    },
+    {
+      "id": "W03-04",
+      "kind": "stationary",
+      "trials": 1,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 0
+    },
+    {
+      "id": "W03-05",
+      "kind": "stationary",
+      "trials": 1,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 0
+    },
+    {
+      "id": "W03-06",
+      "kind": "stationary",
+      "trials": 1,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 0
+    },
+    {
+      "id": "W03-07",
+      "kind": "stationary",
+      "trials": 1,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 0
+    },
+    {
+      "id": "W03-08",
+      "kind": "stationary",
+      "trials": 1,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 0
+    },
+    {
+      "id": "W03-09",
+      "kind": "stationary",
+      "trials": 1,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 0
+    },
+    {
+      "id": "W03-10",
+      "kind": "stationary",
+      "trials": 1,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 0
+    },
+    {
+      "id": "W04-01",
+      "kind": "stationary",
+      "trials": 1,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 0
+    },
+    {
+      "id": "W04-02",
+      "kind": "stationary",
+      "trials": 1,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 0
+    },
+    {
+      "id": "W04-03",
+      "kind": "stationary",
+      "trials": 1,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 0
+    },
+    {
+      "id": "W04-04",
+      "kind": "stationary",
+      "trials": 1,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 0
+    },
+    {
+      "id": "W04-05",
+      "kind": "stationary",
+      "trials": 1,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 0
+    },
+    {
+      "id": "W04-06",
+      "kind": "stationary",
+      "trials": 1,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 0
+    },
+    {
+      "id": "W04-07",
+      "kind": "stationary",
+      "trials": 1,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 0
+    },
+    {
+      "id": "W04-08",
+      "kind": "stationary",
+      "trials": 1,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 0
+    },
+    {
+      "id": "W04-09",
+      "kind": "stationary",
+      "trials": 1,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 0
+    },
+    {
+      "id": "W04-10",
+      "kind": "stationary",
+      "trials": 1,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 0
+    },
+    {
+      "id": "W05-01",
+      "kind": "stationary",
+      "trials": 1,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 0
+    },
+    {
+      "id": "W05-02",
+      "kind": "stationary",
+      "trials": 1,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 0
+    },
+    {
+      "id": "W05-03",
+      "kind": "stationary",
+      "trials": 1,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 0
+    },
+    {
+      "id": "W05-04",
+      "kind": "stationary",
+      "trials": 1,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 0
+    },
+    {
+      "id": "W05-05",
+      "kind": "stationary",
+      "trials": 1,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 0
+    },
+    {
+      "id": "W05-06",
+      "kind": "stationary",
+      "trials": 1,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 0
+    },
+    {
+      "id": "W05-07",
+      "kind": "stationary",
+      "trials": 1,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 0
+    },
+    {
+      "id": "W05-08",
+      "kind": "stationary",
+      "trials": 1,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 0
+    },
+    {
+      "id": "W05-09",
+      "kind": "stationary",
+      "trials": 1,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 0
+    },
+    {
+      "id": "W05-10",
+      "kind": "stationary",
+      "trials": 1,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 0
+    },
+    {
+      "id": "W06-01",
+      "kind": "stationary",
+      "trials": 1,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 0
+    },
+    {
+      "id": "W06-02",
+      "kind": "stationary",
+      "trials": 1,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 0
+    },
+    {
+      "id": "W06-03",
+      "kind": "stationary",
+      "trials": 1,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 0
+    },
+    {
+      "id": "W06-04",
+      "kind": "stationary",
+      "trials": 1,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 0
+    },
+    {
+      "id": "W06-05",
+      "kind": "stationary",
+      "trials": 1,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 0
+    },
+    {
+      "id": "W06-06",
+      "kind": "stationary",
+      "trials": 1,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 0
+    },
+    {
+      "id": "W06-07",
+      "kind": "stationary",
+      "trials": 1,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 0
+    },
+    {
+      "id": "W06-08",
+      "kind": "stationary",
+      "trials": 1,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 0
+    },
+    {
+      "id": "W06-09",
+      "kind": "stationary",
+      "trials": 1,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 0
+    },
+    {
+      "id": "W06-10",
+      "kind": "stationary",
+      "trials": 1,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 0
+    },
+    {
+      "id": "W07-01",
+      "kind": "stationary",
+      "trials": 1,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 0
+    },
+    {
+      "id": "W07-02",
+      "kind": "stationary",
+      "trials": 1,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 0
+    },
+    {
+      "id": "W07-03",
+      "kind": "stationary",
+      "trials": 1,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 0
+    },
+    {
+      "id": "W07-04",
+      "kind": "stationary",
+      "trials": 1,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 0
+    },
+    {
+      "id": "W07-05",
+      "kind": "stationary",
+      "trials": 1,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 0
+    },
+    {
+      "id": "W07-06",
+      "kind": "stationary",
+      "trials": 1,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 0
+    },
+    {
+      "id": "W07-07",
+      "kind": "stationary",
+      "trials": 1,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 0
+    },
+    {
+      "id": "W07-08",
+      "kind": "stationary",
+      "trials": 1,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 0
+    },
+    {
+      "id": "W07-09",
+      "kind": "stationary",
+      "trials": 1,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 0
+    },
+    {
+      "id": "W07-10",
+      "kind": "stationary",
+      "trials": 1,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 0
+    },
+    {
+      "id": "W08-01",
+      "kind": "stationary",
+      "trials": 1,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 0
+    },
+    {
+      "id": "W08-02",
+      "kind": "stationary",
+      "trials": 1,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 0
+    },
+    {
+      "id": "W08-03",
+      "kind": "stationary",
+      "trials": 1,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 0
+    },
+    {
+      "id": "W08-04",
+      "kind": "stationary",
+      "trials": 1,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 0
+    },
+    {
+      "id": "W08-05",
+      "kind": "stationary",
+      "trials": 1,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 0
+    },
+    {
+      "id": "W08-06",
+      "kind": "stationary",
+      "trials": 1,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 0
+    },
+    {
+      "id": "W08-07",
+      "kind": "stationary",
+      "trials": 1,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 0
+    },
+    {
+      "id": "W08-08",
+      "kind": "stationary",
+      "trials": 1,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 0
+    },
+    {
+      "id": "W08-09",
+      "kind": "stationary",
+      "trials": 1,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 0
+    },
+    {
+      "id": "W08-10",
+      "kind": "stationary",
+      "trials": 1,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 0
+    },
+    {
+      "id": "W09-01",
+      "kind": "stationary",
+      "trials": 1,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 0
+    },
+    {
+      "id": "W09-02",
+      "kind": "stationary",
+      "trials": 1,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 0
+    },
+    {
+      "id": "W09-03",
+      "kind": "stationary",
+      "trials": 1,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 0
+    },
+    {
+      "id": "W09-04",
+      "kind": "stationary",
+      "trials": 1,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 0
+    },
+    {
+      "id": "W09-05",
+      "kind": "stationary",
+      "trials": 1,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 0
+    },
+    {
+      "id": "W09-06",
+      "kind": "stationary",
+      "trials": 1,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 0
+    },
+    {
+      "id": "W09-07",
+      "kind": "stationary",
+      "trials": 1,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 0
+    },
+    {
+      "id": "W09-08",
+      "kind": "stationary",
+      "trials": 1,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 0
+    },
+    {
+      "id": "W09-09",
+      "kind": "stationary",
+      "trials": 1,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 0
+    },
+    {
+      "id": "W09-10",
+      "kind": "stationary",
+      "trials": 1,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 0
+    },
+    {
+      "id": "W10-01",
+      "kind": "stationary",
+      "trials": 1,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 0
+    },
+    {
+      "id": "W10-02",
+      "kind": "stationary",
+      "trials": 1,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 0
+    },
+    {
+      "id": "W10-03",
+      "kind": "stationary",
+      "trials": 1,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 0
+    },
+    {
+      "id": "W10-04",
+      "kind": "stationary",
+      "trials": 1,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 0
+    },
+    {
+      "id": "W10-05",
+      "kind": "stationary",
+      "trials": 1,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 0
+    },
+    {
+      "id": "W10-06",
+      "kind": "stationary",
+      "trials": 1,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 0
+    },
+    {
+      "id": "W10-07",
+      "kind": "stationary",
+      "trials": 1,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 0
+    },
+    {
+      "id": "W10-08",
+      "kind": "stationary",
+      "trials": 1,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 0
+    },
+    {
+      "id": "W10-09",
+      "kind": "stationary",
+      "trials": 1,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 0
+    },
+    {
+      "id": "W10-10",
+      "kind": "stationary",
+      "trials": 1,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 0
+    },
+    {
+      "id": "W01-01",
+      "kind": "random",
+      "trials": 8,
+      "wins": 6,
+      "stars": 18,
+      "maxObjectives": 1
+    },
+    {
+      "id": "W01-02",
+      "kind": "random",
+      "trials": 8,
+      "wins": 1,
+      "stars": 2,
+      "maxObjectives": 3
+    },
+    {
+      "id": "W01-03",
+      "kind": "random",
+      "trials": 8,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 2
+    },
+    {
+      "id": "W01-04",
+      "kind": "random",
+      "trials": 8,
+      "wins": 1,
+      "stars": 2,
+      "maxObjectives": 2
+    },
+    {
+      "id": "W01-05",
+      "kind": "random",
+      "trials": 8,
+      "wins": 1,
+      "stars": 1,
+      "maxObjectives": 3
+    },
+    {
+      "id": "W01-06",
+      "kind": "random",
+      "trials": 8,
+      "wins": 1,
+      "stars": 1,
+      "maxObjectives": 3
+    },
+    {
+      "id": "W01-07",
+      "kind": "random",
+      "trials": 8,
+      "wins": 3,
+      "stars": 6,
+      "maxObjectives": 3
+    },
+    {
+      "id": "W01-08",
+      "kind": "random",
+      "trials": 8,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 0
+    },
+    {
+      "id": "W01-09",
+      "kind": "random",
+      "trials": 8,
+      "wins": 1,
+      "stars": 1,
+      "maxObjectives": 4
+    },
+    {
+      "id": "W01-10",
+      "kind": "random",
+      "trials": 8,
+      "wins": 4,
+      "stars": 7,
+      "maxObjectives": 2
+    },
+    {
+      "id": "W02-01",
+      "kind": "random",
+      "trials": 8,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 2
+    },
+    {
+      "id": "W02-02",
+      "kind": "random",
+      "trials": 8,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 0
+    },
+    {
+      "id": "W02-03",
+      "kind": "random",
+      "trials": 8,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 2
+    },
+    {
+      "id": "W02-04",
+      "kind": "random",
+      "trials": 8,
+      "wins": 3,
+      "stars": 4,
+      "maxObjectives": 3
+    },
+    {
+      "id": "W02-05",
+      "kind": "random",
+      "trials": 8,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 2
+    },
+    {
+      "id": "W02-06",
+      "kind": "random",
+      "trials": 8,
+      "wins": 3,
+      "stars": 3,
+      "maxObjectives": 4
+    },
+    {
+      "id": "W02-07",
+      "kind": "random",
+      "trials": 8,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 1
+    },
+    {
+      "id": "W02-08",
+      "kind": "random",
+      "trials": 8,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 3
+    },
+    {
+      "id": "W02-09",
+      "kind": "random",
+      "trials": 8,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 3
+    },
+    {
+      "id": "W02-10",
+      "kind": "random",
+      "trials": 8,
+      "wins": 2,
+      "stars": 3,
+      "maxObjectives": 3
+    },
+    {
+      "id": "W03-01",
+      "kind": "random",
+      "trials": 8,
+      "wins": 4,
+      "stars": 10,
+      "maxObjectives": 3
+    },
+    {
+      "id": "W03-02",
+      "kind": "random",
+      "trials": 8,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 1
+    },
+    {
+      "id": "W03-03",
+      "kind": "random",
+      "trials": 8,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 2
+    },
+    {
+      "id": "W03-04",
+      "kind": "random",
+      "trials": 8,
+      "wins": 3,
+      "stars": 3,
+      "maxObjectives": 2
+    },
+    {
+      "id": "W03-05",
+      "kind": "random",
+      "trials": 8,
+      "wins": 3,
+      "stars": 3,
+      "maxObjectives": 4
+    },
+    {
+      "id": "W03-06",
+      "kind": "random",
+      "trials": 8,
+      "wins": 1,
+      "stars": 1,
+      "maxObjectives": 4
+    },
+    {
+      "id": "W03-07",
+      "kind": "random",
+      "trials": 8,
+      "wins": 2,
+      "stars": 2,
+      "maxObjectives": 3
+    },
+    {
+      "id": "W03-08",
+      "kind": "random",
+      "trials": 8,
+      "wins": 2,
+      "stars": 2,
+      "maxObjectives": 3
+    },
+    {
+      "id": "W03-09",
+      "kind": "random",
+      "trials": 8,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 2
+    },
+    {
+      "id": "W03-10",
+      "kind": "random",
+      "trials": 8,
+      "wins": 2,
+      "stars": 2,
+      "maxObjectives": 3
+    },
+    {
+      "id": "W04-01",
+      "kind": "random",
+      "trials": 8,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 1
+    },
+    {
+      "id": "W04-02",
+      "kind": "random",
+      "trials": 8,
+      "wins": 1,
+      "stars": 3,
+      "maxObjectives": 3
+    },
+    {
+      "id": "W04-03",
+      "kind": "random",
+      "trials": 8,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 0
+    },
+    {
+      "id": "W04-04",
+      "kind": "random",
+      "trials": 8,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 2
+    },
+    {
+      "id": "W04-05",
+      "kind": "random",
+      "trials": 8,
+      "wins": 1,
+      "stars": 1,
+      "maxObjectives": 3
+    },
+    {
+      "id": "W04-06",
+      "kind": "random",
+      "trials": 8,
+      "wins": 5,
+      "stars": 5,
+      "maxObjectives": 3
+    },
+    {
+      "id": "W04-07",
+      "kind": "random",
+      "trials": 8,
+      "wins": 1,
+      "stars": 1,
+      "maxObjectives": 4
+    },
+    {
+      "id": "W04-08",
+      "kind": "random",
+      "trials": 8,
+      "wins": 2,
+      "stars": 2,
+      "maxObjectives": 3
+    },
+    {
+      "id": "W04-09",
+      "kind": "random",
+      "trials": 8,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 3
+    },
+    {
+      "id": "W04-10",
+      "kind": "random",
+      "trials": 8,
+      "wins": 1,
+      "stars": 1,
+      "maxObjectives": 3
+    },
+    {
+      "id": "W05-01",
+      "kind": "random",
+      "trials": 8,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 2
+    },
+    {
+      "id": "W05-02",
+      "kind": "random",
+      "trials": 8,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 0
+    },
+    {
+      "id": "W05-03",
+      "kind": "random",
+      "trials": 8,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 1
+    },
+    {
+      "id": "W05-04",
+      "kind": "random",
+      "trials": 8,
+      "wins": 2,
+      "stars": 2,
+      "maxObjectives": 3
+    },
+    {
+      "id": "W05-05",
+      "kind": "random",
+      "trials": 8,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 3
+    },
+    {
+      "id": "W05-06",
+      "kind": "random",
+      "trials": 8,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 2
+    },
+    {
+      "id": "W05-07",
+      "kind": "random",
+      "trials": 8,
+      "wins": 2,
+      "stars": 2,
+      "maxObjectives": 3
+    },
+    {
+      "id": "W05-08",
+      "kind": "random",
+      "trials": 8,
+      "wins": 1,
+      "stars": 1,
+      "maxObjectives": 3
+    },
+    {
+      "id": "W05-09",
+      "kind": "random",
+      "trials": 8,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 4
+    },
+    {
+      "id": "W05-10",
+      "kind": "random",
+      "trials": 8,
+      "wins": 3,
+      "stars": 4,
+      "maxObjectives": 3
+    },
+    {
+      "id": "W06-01",
+      "kind": "random",
+      "trials": 8,
+      "wins": 4,
+      "stars": 6,
+      "maxObjectives": 3
+    },
+    {
+      "id": "W06-02",
+      "kind": "random",
+      "trials": 8,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 1
+    },
+    {
+      "id": "W06-03",
+      "kind": "random",
+      "trials": 8,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 0
+    },
+    {
+      "id": "W06-04",
+      "kind": "random",
+      "trials": 8,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 2
+    },
+    {
+      "id": "W06-05",
+      "kind": "random",
+      "trials": 8,
+      "wins": 1,
+      "stars": 1,
+      "maxObjectives": 3
+    },
+    {
+      "id": "W06-06",
+      "kind": "random",
+      "trials": 8,
+      "wins": 1,
+      "stars": 2,
+      "maxObjectives": 4
+    },
+    {
+      "id": "W06-07",
+      "kind": "random",
+      "trials": 8,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 3
+    },
+    {
+      "id": "W06-08",
+      "kind": "random",
+      "trials": 8,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 3
+    },
+    {
+      "id": "W06-09",
+      "kind": "random",
+      "trials": 8,
+      "wins": 1,
+      "stars": 1,
+      "maxObjectives": 4
+    },
+    {
+      "id": "W06-10",
+      "kind": "random",
+      "trials": 8,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 2
+    },
+    {
+      "id": "W07-01",
+      "kind": "random",
+      "trials": 8,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 2
+    },
+    {
+      "id": "W07-02",
+      "kind": "random",
+      "trials": 8,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 2
+    },
+    {
+      "id": "W07-03",
+      "kind": "random",
+      "trials": 8,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 3
+    },
+    {
+      "id": "W07-04",
+      "kind": "random",
+      "trials": 8,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 1
+    },
+    {
+      "id": "W07-05",
+      "kind": "random",
+      "trials": 8,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 3
+    },
+    {
+      "id": "W07-06",
+      "kind": "random",
+      "trials": 8,
+      "wins": 4,
+      "stars": 6,
+      "maxObjectives": 2
+    },
+    {
+      "id": "W07-07",
+      "kind": "random",
+      "trials": 8,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 2
+    },
+    {
+      "id": "W07-08",
+      "kind": "random",
+      "trials": 8,
+      "wins": 1,
+      "stars": 2,
+      "maxObjectives": 3
+    },
+    {
+      "id": "W07-09",
+      "kind": "random",
+      "trials": 8,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 3
+    },
+    {
+      "id": "W07-10",
+      "kind": "random",
+      "trials": 8,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 3
+    },
+    {
+      "id": "W08-01",
+      "kind": "random",
+      "trials": 8,
+      "wins": 2,
+      "stars": 4,
+      "maxObjectives": 3
+    },
+    {
+      "id": "W08-02",
+      "kind": "random",
+      "trials": 8,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 1
+    },
+    {
+      "id": "W08-03",
+      "kind": "random",
+      "trials": 8,
+      "wins": 3,
+      "stars": 3,
+      "maxObjectives": 3
+    },
+    {
+      "id": "W08-04",
+      "kind": "random",
+      "trials": 8,
+      "wins": 1,
+      "stars": 1,
+      "maxObjectives": 3
+    },
+    {
+      "id": "W08-05",
+      "kind": "random",
+      "trials": 8,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 3
+    },
+    {
+      "id": "W08-06",
+      "kind": "random",
+      "trials": 8,
+      "wins": 1,
+      "stars": 1,
+      "maxObjectives": 4
+    },
+    {
+      "id": "W08-07",
+      "kind": "random",
+      "trials": 8,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 1
+    },
+    {
+      "id": "W08-08",
+      "kind": "random",
+      "trials": 8,
+      "wins": 4,
+      "stars": 4,
+      "maxObjectives": 4
+    },
+    {
+      "id": "W08-09",
+      "kind": "random",
+      "trials": 8,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 3
+    },
+    {
+      "id": "W08-10",
+      "kind": "random",
+      "trials": 8,
+      "wins": 2,
+      "stars": 2,
+      "maxObjectives": 3
+    },
+    {
+      "id": "W09-01",
+      "kind": "random",
+      "trials": 8,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 2
+    },
+    {
+      "id": "W09-02",
+      "kind": "random",
+      "trials": 8,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 2
+    },
+    {
+      "id": "W09-03",
+      "kind": "random",
+      "trials": 8,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 2
+    },
+    {
+      "id": "W09-04",
+      "kind": "random",
+      "trials": 8,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 3
+    },
+    {
+      "id": "W09-05",
+      "kind": "random",
+      "trials": 8,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 1
+    },
+    {
+      "id": "W09-06",
+      "kind": "random",
+      "trials": 8,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 2
+    },
+    {
+      "id": "W09-07",
+      "kind": "random",
+      "trials": 8,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 4
+    },
+    {
+      "id": "W09-08",
+      "kind": "random",
+      "trials": 8,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 3
+    },
+    {
+      "id": "W09-09",
+      "kind": "random",
+      "trials": 8,
+      "wins": 1,
+      "stars": 1,
+      "maxObjectives": 5
+    },
+    {
+      "id": "W09-10",
+      "kind": "random",
+      "trials": 8,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 2
+    },
+    {
+      "id": "W10-01",
+      "kind": "random",
+      "trials": 8,
+      "wins": 2,
+      "stars": 4,
+      "maxObjectives": 3
+    },
+    {
+      "id": "W10-02",
+      "kind": "random",
+      "trials": 8,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 3
+    },
+    {
+      "id": "W10-03",
+      "kind": "random",
+      "trials": 8,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 3
+    },
+    {
+      "id": "W10-04",
+      "kind": "random",
+      "trials": 8,
+      "wins": 1,
+      "stars": 1,
+      "maxObjectives": 4
+    },
+    {
+      "id": "W10-05",
+      "kind": "random",
+      "trials": 8,
+      "wins": 2,
+      "stars": 2,
+      "maxObjectives": 4
+    },
+    {
+      "id": "W10-06",
+      "kind": "random",
+      "trials": 8,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 0
+    },
+    {
+      "id": "W10-07",
+      "kind": "random",
+      "trials": 8,
+      "wins": 1,
+      "stars": 1,
+      "maxObjectives": 4
+    },
+    {
+      "id": "W10-08",
+      "kind": "random",
+      "trials": 8,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 3
+    },
+    {
+      "id": "W10-09",
+      "kind": "random",
+      "trials": 8,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 4
+    },
+    {
+      "id": "W10-10",
+      "kind": "random",
+      "trials": 8,
+      "wins": 1,
+      "stars": 1,
+      "maxObjectives": 4
+    },
+    {
+      "id": "W01-01",
+      "kind": "circle",
+      "trials": 8,
+      "wins": 4,
+      "stars": 12,
+      "maxObjectives": 1
+    },
+    {
+      "id": "W01-02",
+      "kind": "circle",
+      "trials": 8,
+      "wins": 1,
+      "stars": 2,
+      "maxObjectives": 3
+    },
+    {
+      "id": "W01-03",
+      "kind": "circle",
+      "trials": 8,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 1
+    },
+    {
+      "id": "W01-04",
+      "kind": "circle",
+      "trials": 8,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 0
+    },
+    {
+      "id": "W01-05",
+      "kind": "circle",
+      "trials": 8,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 2
+    },
+    {
+      "id": "W01-06",
+      "kind": "circle",
+      "trials": 8,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 1
+    },
+    {
+      "id": "W01-07",
+      "kind": "circle",
+      "trials": 8,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 2
+    },
+    {
+      "id": "W01-08",
+      "kind": "circle",
+      "trials": 8,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 0
+    },
+    {
+      "id": "W01-09",
+      "kind": "circle",
+      "trials": 8,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 1
+    },
+    {
+      "id": "W01-10",
+      "kind": "circle",
+      "trials": 8,
+      "wins": 1,
+      "stars": 3,
+      "maxObjectives": 2
+    },
+    {
+      "id": "W02-01",
+      "kind": "circle",
+      "trials": 8,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 0
+    },
+    {
+      "id": "W02-02",
+      "kind": "circle",
+      "trials": 8,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 1
+    },
+    {
+      "id": "W02-03",
+      "kind": "circle",
+      "trials": 8,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 2
+    },
+    {
+      "id": "W02-04",
+      "kind": "circle",
+      "trials": 8,
+      "wins": 1,
+      "stars": 3,
+      "maxObjectives": 3
+    },
+    {
+      "id": "W02-05",
+      "kind": "circle",
+      "trials": 8,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 1
+    },
+    {
+      "id": "W02-06",
+      "kind": "circle",
+      "trials": 8,
+      "wins": 1,
+      "stars": 2,
+      "maxObjectives": 4
+    },
+    {
+      "id": "W02-07",
+      "kind": "circle",
+      "trials": 8,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 1
+    },
+    {
+      "id": "W02-08",
+      "kind": "circle",
+      "trials": 8,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 1
+    },
+    {
+      "id": "W02-09",
+      "kind": "circle",
+      "trials": 8,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 4
+    },
+    {
+      "id": "W02-10",
+      "kind": "circle",
+      "trials": 8,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 2
+    },
+    {
+      "id": "W03-01",
+      "kind": "circle",
+      "trials": 8,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 2
+    },
+    {
+      "id": "W03-02",
+      "kind": "circle",
+      "trials": 8,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 0
+    },
+    {
+      "id": "W03-03",
+      "kind": "circle",
+      "trials": 8,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 1
+    },
+    {
+      "id": "W03-04",
+      "kind": "circle",
+      "trials": 8,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 1
+    },
+    {
+      "id": "W03-05",
+      "kind": "circle",
+      "trials": 8,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 1
+    },
+    {
+      "id": "W03-06",
+      "kind": "circle",
+      "trials": 8,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 1
+    },
+    {
+      "id": "W03-07",
+      "kind": "circle",
+      "trials": 8,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 0
+    },
+    {
+      "id": "W03-08",
+      "kind": "circle",
+      "trials": 8,
+      "wins": 3,
+      "stars": 6,
+      "maxObjectives": 3
+    },
+    {
+      "id": "W03-09",
+      "kind": "circle",
+      "trials": 8,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 1
+    },
+    {
+      "id": "W03-10",
+      "kind": "circle",
+      "trials": 8,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 2
+    },
+    {
+      "id": "W04-01",
+      "kind": "circle",
+      "trials": 8,
+      "wins": 1,
+      "stars": 3,
+      "maxObjectives": 3
+    },
+    {
+      "id": "W04-02",
+      "kind": "circle",
+      "trials": 8,
+      "wins": 1,
+      "stars": 2,
+      "maxObjectives": 3
+    },
+    {
+      "id": "W04-03",
+      "kind": "circle",
+      "trials": 8,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 0
+    },
+    {
+      "id": "W04-04",
+      "kind": "circle",
+      "trials": 8,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 3
+    },
+    {
+      "id": "W04-05",
+      "kind": "circle",
+      "trials": 8,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 2
+    },
+    {
+      "id": "W04-06",
+      "kind": "circle",
+      "trials": 8,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 2
+    },
+    {
+      "id": "W04-07",
+      "kind": "circle",
+      "trials": 8,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 3
+    },
+    {
+      "id": "W04-08",
+      "kind": "circle",
+      "trials": 8,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 1
+    },
+    {
+      "id": "W04-09",
+      "kind": "circle",
+      "trials": 8,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 0
+    },
+    {
+      "id": "W04-10",
+      "kind": "circle",
+      "trials": 8,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 2
+    },
+    {
+      "id": "W05-01",
+      "kind": "circle",
+      "trials": 8,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 1
+    },
+    {
+      "id": "W05-02",
+      "kind": "circle",
+      "trials": 8,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 1
+    },
+    {
+      "id": "W05-03",
+      "kind": "circle",
+      "trials": 8,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 1
+    },
+    {
+      "id": "W05-04",
+      "kind": "circle",
+      "trials": 8,
+      "wins": 1,
+      "stars": 1,
+      "maxObjectives": 3
+    },
+    {
+      "id": "W05-05",
+      "kind": "circle",
+      "trials": 8,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 2
+    },
+    {
+      "id": "W05-06",
+      "kind": "circle",
+      "trials": 8,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 1
+    },
+    {
+      "id": "W05-07",
+      "kind": "circle",
+      "trials": 8,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 1
+    },
+    {
+      "id": "W05-08",
+      "kind": "circle",
+      "trials": 8,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 2
+    },
+    {
+      "id": "W05-09",
+      "kind": "circle",
+      "trials": 8,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 1
+    },
+    {
+      "id": "W05-10",
+      "kind": "circle",
+      "trials": 8,
+      "wins": 1,
+      "stars": 1,
+      "maxObjectives": 3
+    },
+    {
+      "id": "W06-01",
+      "kind": "circle",
+      "trials": 8,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 2
+    },
+    {
+      "id": "W06-02",
+      "kind": "circle",
+      "trials": 8,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 2
+    },
+    {
+      "id": "W06-03",
+      "kind": "circle",
+      "trials": 8,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 0
+    },
+    {
+      "id": "W06-04",
+      "kind": "circle",
+      "trials": 8,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 0
+    },
+    {
+      "id": "W06-05",
+      "kind": "circle",
+      "trials": 8,
+      "wins": 2,
+      "stars": 2,
+      "maxObjectives": 3
+    },
+    {
+      "id": "W06-06",
+      "kind": "circle",
+      "trials": 8,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 2
+    },
+    {
+      "id": "W06-07",
+      "kind": "circle",
+      "trials": 8,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 2
+    },
+    {
+      "id": "W06-08",
+      "kind": "circle",
+      "trials": 8,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 2
+    },
+    {
+      "id": "W06-09",
+      "kind": "circle",
+      "trials": 8,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 1
+    },
+    {
+      "id": "W06-10",
+      "kind": "circle",
+      "trials": 8,
+      "wins": 1,
+      "stars": 1,
+      "maxObjectives": 3
+    },
+    {
+      "id": "W07-01",
+      "kind": "circle",
+      "trials": 8,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 1
+    },
+    {
+      "id": "W07-02",
+      "kind": "circle",
+      "trials": 8,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 0
+    },
+    {
+      "id": "W07-03",
+      "kind": "circle",
+      "trials": 8,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 1
+    },
+    {
+      "id": "W07-04",
+      "kind": "circle",
+      "trials": 8,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 0
+    },
+    {
+      "id": "W07-05",
+      "kind": "circle",
+      "trials": 8,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 1
+    },
+    {
+      "id": "W07-06",
+      "kind": "circle",
+      "trials": 8,
+      "wins": 1,
+      "stars": 1,
+      "maxObjectives": 2
+    },
+    {
+      "id": "W07-07",
+      "kind": "circle",
+      "trials": 8,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 1
+    },
+    {
+      "id": "W07-08",
+      "kind": "circle",
+      "trials": 8,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 1
+    },
+    {
+      "id": "W07-09",
+      "kind": "circle",
+      "trials": 8,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 2
+    },
+    {
+      "id": "W07-10",
+      "kind": "circle",
+      "trials": 8,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 1
+    },
+    {
+      "id": "W08-01",
+      "kind": "circle",
+      "trials": 8,
+      "wins": 1,
+      "stars": 3,
+      "maxObjectives": 3
+    },
+    {
+      "id": "W08-02",
+      "kind": "circle",
+      "trials": 8,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 0
+    },
+    {
+      "id": "W08-03",
+      "kind": "circle",
+      "trials": 8,
+      "wins": 1,
+      "stars": 2,
+      "maxObjectives": 3
+    },
+    {
+      "id": "W08-04",
+      "kind": "circle",
+      "trials": 8,
+      "wins": 1,
+      "stars": 2,
+      "maxObjectives": 3
+    },
+    {
+      "id": "W08-05",
+      "kind": "circle",
+      "trials": 8,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 1
+    },
+    {
+      "id": "W08-06",
+      "kind": "circle",
+      "trials": 8,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 1
+    },
+    {
+      "id": "W08-07",
+      "kind": "circle",
+      "trials": 8,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 1
+    },
+    {
+      "id": "W08-08",
+      "kind": "circle",
+      "trials": 8,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 3
+    },
+    {
+      "id": "W08-09",
+      "kind": "circle",
+      "trials": 8,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 3
+    },
+    {
+      "id": "W08-10",
+      "kind": "circle",
+      "trials": 8,
+      "wins": 2,
+      "stars": 3,
+      "maxObjectives": 3
+    },
+    {
+      "id": "W09-01",
+      "kind": "circle",
+      "trials": 8,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 1
+    },
+    {
+      "id": "W09-02",
+      "kind": "circle",
+      "trials": 8,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 1
+    },
+    {
+      "id": "W09-03",
+      "kind": "circle",
+      "trials": 8,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 2
+    },
+    {
+      "id": "W09-04",
+      "kind": "circle",
+      "trials": 8,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 1
+    },
+    {
+      "id": "W09-05",
+      "kind": "circle",
+      "trials": 8,
+      "wins": 1,
+      "stars": 1,
+      "maxObjectives": 3
+    },
+    {
+      "id": "W09-06",
+      "kind": "circle",
+      "trials": 8,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 1
+    },
+    {
+      "id": "W09-07",
+      "kind": "circle",
+      "trials": 8,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 2
+    },
+    {
+      "id": "W09-08",
+      "kind": "circle",
+      "trials": 8,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 1
+    },
+    {
+      "id": "W09-09",
+      "kind": "circle",
+      "trials": 8,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 2
+    },
+    {
+      "id": "W09-10",
+      "kind": "circle",
+      "trials": 8,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 0
+    },
+    {
+      "id": "W10-01",
+      "kind": "circle",
+      "trials": 8,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 2
+    },
+    {
+      "id": "W10-02",
+      "kind": "circle",
+      "trials": 8,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 1
+    },
+    {
+      "id": "W10-03",
+      "kind": "circle",
+      "trials": 8,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 1
+    },
+    {
+      "id": "W10-04",
+      "kind": "circle",
+      "trials": 8,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 2
+    },
+    {
+      "id": "W10-05",
+      "kind": "circle",
+      "trials": 8,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 1
+    },
+    {
+      "id": "W10-06",
+      "kind": "circle",
+      "trials": 8,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 0
+    },
+    {
+      "id": "W10-07",
+      "kind": "circle",
+      "trials": 8,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 1
+    },
+    {
+      "id": "W10-08",
+      "kind": "circle",
+      "trials": 8,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 1
+    },
+    {
+      "id": "W10-09",
+      "kind": "circle",
+      "trials": 8,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 1
+    },
+    {
+      "id": "W10-10",
+      "kind": "circle",
+      "trials": 8,
+      "wins": 0,
+      "stars": 0,
+      "maxObjectives": 2
+    }
+  ]
+}

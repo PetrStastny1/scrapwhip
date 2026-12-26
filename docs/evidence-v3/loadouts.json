@@ -1,0 +1,3078 @@
+{
+  "seed": 31337,
+  "stepsPerLoadout": 840,
+  "runs": [
+    {
+      "vehicle": "yellowjacket",
+      "ball": "iron",
+      "chain": "stock",
+      "peak": 712.82,
+      "maximumObservedReach": 132,
+      "hits": 2
+    },
+    {
+      "vehicle": "yellowjacket",
+      "ball": "iron",
+      "chain": "short",
+      "peak": 646.09,
+      "maximumObservedReach": 108.24,
+      "hits": 2
+    },
+    {
+      "vehicle": "yellowjacket",
+      "ball": "iron",
+      "chain": "long",
+      "peak": 720.27,
+      "maximumObservedReach": 155.76,
+      "hits": 3
+    },
+    {
+      "vehicle": "yellowjacket",
+      "ball": "iron",
+      "chain": "elastic",
+      "peak": 712.89,
+      "maximumObservedReach": 145.48,
+      "hits": 3
+    },
+    {
+      "vehicle": "yellowjacket",
+      "ball": "heavy",
+      "chain": "stock",
+      "peak": 712.82,
+      "maximumObservedReach": 132,
+      "hits": 2
+    },
+    {
+      "vehicle": "yellowjacket",
+      "ball": "heavy",
+      "chain": "short",
+      "peak": 620.93,
+      "maximumObservedReach": 108.24,
+      "hits": 2
+    },
+    {
+      "vehicle": "yellowjacket",
+      "ball": "heavy",
+      "chain": "long",
+      "peak": 720.27,
+      "maximumObservedReach": 155.76,
+      "hits": 3
+    },
+    {
+      "vehicle": "yellowjacket",
+      "ball": "heavy",
+      "chain": "elastic",
+      "peak": 708.14,
+      "maximumObservedReach": 145.48,
+      "hits": 2
+    },
+    {
+      "vehicle": "yellowjacket",
+      "ball": "spike",
+      "chain": "stock",
+      "peak": 712.66,
+      "maximumObservedReach": 132,
+      "hits": 2
+    },
+    {
+      "vehicle": "yellowjacket",
+      "ball": "spike",
+      "chain": "short",
+      "peak": 646.61,
+      "maximumObservedReach": 108.24,
+      "hits": 2
+    },
+    {
+      "vehicle": "yellowjacket",
+      "ball": "spike",
+      "chain": "long",
+      "peak": 719.83,
+      "maximumObservedReach": 155.76,
+      "hits": 2
+    },
+    {
+      "vehicle": "yellowjacket",
+      "ball": "spike",
+      "chain": "elastic",
+      "peak": 711.21,
+      "maximumObservedReach": 145.48,
+      "hits": 3
+    },
+    {
+      "vehicle": "yellowjacket",
+      "ball": "arc",
+      "chain": "stock",
+      "peak": 712.65,
+      "maximumObservedReach": 132,
+      "hits": 2
+    },
+    {
+      "vehicle": "yellowjacket",
+      "ball": "arc",
+      "chain": "short",
+      "peak": 649.98,
+      "maximumObservedReach": 108.24,
+      "hits": 2
+    },
+    {
+      "vehicle": "yellowjacket",
+      "ball": "arc",
+      "chain": "long",
+      "peak": 720.26,
+      "maximumObservedReach": 155.76,
+      "hits": 3
+    },
+    {
+      "vehicle": "yellowjacket",
+      "ball": "arc",
+      "chain": "elastic",
+      "peak": 711.25,
+      "maximumObservedReach": 145.48,
+      "hits": 2
+    },
+    {
+      "vehicle": "yellowjacket",
+      "ball": "blast",
+      "chain": "stock",
+      "peak": 703.01,
+      "maximumObservedReach": 132,
+      "hits": 2
+    },
+    {
+      "vehicle": "yellowjacket",
+      "ball": "blast",
+      "chain": "short",
+      "peak": 630,
+      "maximumObservedReach": 108.24,
+      "hits": 2
+    },
+    {
+      "vehicle": "yellowjacket",
+      "ball": "blast",
+      "chain": "long",
+      "peak": 720.5,
+      "maximumObservedReach": 155.76,
+      "hits": 2
+    },
+    {
+      "vehicle": "yellowjacket",
+      "ball": "blast",
+      "chain": "elastic",
+      "peak": 711.44,
+      "maximumObservedReach": 145.48,
+      "hits": 2
+    },
+    {
+      "vehicle": "yellowjacket",
+      "ball": "twin",
+      "chain": "stock",
+      "peak": 725.7,
+      "maximumObservedReach": 132,
+      "hits": 2
+    },
+    {
+      "vehicle": "yellowjacket",
+      "ball": "twin",
+      "chain": "short",
+      "peak": 723.42,
+      "maximumObservedReach": 108.24,
+      "hits": 2
+    },
+    {
+      "vehicle": "yellowjacket",
+      "ball": "twin",
+      "chain": "long",
+      "peak": 720.81,
+      "maximumObservedReach": 155.76,
+      "hits": 2
+    },
+    {
+      "vehicle": "yellowjacket",
+      "ball": "twin",
+      "chain": "elastic",
+      "peak": 715.97,
+      "maximumObservedReach": 145.48,
+      "hits": 3
+    },
+    {
+      "vehicle": "yellowjacket",
+      "ball": "magnet",
+      "chain": "stock",
+      "peak": 712.78,
+      "maximumObservedReach": 132,
+      "hits": 2
+    },
+    {
+      "vehicle": "yellowjacket",
+      "ball": "magnet",
+      "chain": "short",
+      "peak": 648.16,
+      "maximumObservedReach": 108.24,
+      "hits": 2
+    },
+    {
+      "vehicle": "yellowjacket",
+      "ball": "magnet",
+      "chain": "long",
+      "peak": 720.14,
+      "maximumObservedReach": 155.76,
+      "hits": 2
+    },
+    {
+      "vehicle": "yellowjacket",
+      "ball": "magnet",
+      "chain": "elastic",
+      "peak": 711.21,
+      "maximumObservedReach": 145.48,
+      "hits": 2
+    },
+    {
+      "vehicle": "yellowjacket",
+      "ball": "yo-yo",
+      "chain": "stock",
+      "peak": 433.2,
+      "maximumObservedReach": 128.04,
+      "hits": 1
+    },
+    {
+      "vehicle": "yellowjacket",
+      "ball": "yo-yo",
+      "chain": "short",
+      "peak": 488.42,
+      "maximumObservedReach": 104.99,
+      "hits": 1
+    },
+    {
+      "vehicle": "yellowjacket",
+      "ball": "yo-yo",
+      "chain": "long",
+      "peak": 404.6,
+      "maximumObservedReach": 151.09,
+      "hits": 1
+    },
+    {
+      "vehicle": "yellowjacket",
+      "ball": "yo-yo",
+      "chain": "elastic",
+      "peak": 503.09,
+      "maximumObservedReach": 141.11,
+      "hits": 1
+    },
+    {
+      "vehicle": "icebreaker",
+      "ball": "iron",
+      "chain": "stock",
+      "peak": 716.34,
+      "maximumObservedReach": 132,
+      "hits": 2
+    },
+    {
+      "vehicle": "icebreaker",
+      "ball": "iron",
+      "chain": "short",
+      "peak": 721.26,
+      "maximumObservedReach": 108.24,
+      "hits": 3
+    },
+    {
+      "vehicle": "icebreaker",
+      "ball": "iron",
+      "chain": "long",
+      "peak": 718.42,
+      "maximumObservedReach": 155.76,
+      "hits": 2
+    },
+    {
+      "vehicle": "icebreaker",
+      "ball": "iron",
+      "chain": "elastic",
+      "peak": 651.8,
+      "maximumObservedReach": 145.48,
+      "hits": 2
+    },
+    {
+      "vehicle": "icebreaker",
+      "ball": "heavy",
+      "chain": "stock",
+      "peak": 716.99,
+      "maximumObservedReach": 132,
+      "hits": 2
+    },
+    {
+      "vehicle": "icebreaker",
+      "ball": "heavy",
+      "chain": "short",
+      "peak": 724.56,
+      "maximumObservedReach": 108.24,
+      "hits": 3
+    },
+    {
+      "vehicle": "icebreaker",
+      "ball": "heavy",
+      "chain": "long",
+      "peak": 717.96,
+      "maximumObservedReach": 155.76,
+      "hits": 2
+    },
+    {
+      "vehicle": "icebreaker",
+      "ball": "heavy",
+      "chain": "elastic",
+      "peak": 630.35,
+      "maximumObservedReach": 145.48,
+      "hits": 2
+    },
+    {
+      "vehicle": "icebreaker",
+      "ball": "spike",
+      "chain": "stock",
+      "peak": 716.5,
+      "maximumObservedReach": 132,
+      "hits": 2
+    },
+    {
+      "vehicle": "icebreaker",
+      "ball": "spike",
+      "chain": "short",
+      "peak": 723.3,
+      "maximumObservedReach": 108.24,
+      "hits": 3
+    },
+    {
+      "vehicle": "icebreaker",
+      "ball": "spike",
+      "chain": "long",
+      "peak": 718.23,
+      "maximumObservedReach": 155.76,
+      "hits": 2
+    },
+    {
+      "vehicle": "icebreaker",
+      "ball": "spike",
+      "chain": "elastic",
+      "peak": 664.24,
+      "maximumObservedReach": 145.48,
+      "hits": 2
+    },
+    {
+      "vehicle": "icebreaker",
+      "ball": "arc",
+      "chain": "stock",
+      "peak": 716.27,
+      "maximumObservedReach": 132,
+      "hits": 2
+    },
+    {
+      "vehicle": "icebreaker",
+      "ball": "arc",
+      "chain": "short",
+      "peak": 721.54,
+      "maximumObservedReach": 108.24,
+      "hits": 3
+    },
+    {
+      "vehicle": "icebreaker",
+      "ball": "arc",
+      "chain": "long",
+      "peak": 718.59,
+      "maximumObservedReach": 155.76,
+      "hits": 2
+    },
+    {
+      "vehicle": "icebreaker",
+      "ball": "arc",
+      "chain": "elastic",
+      "peak": 679.73,
+      "maximumObservedReach": 145.48,
+      "hits": 2
+    },
+    {
+      "vehicle": "icebreaker",
+      "ball": "blast",
+      "chain": "stock",
+      "peak": 720.3,
+      "maximumObservedReach": 132,
+      "hits": 2
+    },
+    {
+      "vehicle": "icebreaker",
+      "ball": "blast",
+      "chain": "short",
+      "peak": 723.9,
+      "maximumObservedReach": 108.24,
+      "hits": 2
+    },
+    {
+      "vehicle": "icebreaker",
+      "ball": "blast",
+      "chain": "long",
+      "peak": 718.21,
+      "maximumObservedReach": 155.76,
+      "hits": 2
+    },
+    {
+      "vehicle": "icebreaker",
+      "ball": "blast",
+      "chain": "elastic",
+      "peak": 637.04,
+      "maximumObservedReach": 145.48,
+      "hits": 2
+    },
+    {
+      "vehicle": "icebreaker",
+      "ball": "twin",
+      "chain": "stock",
+      "peak": 721.82,
+      "maximumObservedReach": 132,
+      "hits": 2
+    },
+    {
+      "vehicle": "icebreaker",
+      "ball": "twin",
+      "chain": "short",
+      "peak": 726.98,
+      "maximumObservedReach": 108.24,
+      "hits": 2
+    },
+    {
+      "vehicle": "icebreaker",
+      "ball": "twin",
+      "chain": "long",
+      "peak": 719.32,
+      "maximumObservedReach": 155.76,
+      "hits": 2
+    },
+    {
+      "vehicle": "icebreaker",
+      "ball": "twin",
+      "chain": "elastic",
+      "peak": 749.94,
+      "maximumObservedReach": 145.48,
+      "hits": 2
+    },
+    {
+      "vehicle": "icebreaker",
+      "ball": "magnet",
+      "chain": "stock",
+      "peak": 716.39,
+      "maximumObservedReach": 132,
+      "hits": 2
+    },
+    {
+      "vehicle": "icebreaker",
+      "ball": "magnet",
+      "chain": "short",
+      "peak": 721.15,
+      "maximumObservedReach": 108.24,
+      "hits": 3
+    },
+    {
+      "vehicle": "icebreaker",
+      "ball": "magnet",
+      "chain": "long",
+      "peak": 718.4,
+      "maximumObservedReach": 155.76,
+      "hits": 2
+    },
+    {
+      "vehicle": "icebreaker",
+      "ball": "magnet",
+      "chain": "elastic",
+      "peak": 664.4,
+      "maximumObservedReach": 145.48,
+      "hits": 2
+    },
+    {
+      "vehicle": "icebreaker",
+      "ball": "yo-yo",
+      "chain": "stock",
+      "peak": 613.51,
+      "maximumObservedReach": 128.04,
+      "hits": 2
+    },
+    {
+      "vehicle": "icebreaker",
+      "ball": "yo-yo",
+      "chain": "short",
+      "peak": 603.13,
+      "maximumObservedReach": 104.99,
+      "hits": 2
+    },
+    {
+      "vehicle": "icebreaker",
+      "ball": "yo-yo",
+      "chain": "long",
+      "peak": 512.23,
+      "maximumObservedReach": 151.09,
+      "hits": 2
+    },
+    {
+      "vehicle": "icebreaker",
+      "ball": "yo-yo",
+      "chain": "elastic",
+      "peak": 495.48,
+      "maximumObservedReach": 141.11,
+      "hits": 3
+    },
+    {
+      "vehicle": "firecracker",
+      "ball": "iron",
+      "chain": "stock",
+      "peak": 724.53,
+      "maximumObservedReach": 132,
+      "hits": 2
+    },
+    {
+      "vehicle": "firecracker",
+      "ball": "iron",
+      "chain": "short",
+      "peak": 726.26,
+      "maximumObservedReach": 108.24,
+      "hits": 2
+    },
+    {
+      "vehicle": "firecracker",
+      "ball": "iron",
+      "chain": "long",
+      "peak": 746.87,
+      "maximumObservedReach": 155.76,
+      "hits": 2
+    },
+    {
+      "vehicle": "firecracker",
+      "ball": "iron",
+      "chain": "elastic",
+      "peak": 690.51,
+      "maximumObservedReach": 145.48,
+      "hits": 2
+    },
+    {
+      "vehicle": "firecracker",
+      "ball": "heavy",
+      "chain": "stock",
+      "peak": 712.92,
+      "maximumObservedReach": 132,
+      "hits": 2
+    },
+    {
+      "vehicle": "firecracker",
+      "ball": "heavy",
+      "chain": "short",
+      "peak": 717.56,
+      "maximumObservedReach": 108.24,
+      "hits": 2
+    },
+    {
+      "vehicle": "firecracker",
+      "ball": "heavy",
+      "chain": "long",
+      "peak": 720.32,
+      "maximumObservedReach": 155.76,
+      "hits": 2
+    },
+    {
+      "vehicle": "firecracker",
+      "ball": "heavy",
+      "chain": "elastic",
+      "peak": 673.58,
+      "maximumObservedReach": 145.48,
+      "hits": 2
+    },
+    {
+      "vehicle": "firecracker",
+      "ball": "spike",
+      "chain": "stock",
+      "peak": 723.8,
+      "maximumObservedReach": 132,
+      "hits": 2
+    },
+    {
+      "vehicle": "firecracker",
+      "ball": "spike",
+      "chain": "short",
+      "peak": 727.97,
+      "maximumObservedReach": 108.24,
+      "hits": 2
+    },
+    {
+      "vehicle": "firecracker",
+      "ball": "spike",
+      "chain": "long",
+      "peak": 754.84,
+      "maximumObservedReach": 155.76,
+      "hits": 2
+    },
+    {
+      "vehicle": "firecracker",
+      "ball": "spike",
+      "chain": "elastic",
+      "peak": 684.95,
+      "maximumObservedReach": 145.48,
+      "hits": 2
+    },
+    {
+      "vehicle": "firecracker",
+      "ball": "arc",
+      "chain": "stock",
+      "peak": 725.36,
+      "maximumObservedReach": 132,
+      "hits": 2
+    },
+    {
+      "vehicle": "firecracker",
+      "ball": "arc",
+      "chain": "short",
+      "peak": 725.87,
+      "maximumObservedReach": 108.24,
+      "hits": 2
+    },
+    {
+      "vehicle": "firecracker",
+      "ball": "arc",
+      "chain": "long",
+      "peak": 753.55,
+      "maximumObservedReach": 155.76,
+      "hits": 2
+    },
+    {
+      "vehicle": "firecracker",
+      "ball": "arc",
+      "chain": "elastic",
+      "peak": 697.27,
+      "maximumObservedReach": 145.48,
+      "hits": 2
+    },
+    {
+      "vehicle": "firecracker",
+      "ball": "blast",
+      "chain": "stock",
+      "peak": 713.19,
+      "maximumObservedReach": 132,
+      "hits": 2
+    },
+    {
+      "vehicle": "firecracker",
+      "ball": "blast",
+      "chain": "short",
+      "peak": 727.82,
+      "maximumObservedReach": 108.24,
+      "hits": 2
+    },
+    {
+      "vehicle": "firecracker",
+      "ball": "blast",
+      "chain": "long",
+      "peak": 722.33,
+      "maximumObservedReach": 155.76,
+      "hits": 2
+    },
+    {
+      "vehicle": "firecracker",
+      "ball": "blast",
+      "chain": "elastic",
+      "peak": 674.02,
+      "maximumObservedReach": 145.48,
+      "hits": 2
+    },
+    {
+      "vehicle": "firecracker",
+      "ball": "twin",
+      "chain": "stock",
+      "peak": 738.51,
+      "maximumObservedReach": 132,
+      "hits": 2
+    },
+    {
+      "vehicle": "firecracker",
+      "ball": "twin",
+      "chain": "short",
+      "peak": 734.55,
+      "maximumObservedReach": 108.24,
+      "hits": 2
+    },
+    {
+      "vehicle": "firecracker",
+      "ball": "twin",
+      "chain": "long",
+      "peak": 747.87,
+      "maximumObservedReach": 155.76,
+      "hits": 2
+    },
+    {
+      "vehicle": "firecracker",
+      "ball": "twin",
+      "chain": "elastic",
+      "peak": 725.5,
+      "maximumObservedReach": 145.48,
+      "hits": 2
+    },
+    {
+      "vehicle": "firecracker",
+      "ball": "magnet",
+      "chain": "stock",
+      "peak": 724.52,
+      "maximumObservedReach": 132,
+      "hits": 2
+    },
+    {
+      "vehicle": "firecracker",
+      "ball": "magnet",
+      "chain": "short",
+      "peak": 727.33,
+      "maximumObservedReach": 108.24,
+      "hits": 2
+    },
+    {
+      "vehicle": "firecracker",
+      "ball": "magnet",
+      "chain": "long",
+      "peak": 749.49,
+      "maximumObservedReach": 155.76,
+      "hits": 2
+    },
+    {
+      "vehicle": "firecracker",
+      "ball": "magnet",
+      "chain": "elastic",
+      "peak": 691.51,
+      "maximumObservedReach": 145.48,
+      "hits": 2
+    },
+    {
+      "vehicle": "firecracker",
+      "ball": "yo-yo",
+      "chain": "stock",
+      "peak": 480.5,
+      "maximumObservedReach": 128.04,
+      "hits": 1
+    },
+    {
+      "vehicle": "firecracker",
+      "ball": "yo-yo",
+      "chain": "short",
+      "peak": 544.15,
+      "maximumObservedReach": 104.99,
+      "hits": 2
+    },
+    {
+      "vehicle": "firecracker",
+      "ball": "yo-yo",
+      "chain": "long",
+      "peak": 449.22,
+      "maximumObservedReach": 151.09,
+      "hits": 1
+    },
+    {
+      "vehicle": "firecracker",
+      "ball": "yo-yo",
+      "chain": "elastic",
+      "peak": 554.99,
+      "maximumObservedReach": 141.11,
+      "hits": 2
+    },
+    {
+      "vehicle": "acid-rush",
+      "ball": "iron",
+      "chain": "stock",
+      "peak": 714.43,
+      "maximumObservedReach": 132,
+      "hits": 2
+    },
+    {
+      "vehicle": "acid-rush",
+      "ball": "iron",
+      "chain": "short",
+      "peak": 687.19,
+      "maximumObservedReach": 108.24,
+      "hits": 2
+    },
+    {
+      "vehicle": "acid-rush",
+      "ball": "iron",
+      "chain": "long",
+      "peak": 719.16,
+      "maximumObservedReach": 155.76,
+      "hits": 2
+    },
+    {
+      "vehicle": "acid-rush",
+      "ball": "iron",
+      "chain": "elastic",
+      "peak": 713.24,
+      "maximumObservedReach": 145.48,
+      "hits": 2
+    },
+    {
+      "vehicle": "acid-rush",
+      "ball": "heavy",
+      "chain": "stock",
+      "peak": 713.86,
+      "maximumObservedReach": 132,
+      "hits": 2
+    },
+    {
+      "vehicle": "acid-rush",
+      "ball": "heavy",
+      "chain": "short",
+      "peak": 668.49,
+      "maximumObservedReach": 108.24,
+      "hits": 2
+    },
+    {
+      "vehicle": "acid-rush",
+      "ball": "heavy",
+      "chain": "long",
+      "peak": 719.72,
+      "maximumObservedReach": 155.76,
+      "hits": 2
+    },
+    {
+      "vehicle": "acid-rush",
+      "ball": "heavy",
+      "chain": "elastic",
+      "peak": 715.82,
+      "maximumObservedReach": 145.48,
+      "hits": 2
+    },
+    {
+      "vehicle": "acid-rush",
+      "ball": "spike",
+      "chain": "stock",
+      "peak": 714.21,
+      "maximumObservedReach": 132,
+      "hits": 2
+    },
+    {
+      "vehicle": "acid-rush",
+      "ball": "spike",
+      "chain": "short",
+      "peak": 685.71,
+      "maximumObservedReach": 108.24,
+      "hits": 2
+    },
+    {
+      "vehicle": "acid-rush",
+      "ball": "spike",
+      "chain": "long",
+      "peak": 719.02,
+      "maximumObservedReach": 155.76,
+      "hits": 2
+    },
+    {
+      "vehicle": "acid-rush",
+      "ball": "spike",
+      "chain": "elastic",
+      "peak": 714.13,
+      "maximumObservedReach": 145.48,
+      "hits": 2
+    },
+    {
+      "vehicle": "acid-rush",
+      "ball": "arc",
+      "chain": "stock",
+      "peak": 714.39,
+      "maximumObservedReach": 132,
+      "hits": 2
+    },
+    {
+      "vehicle": "acid-rush",
+      "ball": "arc",
+      "chain": "short",
+      "peak": 694.54,
+      "maximumObservedReach": 108.24,
+      "hits": 2
+    },
+    {
+      "vehicle": "acid-rush",
+      "ball": "arc",
+      "chain": "long",
+      "peak": 719.21,
+      "maximumObservedReach": 155.76,
+      "hits": 2
+    },
+    {
+      "vehicle": "acid-rush",
+      "ball": "arc",
+      "chain": "elastic",
+      "peak": 719.72,
+      "maximumObservedReach": 145.48,
+      "hits": 2
+    },
+    {
+      "vehicle": "acid-rush",
+      "ball": "blast",
+      "chain": "stock",
+      "peak": 715.25,
+      "maximumObservedReach": 132,
+      "hits": 2
+    },
+    {
+      "vehicle": "acid-rush",
+      "ball": "blast",
+      "chain": "short",
+      "peak": 675.16,
+      "maximumObservedReach": 108.24,
+      "hits": 2
+    },
+    {
+      "vehicle": "acid-rush",
+      "ball": "blast",
+      "chain": "long",
+      "peak": 719.09,
+      "maximumObservedReach": 155.76,
+      "hits": 2
+    },
+    {
+      "vehicle": "acid-rush",
+      "ball": "blast",
+      "chain": "elastic",
+      "peak": 715.67,
+      "maximumObservedReach": 145.48,
+      "hits": 2
+    },
+    {
+      "vehicle": "acid-rush",
+      "ball": "twin",
+      "chain": "stock",
+      "peak": 734.26,
+      "maximumObservedReach": 132,
+      "hits": 2
+    },
+    {
+      "vehicle": "acid-rush",
+      "ball": "twin",
+      "chain": "short",
+      "peak": 726.77,
+      "maximumObservedReach": 108.24,
+      "hits": 2
+    },
+    {
+      "vehicle": "acid-rush",
+      "ball": "twin",
+      "chain": "long",
+      "peak": 742.26,
+      "maximumObservedReach": 155.76,
+      "hits": 2
+    },
+    {
+      "vehicle": "acid-rush",
+      "ball": "twin",
+      "chain": "elastic",
+      "peak": 744.77,
+      "maximumObservedReach": 145.48,
+      "hits": 2
+    },
+    {
+      "vehicle": "acid-rush",
+      "ball": "magnet",
+      "chain": "stock",
+      "peak": 714.33,
+      "maximumObservedReach": 132,
+      "hits": 2
+    },
+    {
+      "vehicle": "acid-rush",
+      "ball": "magnet",
+      "chain": "short",
+      "peak": 691.74,
+      "maximumObservedReach": 108.24,
+      "hits": 2
+    },
+    {
+      "vehicle": "acid-rush",
+      "ball": "magnet",
+      "chain": "long",
+      "peak": 719.09,
+      "maximumObservedReach": 155.76,
+      "hits": 2
+    },
+    {
+      "vehicle": "acid-rush",
+      "ball": "magnet",
+      "chain": "elastic",
+      "peak": 713.29,
+      "maximumObservedReach": 145.48,
+      "hits": 2
+    },
+    {
+      "vehicle": "acid-rush",
+      "ball": "yo-yo",
+      "chain": "stock",
+      "peak": 496.84,
+      "maximumObservedReach": 128.04,
+      "hits": 1
+    },
+    {
+      "vehicle": "acid-rush",
+      "ball": "yo-yo",
+      "chain": "short",
+      "peak": 520.78,
+      "maximumObservedReach": 104.99,
+      "hits": 1
+    },
+    {
+      "vehicle": "acid-rush",
+      "ball": "yo-yo",
+      "chain": "long",
+      "peak": 452.2,
+      "maximumObservedReach": 151.09,
+      "hits": 1
+    },
+    {
+      "vehicle": "acid-rush",
+      "ball": "yo-yo",
+      "chain": "elastic",
+      "peak": 532.67,
+      "maximumObservedReach": 141.11,
+      "hits": 2
+    },
+    {
+      "vehicle": "afterglow",
+      "ball": "iron",
+      "chain": "stock",
+      "peak": 714.71,
+      "maximumObservedReach": 132,
+      "hits": 1
+    },
+    {
+      "vehicle": "afterglow",
+      "ball": "iron",
+      "chain": "short",
+      "peak": 663.06,
+      "maximumObservedReach": 108.24,
+      "hits": 1
+    },
+    {
+      "vehicle": "afterglow",
+      "ball": "iron",
+      "chain": "long",
+      "peak": 715.16,
+      "maximumObservedReach": 155.76,
+      "hits": 1
+    },
+    {
+      "vehicle": "afterglow",
+      "ball": "iron",
+      "chain": "elastic",
+      "peak": 713.35,
+      "maximumObservedReach": 145.48,
+      "hits": 2
+    },
+    {
+      "vehicle": "afterglow",
+      "ball": "heavy",
+      "chain": "stock",
+      "peak": 714.1,
+      "maximumObservedReach": 132,
+      "hits": 1
+    },
+    {
+      "vehicle": "afterglow",
+      "ball": "heavy",
+      "chain": "short",
+      "peak": 649.61,
+      "maximumObservedReach": 108.24,
+      "hits": 1
+    },
+    {
+      "vehicle": "afterglow",
+      "ball": "heavy",
+      "chain": "long",
+      "peak": 713.96,
+      "maximumObservedReach": 155.76,
+      "hits": 1
+    },
+    {
+      "vehicle": "afterglow",
+      "ball": "heavy",
+      "chain": "elastic",
+      "peak": 713.2,
+      "maximumObservedReach": 145.48,
+      "hits": 2
+    },
+    {
+      "vehicle": "afterglow",
+      "ball": "spike",
+      "chain": "stock",
+      "peak": 718.17,
+      "maximumObservedReach": 132,
+      "hits": 1
+    },
+    {
+      "vehicle": "afterglow",
+      "ball": "spike",
+      "chain": "short",
+      "peak": 671.32,
+      "maximumObservedReach": 108.24,
+      "hits": 1
+    },
+    {
+      "vehicle": "afterglow",
+      "ball": "spike",
+      "chain": "long",
+      "peak": 713.41,
+      "maximumObservedReach": 155.76,
+      "hits": 1
+    },
+    {
+      "vehicle": "afterglow",
+      "ball": "spike",
+      "chain": "elastic",
+      "peak": 713.26,
+      "maximumObservedReach": 145.48,
+      "hits": 2
+    },
+    {
+      "vehicle": "afterglow",
+      "ball": "arc",
+      "chain": "stock",
+      "peak": 714.84,
+      "maximumObservedReach": 132,
+      "hits": 1
+    },
+    {
+      "vehicle": "afterglow",
+      "ball": "arc",
+      "chain": "short",
+      "peak": 656,
+      "maximumObservedReach": 108.24,
+      "hits": 1
+    },
+    {
+      "vehicle": "afterglow",
+      "ball": "arc",
+      "chain": "long",
+      "peak": 715.22,
+      "maximumObservedReach": 155.76,
+      "hits": 1
+    },
+    {
+      "vehicle": "afterglow",
+      "ball": "arc",
+      "chain": "elastic",
+      "peak": 713.41,
+      "maximumObservedReach": 145.48,
+      "hits": 1
+    },
+    {
+      "vehicle": "afterglow",
+      "ball": "blast",
+      "chain": "stock",
+      "peak": 714.51,
+      "maximumObservedReach": 132,
+      "hits": 1
+    },
+    {
+      "vehicle": "afterglow",
+      "ball": "blast",
+      "chain": "short",
+      "peak": 661.21,
+      "maximumObservedReach": 108.24,
+      "hits": 1
+    },
+    {
+      "vehicle": "afterglow",
+      "ball": "blast",
+      "chain": "long",
+      "peak": 713.97,
+      "maximumObservedReach": 155.76,
+      "hits": 1
+    },
+    {
+      "vehicle": "afterglow",
+      "ball": "blast",
+      "chain": "elastic",
+      "peak": 727.08,
+      "maximumObservedReach": 145.48,
+      "hits": 2
+    },
+    {
+      "vehicle": "afterglow",
+      "ball": "twin",
+      "chain": "stock",
+      "peak": 719.88,
+      "maximumObservedReach": 132,
+      "hits": 1
+    },
+    {
+      "vehicle": "afterglow",
+      "ball": "twin",
+      "chain": "short",
+      "peak": 716.79,
+      "maximumObservedReach": 108.24,
+      "hits": 1
+    },
+    {
+      "vehicle": "afterglow",
+      "ball": "twin",
+      "chain": "long",
+      "peak": 715.21,
+      "maximumObservedReach": 155.76,
+      "hits": 1
+    },
+    {
+      "vehicle": "afterglow",
+      "ball": "twin",
+      "chain": "elastic",
+      "peak": 714.73,
+      "maximumObservedReach": 145.48,
+      "hits": 1
+    },
+    {
+      "vehicle": "afterglow",
+      "ball": "magnet",
+      "chain": "stock",
+      "peak": 714.61,
+      "maximumObservedReach": 132,
+      "hits": 1
+    },
+    {
+      "vehicle": "afterglow",
+      "ball": "magnet",
+      "chain": "short",
+      "peak": 666.18,
+      "maximumObservedReach": 108.24,
+      "hits": 1
+    },
+    {
+      "vehicle": "afterglow",
+      "ball": "magnet",
+      "chain": "long",
+      "peak": 713.89,
+      "maximumObservedReach": 155.76,
+      "hits": 1
+    },
+    {
+      "vehicle": "afterglow",
+      "ball": "magnet",
+      "chain": "elastic",
+      "peak": 713.31,
+      "maximumObservedReach": 145.48,
+      "hits": 1
+    },
+    {
+      "vehicle": "afterglow",
+      "ball": "yo-yo",
+      "chain": "stock",
+      "peak": 569.28,
+      "maximumObservedReach": 128.04,
+      "hits": 1
+    },
+    {
+      "vehicle": "afterglow",
+      "ball": "yo-yo",
+      "chain": "short",
+      "peak": 556.28,
+      "maximumObservedReach": 104.99,
+      "hits": 1
+    },
+    {
+      "vehicle": "afterglow",
+      "ball": "yo-yo",
+      "chain": "long",
+      "peak": 515.35,
+      "maximumObservedReach": 151.09,
+      "hits": 1
+    },
+    {
+      "vehicle": "afterglow",
+      "ball": "yo-yo",
+      "chain": "elastic",
+      "peak": 725.51,
+      "maximumObservedReach": 141.11,
+      "hits": 2
+    },
+    {
+      "vehicle": "midnight",
+      "ball": "iron",
+      "chain": "stock",
+      "peak": 715.59,
+      "maximumObservedReach": 132,
+      "hits": 2
+    },
+    {
+      "vehicle": "midnight",
+      "ball": "iron",
+      "chain": "short",
+      "peak": 719.42,
+      "maximumObservedReach": 108.24,
+      "hits": 2
+    },
+    {
+      "vehicle": "midnight",
+      "ball": "iron",
+      "chain": "long",
+      "peak": 717.11,
+      "maximumObservedReach": 155.76,
+      "hits": 2
+    },
+    {
+      "vehicle": "midnight",
+      "ball": "iron",
+      "chain": "elastic",
+      "peak": 715.83,
+      "maximumObservedReach": 145.48,
+      "hits": 2
+    },
+    {
+      "vehicle": "midnight",
+      "ball": "heavy",
+      "chain": "stock",
+      "peak": 715.96,
+      "maximumObservedReach": 132,
+      "hits": 2
+    },
+    {
+      "vehicle": "midnight",
+      "ball": "heavy",
+      "chain": "short",
+      "peak": 703.97,
+      "maximumObservedReach": 108.24,
+      "hits": 2
+    },
+    {
+      "vehicle": "midnight",
+      "ball": "heavy",
+      "chain": "long",
+      "peak": 715.84,
+      "maximumObservedReach": 155.76,
+      "hits": 2
+    },
+    {
+      "vehicle": "midnight",
+      "ball": "heavy",
+      "chain": "elastic",
+      "peak": 710.28,
+      "maximumObservedReach": 145.48,
+      "hits": 2
+    },
+    {
+      "vehicle": "midnight",
+      "ball": "spike",
+      "chain": "stock",
+      "peak": 715.71,
+      "maximumObservedReach": 132,
+      "hits": 2
+    },
+    {
+      "vehicle": "midnight",
+      "ball": "spike",
+      "chain": "short",
+      "peak": 718.55,
+      "maximumObservedReach": 108.24,
+      "hits": 2
+    },
+    {
+      "vehicle": "midnight",
+      "ball": "spike",
+      "chain": "long",
+      "peak": 716.48,
+      "maximumObservedReach": 155.76,
+      "hits": 2
+    },
+    {
+      "vehicle": "midnight",
+      "ball": "spike",
+      "chain": "elastic",
+      "peak": 714.43,
+      "maximumObservedReach": 145.48,
+      "hits": 2
+    },
+    {
+      "vehicle": "midnight",
+      "ball": "arc",
+      "chain": "stock",
+      "peak": 715.18,
+      "maximumObservedReach": 132,
+      "hits": 2
+    },
+    {
+      "vehicle": "midnight",
+      "ball": "arc",
+      "chain": "short",
+      "peak": 719.77,
+      "maximumObservedReach": 108.24,
+      "hits": 2
+    },
+    {
+      "vehicle": "midnight",
+      "ball": "arc",
+      "chain": "long",
+      "peak": 717.32,
+      "maximumObservedReach": 155.76,
+      "hits": 2
+    },
+    {
+      "vehicle": "midnight",
+      "ball": "arc",
+      "chain": "elastic",
+      "peak": 716.99,
+      "maximumObservedReach": 145.48,
+      "hits": 2
+    },
+    {
+      "vehicle": "midnight",
+      "ball": "blast",
+      "chain": "stock",
+      "peak": 712.33,
+      "maximumObservedReach": 132,
+      "hits": 2
+    },
+    {
+      "vehicle": "midnight",
+      "ball": "blast",
+      "chain": "short",
+      "peak": 703.35,
+      "maximumObservedReach": 108.24,
+      "hits": 2
+    },
+    {
+      "vehicle": "midnight",
+      "ball": "blast",
+      "chain": "long",
+      "peak": 715.3,
+      "maximumObservedReach": 155.76,
+      "hits": 2
+    },
+    {
+      "vehicle": "midnight",
+      "ball": "blast",
+      "chain": "elastic",
+      "peak": 713.02,
+      "maximumObservedReach": 145.48,
+      "hits": 2
+    },
+    {
+      "vehicle": "midnight",
+      "ball": "twin",
+      "chain": "stock",
+      "peak": 717.26,
+      "maximumObservedReach": 132,
+      "hits": 2
+    },
+    {
+      "vehicle": "midnight",
+      "ball": "twin",
+      "chain": "short",
+      "peak": 720.6,
+      "maximumObservedReach": 108.24,
+      "hits": 2
+    },
+    {
+      "vehicle": "midnight",
+      "ball": "twin",
+      "chain": "long",
+      "peak": 717.42,
+      "maximumObservedReach": 155.76,
+      "hits": 2
+    },
+    {
+      "vehicle": "midnight",
+      "ball": "twin",
+      "chain": "elastic",
+      "peak": 748.1,
+      "maximumObservedReach": 145.48,
+      "hits": 2
+    },
+    {
+      "vehicle": "midnight",
+      "ball": "magnet",
+      "chain": "stock",
+      "peak": 715.62,
+      "maximumObservedReach": 132,
+      "hits": 2
+    },
+    {
+      "vehicle": "midnight",
+      "ball": "magnet",
+      "chain": "short",
+      "peak": 718.76,
+      "maximumObservedReach": 108.24,
+      "hits": 2
+    },
+    {
+      "vehicle": "midnight",
+      "ball": "magnet",
+      "chain": "long",
+      "peak": 717.06,
+      "maximumObservedReach": 155.76,
+      "hits": 2
+    },
+    {
+      "vehicle": "midnight",
+      "ball": "magnet",
+      "chain": "elastic",
+      "peak": 715.57,
+      "maximumObservedReach": 145.48,
+      "hits": 2
+    },
+    {
+      "vehicle": "midnight",
+      "ball": "yo-yo",
+      "chain": "stock",
+      "peak": 512.21,
+      "maximumObservedReach": 128.04,
+      "hits": 2
+    },
+    {
+      "vehicle": "midnight",
+      "ball": "yo-yo",
+      "chain": "short",
+      "peak": 541.45,
+      "maximumObservedReach": 104.99,
+      "hits": 2
+    },
+    {
+      "vehicle": "midnight",
+      "ball": "yo-yo",
+      "chain": "long",
+      "peak": 468.85,
+      "maximumObservedReach": 151.09,
+      "hits": 2
+    },
+    {
+      "vehicle": "midnight",
+      "ball": "yo-yo",
+      "chain": "elastic",
+      "peak": 567.12,
+      "maximumObservedReach": 141.11,
+      "hits": 2
+    },
+    {
+      "vehicle": "ghost",
+      "ball": "iron",
+      "chain": "stock",
+      "peak": 718.22,
+      "maximumObservedReach": 132,
+      "hits": 2
+    },
+    {
+      "vehicle": "ghost",
+      "ball": "iron",
+      "chain": "short",
+      "peak": 668.5,
+      "maximumObservedReach": 108.24,
+      "hits": 1
+    },
+    {
+      "vehicle": "ghost",
+      "ball": "iron",
+      "chain": "long",
+      "peak": 708.15,
+      "maximumObservedReach": 155.76,
+      "hits": 1
+    },
+    {
+      "vehicle": "ghost",
+      "ball": "iron",
+      "chain": "elastic",
+      "peak": 713.27,
+      "maximumObservedReach": 145.48,
+      "hits": 2
+    },
+    {
+      "vehicle": "ghost",
+      "ball": "heavy",
+      "chain": "stock",
+      "peak": 719.43,
+      "maximumObservedReach": 132,
+      "hits": 1
+    },
+    {
+      "vehicle": "ghost",
+      "ball": "heavy",
+      "chain": "short",
+      "peak": 674.81,
+      "maximumObservedReach": 108.24,
+      "hits": 1
+    },
+    {
+      "vehicle": "ghost",
+      "ball": "heavy",
+      "chain": "long",
+      "peak": 712.71,
+      "maximumObservedReach": 155.76,
+      "hits": 1
+    },
+    {
+      "vehicle": "ghost",
+      "ball": "heavy",
+      "chain": "elastic",
+      "peak": 736.07,
+      "maximumObservedReach": 145.48,
+      "hits": 2
+    },
+    {
+      "vehicle": "ghost",
+      "ball": "spike",
+      "chain": "stock",
+      "peak": 718.22,
+      "maximumObservedReach": 132,
+      "hits": 2
+    },
+    {
+      "vehicle": "ghost",
+      "ball": "spike",
+      "chain": "short",
+      "peak": 671.29,
+      "maximumObservedReach": 108.24,
+      "hits": 1
+    },
+    {
+      "vehicle": "ghost",
+      "ball": "spike",
+      "chain": "long",
+      "peak": 700.85,
+      "maximumObservedReach": 155.76,
+      "hits": 1
+    },
+    {
+      "vehicle": "ghost",
+      "ball": "spike",
+      "chain": "elastic",
+      "peak": 713.11,
+      "maximumObservedReach": 145.48,
+      "hits": 2
+    },
+    {
+      "vehicle": "ghost",
+      "ball": "arc",
+      "chain": "stock",
+      "peak": 717.98,
+      "maximumObservedReach": 132,
+      "hits": 2
+    },
+    {
+      "vehicle": "ghost",
+      "ball": "arc",
+      "chain": "short",
+      "peak": 667.02,
+      "maximumObservedReach": 108.24,
+      "hits": 1
+    },
+    {
+      "vehicle": "ghost",
+      "ball": "arc",
+      "chain": "long",
+      "peak": 703.35,
+      "maximumObservedReach": 155.76,
+      "hits": 1
+    },
+    {
+      "vehicle": "ghost",
+      "ball": "arc",
+      "chain": "elastic",
+      "peak": 713.36,
+      "maximumObservedReach": 145.48,
+      "hits": 2
+    },
+    {
+      "vehicle": "ghost",
+      "ball": "blast",
+      "chain": "stock",
+      "peak": 718.85,
+      "maximumObservedReach": 132,
+      "hits": 2
+    },
+    {
+      "vehicle": "ghost",
+      "ball": "blast",
+      "chain": "short",
+      "peak": 680.06,
+      "maximumObservedReach": 108.24,
+      "hits": 1
+    },
+    {
+      "vehicle": "ghost",
+      "ball": "blast",
+      "chain": "long",
+      "peak": 712.08,
+      "maximumObservedReach": 155.76,
+      "hits": 1
+    },
+    {
+      "vehicle": "ghost",
+      "ball": "blast",
+      "chain": "elastic",
+      "peak": 733.5,
+      "maximumObservedReach": 145.48,
+      "hits": 2
+    },
+    {
+      "vehicle": "ghost",
+      "ball": "twin",
+      "chain": "stock",
+      "peak": 719.17,
+      "maximumObservedReach": 132,
+      "hits": 1
+    },
+    {
+      "vehicle": "ghost",
+      "ball": "twin",
+      "chain": "short",
+      "peak": 714.05,
+      "maximumObservedReach": 108.24,
+      "hits": 1
+    },
+    {
+      "vehicle": "ghost",
+      "ball": "twin",
+      "chain": "long",
+      "peak": 718.29,
+      "maximumObservedReach": 155.76,
+      "hits": 1
+    },
+    {
+      "vehicle": "ghost",
+      "ball": "twin",
+      "chain": "elastic",
+      "peak": 714.1,
+      "maximumObservedReach": 145.48,
+      "hits": 1
+    },
+    {
+      "vehicle": "ghost",
+      "ball": "magnet",
+      "chain": "stock",
+      "peak": 718.17,
+      "maximumObservedReach": 132,
+      "hits": 2
+    },
+    {
+      "vehicle": "ghost",
+      "ball": "magnet",
+      "chain": "short",
+      "peak": 669.5,
+      "maximumObservedReach": 108.24,
+      "hits": 1
+    },
+    {
+      "vehicle": "ghost",
+      "ball": "magnet",
+      "chain": "long",
+      "peak": 705.4,
+      "maximumObservedReach": 155.76,
+      "hits": 1
+    },
+    {
+      "vehicle": "ghost",
+      "ball": "magnet",
+      "chain": "elastic",
+      "peak": 713.23,
+      "maximumObservedReach": 145.48,
+      "hits": 2
+    },
+    {
+      "vehicle": "ghost",
+      "ball": "yo-yo",
+      "chain": "stock",
+      "peak": 515.76,
+      "maximumObservedReach": 128.04,
+      "hits": 1
+    },
+    {
+      "vehicle": "ghost",
+      "ball": "yo-yo",
+      "chain": "short",
+      "peak": 585.5,
+      "maximumObservedReach": 104.99,
+      "hits": 1
+    },
+    {
+      "vehicle": "ghost",
+      "ball": "yo-yo",
+      "chain": "long",
+      "peak": 509.42,
+      "maximumObservedReach": 151.09,
+      "hits": 1
+    },
+    {
+      "vehicle": "ghost",
+      "ball": "yo-yo",
+      "chain": "elastic",
+      "peak": 725.55,
+      "maximumObservedReach": 141.11,
+      "hits": 2
+    },
+    {
+      "vehicle": "sunstrike",
+      "ball": "iron",
+      "chain": "stock",
+      "peak": 717.74,
+      "maximumObservedReach": 132,
+      "hits": 2
+    },
+    {
+      "vehicle": "sunstrike",
+      "ball": "iron",
+      "chain": "short",
+      "peak": 719.06,
+      "maximumObservedReach": 108.24,
+      "hits": 2
+    },
+    {
+      "vehicle": "sunstrike",
+      "ball": "iron",
+      "chain": "long",
+      "peak": 718.34,
+      "maximumObservedReach": 155.76,
+      "hits": 2
+    },
+    {
+      "vehicle": "sunstrike",
+      "ball": "iron",
+      "chain": "elastic",
+      "peak": 743.28,
+      "maximumObservedReach": 145.48,
+      "hits": 2
+    },
+    {
+      "vehicle": "sunstrike",
+      "ball": "heavy",
+      "chain": "stock",
+      "peak": 717.32,
+      "maximumObservedReach": 132,
+      "hits": 2
+    },
+    {
+      "vehicle": "sunstrike",
+      "ball": "heavy",
+      "chain": "short",
+      "peak": 719.1,
+      "maximumObservedReach": 108.24,
+      "hits": 2
+    },
+    {
+      "vehicle": "sunstrike",
+      "ball": "heavy",
+      "chain": "long",
+      "peak": 717.17,
+      "maximumObservedReach": 155.76,
+      "hits": 2
+    },
+    {
+      "vehicle": "sunstrike",
+      "ball": "heavy",
+      "chain": "elastic",
+      "peak": 664,
+      "maximumObservedReach": 145.48,
+      "hits": 2
+    },
+    {
+      "vehicle": "sunstrike",
+      "ball": "spike",
+      "chain": "stock",
+      "peak": 717.3,
+      "maximumObservedReach": 132,
+      "hits": 2
+    },
+    {
+      "vehicle": "sunstrike",
+      "ball": "spike",
+      "chain": "short",
+      "peak": 718.99,
+      "maximumObservedReach": 108.24,
+      "hits": 2
+    },
+    {
+      "vehicle": "sunstrike",
+      "ball": "spike",
+      "chain": "long",
+      "peak": 717.72,
+      "maximumObservedReach": 155.76,
+      "hits": 2
+    },
+    {
+      "vehicle": "sunstrike",
+      "ball": "spike",
+      "chain": "elastic",
+      "peak": 719.63,
+      "maximumObservedReach": 145.48,
+      "hits": 2
+    },
+    {
+      "vehicle": "sunstrike",
+      "ball": "arc",
+      "chain": "stock",
+      "peak": 717.69,
+      "maximumObservedReach": 132,
+      "hits": 2
+    },
+    {
+      "vehicle": "sunstrike",
+      "ball": "arc",
+      "chain": "short",
+      "peak": 719.27,
+      "maximumObservedReach": 108.24,
+      "hits": 2
+    },
+    {
+      "vehicle": "sunstrike",
+      "ball": "arc",
+      "chain": "long",
+      "peak": 718.38,
+      "maximumObservedReach": 155.76,
+      "hits": 2
+    },
+    {
+      "vehicle": "sunstrike",
+      "ball": "arc",
+      "chain": "elastic",
+      "peak": 747.48,
+      "maximumObservedReach": 145.48,
+      "hits": 2
+    },
+    {
+      "vehicle": "sunstrike",
+      "ball": "blast",
+      "chain": "stock",
+      "peak": 717.65,
+      "maximumObservedReach": 132,
+      "hits": 2
+    },
+    {
+      "vehicle": "sunstrike",
+      "ball": "blast",
+      "chain": "short",
+      "peak": 719.09,
+      "maximumObservedReach": 108.24,
+      "hits": 2
+    },
+    {
+      "vehicle": "sunstrike",
+      "ball": "blast",
+      "chain": "long",
+      "peak": 717.48,
+      "maximumObservedReach": 155.76,
+      "hits": 2
+    },
+    {
+      "vehicle": "sunstrike",
+      "ball": "blast",
+      "chain": "elastic",
+      "peak": 694.93,
+      "maximumObservedReach": 145.48,
+      "hits": 2
+    },
+    {
+      "vehicle": "sunstrike",
+      "ball": "twin",
+      "chain": "stock",
+      "peak": 717.27,
+      "maximumObservedReach": 132,
+      "hits": 2
+    },
+    {
+      "vehicle": "sunstrike",
+      "ball": "twin",
+      "chain": "short",
+      "peak": 720.55,
+      "maximumObservedReach": 108.24,
+      "hits": 2
+    },
+    {
+      "vehicle": "sunstrike",
+      "ball": "twin",
+      "chain": "long",
+      "peak": 719.04,
+      "maximumObservedReach": 155.76,
+      "hits": 2
+    },
+    {
+      "vehicle": "sunstrike",
+      "ball": "twin",
+      "chain": "elastic",
+      "peak": 761.05,
+      "maximumObservedReach": 145.48,
+      "hits": 2
+    },
+    {
+      "vehicle": "sunstrike",
+      "ball": "magnet",
+      "chain": "stock",
+      "peak": 717.7,
+      "maximumObservedReach": 132,
+      "hits": 2
+    },
+    {
+      "vehicle": "sunstrike",
+      "ball": "magnet",
+      "chain": "short",
+      "peak": 719.12,
+      "maximumObservedReach": 108.24,
+      "hits": 2
+    },
+    {
+      "vehicle": "sunstrike",
+      "ball": "magnet",
+      "chain": "long",
+      "peak": 717.97,
+      "maximumObservedReach": 155.76,
+      "hits": 2
+    },
+    {
+      "vehicle": "sunstrike",
+      "ball": "magnet",
+      "chain": "elastic",
+      "peak": 717.29,
+      "maximumObservedReach": 145.48,
+      "hits": 2
+    },
+    {
+      "vehicle": "sunstrike",
+      "ball": "yo-yo",
+      "chain": "stock",
+      "peak": 581.94,
+      "maximumObservedReach": 128.04,
+      "hits": 2
+    },
+    {
+      "vehicle": "sunstrike",
+      "ball": "yo-yo",
+      "chain": "short",
+      "peak": 569.35,
+      "maximumObservedReach": 104.99,
+      "hits": 2
+    },
+    {
+      "vehicle": "sunstrike",
+      "ball": "yo-yo",
+      "chain": "long",
+      "peak": 516.95,
+      "maximumObservedReach": 151.09,
+      "hits": 2
+    },
+    {
+      "vehicle": "sunstrike",
+      "ball": "yo-yo",
+      "chain": "elastic",
+      "peak": 471.92,
+      "maximumObservedReach": 141.11,
+      "hits": 2
+    },
+    {
+      "vehicle": "rivet-king",
+      "ball": "iron",
+      "chain": "stock",
+      "peak": 717.58,
+      "maximumObservedReach": 132,
+      "hits": 2
+    },
+    {
+      "vehicle": "rivet-king",
+      "ball": "iron",
+      "chain": "short",
+      "peak": 718.39,
+      "maximumObservedReach": 108.24,
+      "hits": 2
+    },
+    {
+      "vehicle": "rivet-king",
+      "ball": "iron",
+      "chain": "long",
+      "peak": 718.73,
+      "maximumObservedReach": 155.76,
+      "hits": 2
+    },
+    {
+      "vehicle": "rivet-king",
+      "ball": "iron",
+      "chain": "elastic",
+      "peak": 713.71,
+      "maximumObservedReach": 145.48,
+      "hits": 2
+    },
+    {
+      "vehicle": "rivet-king",
+      "ball": "heavy",
+      "chain": "stock",
+      "peak": 717.37,
+      "maximumObservedReach": 132,
+      "hits": 2
+    },
+    {
+      "vehicle": "rivet-king",
+      "ball": "heavy",
+      "chain": "short",
+      "peak": 718.39,
+      "maximumObservedReach": 108.24,
+      "hits": 3
+    },
+    {
+      "vehicle": "rivet-king",
+      "ball": "heavy",
+      "chain": "long",
+      "peak": 717.4,
+      "maximumObservedReach": 155.76,
+      "hits": 2
+    },
+    {
+      "vehicle": "rivet-king",
+      "ball": "heavy",
+      "chain": "elastic",
+      "peak": 693.64,
+      "maximumObservedReach": 145.48,
+      "hits": 2
+    },
+    {
+      "vehicle": "rivet-king",
+      "ball": "spike",
+      "chain": "stock",
+      "peak": 717.47,
+      "maximumObservedReach": 132,
+      "hits": 2
+    },
+    {
+      "vehicle": "rivet-king",
+      "ball": "spike",
+      "chain": "short",
+      "peak": 718.51,
+      "maximumObservedReach": 108.24,
+      "hits": 2
+    },
+    {
+      "vehicle": "rivet-king",
+      "ball": "spike",
+      "chain": "long",
+      "peak": 718.3,
+      "maximumObservedReach": 155.76,
+      "hits": 2
+    },
+    {
+      "vehicle": "rivet-king",
+      "ball": "spike",
+      "chain": "elastic",
+      "peak": 707.21,
+      "maximumObservedReach": 145.48,
+      "hits": 2
+    },
+    {
+      "vehicle": "rivet-king",
+      "ball": "arc",
+      "chain": "stock",
+      "peak": 717.66,
+      "maximumObservedReach": 132,
+      "hits": 2
+    },
+    {
+      "vehicle": "rivet-king",
+      "ball": "arc",
+      "chain": "short",
+      "peak": 718.47,
+      "maximumObservedReach": 108.24,
+      "hits": 2
+    },
+    {
+      "vehicle": "rivet-king",
+      "ball": "arc",
+      "chain": "long",
+      "peak": 718.86,
+      "maximumObservedReach": 155.76,
+      "hits": 2
+    },
+    {
+      "vehicle": "rivet-king",
+      "ball": "arc",
+      "chain": "elastic",
+      "peak": 750.03,
+      "maximumObservedReach": 145.48,
+      "hits": 2
+    },
+    {
+      "vehicle": "rivet-king",
+      "ball": "blast",
+      "chain": "stock",
+      "peak": 717.52,
+      "maximumObservedReach": 132,
+      "hits": 2
+    },
+    {
+      "vehicle": "rivet-king",
+      "ball": "blast",
+      "chain": "short",
+      "peak": 718.46,
+      "maximumObservedReach": 108.24,
+      "hits": 3
+    },
+    {
+      "vehicle": "rivet-king",
+      "ball": "blast",
+      "chain": "long",
+      "peak": 717.84,
+      "maximumObservedReach": 155.76,
+      "hits": 2
+    },
+    {
+      "vehicle": "rivet-king",
+      "ball": "blast",
+      "chain": "elastic",
+      "peak": 700.75,
+      "maximumObservedReach": 145.48,
+      "hits": 2
+    },
+    {
+      "vehicle": "rivet-king",
+      "ball": "twin",
+      "chain": "stock",
+      "peak": 723.38,
+      "maximumObservedReach": 132,
+      "hits": 2
+    },
+    {
+      "vehicle": "rivet-king",
+      "ball": "twin",
+      "chain": "short",
+      "peak": 719.9,
+      "maximumObservedReach": 108.24,
+      "hits": 2
+    },
+    {
+      "vehicle": "rivet-king",
+      "ball": "twin",
+      "chain": "long",
+      "peak": 720.23,
+      "maximumObservedReach": 155.76,
+      "hits": 2
+    },
+    {
+      "vehicle": "rivet-king",
+      "ball": "twin",
+      "chain": "elastic",
+      "peak": 765.48,
+      "maximumObservedReach": 145.48,
+      "hits": 2
+    },
+    {
+      "vehicle": "rivet-king",
+      "ball": "magnet",
+      "chain": "stock",
+      "peak": 717.55,
+      "maximumObservedReach": 132,
+      "hits": 2
+    },
+    {
+      "vehicle": "rivet-king",
+      "ball": "magnet",
+      "chain": "short",
+      "peak": 718.38,
+      "maximumObservedReach": 108.24,
+      "hits": 2
+    },
+    {
+      "vehicle": "rivet-king",
+      "ball": "magnet",
+      "chain": "long",
+      "peak": 718.56,
+      "maximumObservedReach": 155.76,
+      "hits": 2
+    },
+    {
+      "vehicle": "rivet-king",
+      "ball": "magnet",
+      "chain": "elastic",
+      "peak": 711.21,
+      "maximumObservedReach": 145.48,
+      "hits": 2
+    },
+    {
+      "vehicle": "rivet-king",
+      "ball": "yo-yo",
+      "chain": "stock",
+      "peak": 597.13,
+      "maximumObservedReach": 128.04,
+      "hits": 2
+    },
+    {
+      "vehicle": "rivet-king",
+      "ball": "yo-yo",
+      "chain": "short",
+      "peak": 562.93,
+      "maximumObservedReach": 104.99,
+      "hits": 3
+    },
+    {
+      "vehicle": "rivet-king",
+      "ball": "yo-yo",
+      "chain": "long",
+      "peak": 539.45,
+      "maximumObservedReach": 151.09,
+      "hits": 2
+    },
+    {
+      "vehicle": "rivet-king",
+      "ball": "yo-yo",
+      "chain": "elastic",
+      "peak": 481.17,
+      "maximumObservedReach": 141.11,
+      "hits": 2
+    },
+    {
+      "vehicle": "kiln-hauler",
+      "ball": "iron",
+      "chain": "stock",
+      "peak": 711.72,
+      "maximumObservedReach": 132,
+      "hits": 2
+    },
+    {
+      "vehicle": "kiln-hauler",
+      "ball": "iron",
+      "chain": "short",
+      "peak": 684.47,
+      "maximumObservedReach": 108.24,
+      "hits": 2
+    },
+    {
+      "vehicle": "kiln-hauler",
+      "ball": "iron",
+      "chain": "long",
+      "peak": 711.8,
+      "maximumObservedReach": 155.76,
+      "hits": 2
+    },
+    {
+      "vehicle": "kiln-hauler",
+      "ball": "iron",
+      "chain": "elastic",
+      "peak": 733.39,
+      "maximumObservedReach": 145.48,
+      "hits": 2
+    },
+    {
+      "vehicle": "kiln-hauler",
+      "ball": "heavy",
+      "chain": "stock",
+      "peak": 711.44,
+      "maximumObservedReach": 132,
+      "hits": 2
+    },
+    {
+      "vehicle": "kiln-hauler",
+      "ball": "heavy",
+      "chain": "short",
+      "peak": 679.59,
+      "maximumObservedReach": 108.24,
+      "hits": 2
+    },
+    {
+      "vehicle": "kiln-hauler",
+      "ball": "heavy",
+      "chain": "long",
+      "peak": 711.51,
+      "maximumObservedReach": 155.76,
+      "hits": 2
+    },
+    {
+      "vehicle": "kiln-hauler",
+      "ball": "heavy",
+      "chain": "elastic",
+      "peak": 712.25,
+      "maximumObservedReach": 145.48,
+      "hits": 2
+    },
+    {
+      "vehicle": "kiln-hauler",
+      "ball": "spike",
+      "chain": "stock",
+      "peak": 711.72,
+      "maximumObservedReach": 132,
+      "hits": 2
+    },
+    {
+      "vehicle": "kiln-hauler",
+      "ball": "spike",
+      "chain": "short",
+      "peak": 682.38,
+      "maximumObservedReach": 108.24,
+      "hits": 2
+    },
+    {
+      "vehicle": "kiln-hauler",
+      "ball": "spike",
+      "chain": "long",
+      "peak": 711.71,
+      "maximumObservedReach": 155.76,
+      "hits": 2
+    },
+    {
+      "vehicle": "kiln-hauler",
+      "ball": "spike",
+      "chain": "elastic",
+      "peak": 725.97,
+      "maximumObservedReach": 145.48,
+      "hits": 2
+    },
+    {
+      "vehicle": "kiln-hauler",
+      "ball": "arc",
+      "chain": "stock",
+      "peak": 711.7,
+      "maximumObservedReach": 132,
+      "hits": 2
+    },
+    {
+      "vehicle": "kiln-hauler",
+      "ball": "arc",
+      "chain": "short",
+      "peak": 690.44,
+      "maximumObservedReach": 108.24,
+      "hits": 2
+    },
+    {
+      "vehicle": "kiln-hauler",
+      "ball": "arc",
+      "chain": "long",
+      "peak": 711.89,
+      "maximumObservedReach": 155.76,
+      "hits": 2
+    },
+    {
+      "vehicle": "kiln-hauler",
+      "ball": "arc",
+      "chain": "elastic",
+      "peak": 734.49,
+      "maximumObservedReach": 145.48,
+      "hits": 2
+    },
+    {
+      "vehicle": "kiln-hauler",
+      "ball": "blast",
+      "chain": "stock",
+      "peak": 711.62,
+      "maximumObservedReach": 132,
+      "hits": 2
+    },
+    {
+      "vehicle": "kiln-hauler",
+      "ball": "blast",
+      "chain": "short",
+      "peak": 681.02,
+      "maximumObservedReach": 108.24,
+      "hits": 2
+    },
+    {
+      "vehicle": "kiln-hauler",
+      "ball": "blast",
+      "chain": "long",
+      "peak": 711.62,
+      "maximumObservedReach": 155.76,
+      "hits": 2
+    },
+    {
+      "vehicle": "kiln-hauler",
+      "ball": "blast",
+      "chain": "elastic",
+      "peak": 713.21,
+      "maximumObservedReach": 145.48,
+      "hits": 2
+    },
+    {
+      "vehicle": "kiln-hauler",
+      "ball": "twin",
+      "chain": "stock",
+      "peak": 714.94,
+      "maximumObservedReach": 132,
+      "hits": 2
+    },
+    {
+      "vehicle": "kiln-hauler",
+      "ball": "twin",
+      "chain": "short",
+      "peak": 709.42,
+      "maximumObservedReach": 108.24,
+      "hits": 2
+    },
+    {
+      "vehicle": "kiln-hauler",
+      "ball": "twin",
+      "chain": "long",
+      "peak": 713.05,
+      "maximumObservedReach": 155.76,
+      "hits": 2
+    },
+    {
+      "vehicle": "kiln-hauler",
+      "ball": "twin",
+      "chain": "elastic",
+      "peak": 750.76,
+      "maximumObservedReach": 145.48,
+      "hits": 2
+    },
+    {
+      "vehicle": "kiln-hauler",
+      "ball": "magnet",
+      "chain": "stock",
+      "peak": 711.73,
+      "maximumObservedReach": 132,
+      "hits": 2
+    },
+    {
+      "vehicle": "kiln-hauler",
+      "ball": "magnet",
+      "chain": "short",
+      "peak": 683.93,
+      "maximumObservedReach": 108.24,
+      "hits": 2
+    },
+    {
+      "vehicle": "kiln-hauler",
+      "ball": "magnet",
+      "chain": "long",
+      "peak": 711.75,
+      "maximumObservedReach": 155.76,
+      "hits": 2
+    },
+    {
+      "vehicle": "kiln-hauler",
+      "ball": "magnet",
+      "chain": "elastic",
+      "peak": 731.37,
+      "maximumObservedReach": 145.48,
+      "hits": 2
+    },
+    {
+      "vehicle": "kiln-hauler",
+      "ball": "yo-yo",
+      "chain": "stock",
+      "peak": 456.56,
+      "maximumObservedReach": 128.04,
+      "hits": 2
+    },
+    {
+      "vehicle": "kiln-hauler",
+      "ball": "yo-yo",
+      "chain": "short",
+      "peak": 510.07,
+      "maximumObservedReach": 104.99,
+      "hits": 2
+    },
+    {
+      "vehicle": "kiln-hauler",
+      "ball": "yo-yo",
+      "chain": "long",
+      "peak": 438.6,
+      "maximumObservedReach": 151.09,
+      "hits": 2
+    },
+    {
+      "vehicle": "kiln-hauler",
+      "ball": "yo-yo",
+      "chain": "elastic",
+      "peak": 415.28,
+      "maximumObservedReach": 141.11,
+      "hits": 2
+    },
+    {
+      "vehicle": "switchback",
+      "ball": "iron",
+      "chain": "stock",
+      "peak": 715.95,
+      "maximumObservedReach": 132,
+      "hits": 2
+    },
+    {
+      "vehicle": "switchback",
+      "ball": "iron",
+      "chain": "short",
+      "peak": 602.54,
+      "maximumObservedReach": 108.24,
+      "hits": 1
+    },
+    {
+      "vehicle": "switchback",
+      "ball": "iron",
+      "chain": "long",
+      "peak": 699.82,
+      "maximumObservedReach": 155.76,
+      "hits": 1
+    },
+    {
+      "vehicle": "switchback",
+      "ball": "iron",
+      "chain": "elastic",
+      "peak": 728.03,
+      "maximumObservedReach": 145.48,
+      "hits": 2
+    },
+    {
+      "vehicle": "switchback",
+      "ball": "heavy",
+      "chain": "stock",
+      "peak": 720.21,
+      "maximumObservedReach": 132,
+      "hits": 2
+    },
+    {
+      "vehicle": "switchback",
+      "ball": "heavy",
+      "chain": "short",
+      "peak": 646.82,
+      "maximumObservedReach": 108.24,
+      "hits": 1
+    },
+    {
+      "vehicle": "switchback",
+      "ball": "heavy",
+      "chain": "long",
+      "peak": 721,
+      "maximumObservedReach": 155.76,
+      "hits": 2
+    },
+    {
+      "vehicle": "switchback",
+      "ball": "heavy",
+      "chain": "elastic",
+      "peak": 743.11,
+      "maximumObservedReach": 145.48,
+      "hits": 2
+    },
+    {
+      "vehicle": "switchback",
+      "ball": "spike",
+      "chain": "stock",
+      "peak": 711.02,
+      "maximumObservedReach": 132,
+      "hits": 1
+    },
+    {
+      "vehicle": "switchback",
+      "ball": "spike",
+      "chain": "short",
+      "peak": 604.69,
+      "maximumObservedReach": 108.24,
+      "hits": 2
+    },
+    {
+      "vehicle": "switchback",
+      "ball": "spike",
+      "chain": "long",
+      "peak": 710.5,
+      "maximumObservedReach": 155.76,
+      "hits": 2
+    },
+    {
+      "vehicle": "switchback",
+      "ball": "spike",
+      "chain": "elastic",
+      "peak": 733.93,
+      "maximumObservedReach": 145.48,
+      "hits": 2
+    },
+    {
+      "vehicle": "switchback",
+      "ball": "arc",
+      "chain": "stock",
+      "peak": 717.72,
+      "maximumObservedReach": 132,
+      "hits": 2
+    },
+    {
+      "vehicle": "switchback",
+      "ball": "arc",
+      "chain": "short",
+      "peak": 718.51,
+      "maximumObservedReach": 108.24,
+      "hits": 1
+    },
+    {
+      "vehicle": "switchback",
+      "ball": "arc",
+      "chain": "long",
+      "peak": 702.08,
+      "maximumObservedReach": 155.76,
+      "hits": 3
+    },
+    {
+      "vehicle": "switchback",
+      "ball": "arc",
+      "chain": "elastic",
+      "peak": 713.76,
+      "maximumObservedReach": 145.48,
+      "hits": 2
+    },
+    {
+      "vehicle": "switchback",
+      "ball": "blast",
+      "chain": "stock",
+      "peak": 719.95,
+      "maximumObservedReach": 132,
+      "hits": 2
+    },
+    {
+      "vehicle": "switchback",
+      "ball": "blast",
+      "chain": "short",
+      "peak": 626.31,
+      "maximumObservedReach": 108.24,
+      "hits": 1
+    },
+    {
+      "vehicle": "switchback",
+      "ball": "blast",
+      "chain": "long",
+      "peak": 720.1,
+      "maximumObservedReach": 155.76,
+      "hits": 2
+    },
+    {
+      "vehicle": "switchback",
+      "ball": "blast",
+      "chain": "elastic",
+      "peak": 739.88,
+      "maximumObservedReach": 145.48,
+      "hits": 2
+    },
+    {
+      "vehicle": "switchback",
+      "ball": "twin",
+      "chain": "stock",
+      "peak": 718.63,
+      "maximumObservedReach": 132,
+      "hits": 1
+    },
+    {
+      "vehicle": "switchback",
+      "ball": "twin",
+      "chain": "short",
+      "peak": 688.96,
+      "maximumObservedReach": 108.24,
+      "hits": 1
+    },
+    {
+      "vehicle": "switchback",
+      "ball": "twin",
+      "chain": "long",
+      "peak": 720.88,
+      "maximumObservedReach": 155.76,
+      "hits": 2
+    },
+    {
+      "vehicle": "switchback",
+      "ball": "twin",
+      "chain": "elastic",
+      "peak": 716.24,
+      "maximumObservedReach": 145.48,
+      "hits": 2
+    },
+    {
+      "vehicle": "switchback",
+      "ball": "magnet",
+      "chain": "stock",
+      "peak": 718.35,
+      "maximumObservedReach": 132,
+      "hits": 2
+    },
+    {
+      "vehicle": "switchback",
+      "ball": "magnet",
+      "chain": "short",
+      "peak": 727.18,
+      "maximumObservedReach": 108.24,
+      "hits": 1
+    },
+    {
+      "vehicle": "switchback",
+      "ball": "magnet",
+      "chain": "long",
+      "peak": 705.54,
+      "maximumObservedReach": 155.76,
+      "hits": 1
+    },
+    {
+      "vehicle": "switchback",
+      "ball": "magnet",
+      "chain": "elastic",
+      "peak": 731.11,
+      "maximumObservedReach": 145.48,
+      "hits": 2
+    },
+    {
+      "vehicle": "switchback",
+      "ball": "yo-yo",
+      "chain": "stock",
+      "peak": 557.47,
+      "maximumObservedReach": 128.04,
+      "hits": 1
+    },
+    {
+      "vehicle": "switchback",
+      "ball": "yo-yo",
+      "chain": "short",
+      "peak": 603.36,
+      "maximumObservedReach": 104.99,
+      "hits": 1
+    },
+    {
+      "vehicle": "switchback",
+      "ball": "yo-yo",
+      "chain": "long",
+      "peak": 510.93,
+      "maximumObservedReach": 151.09,
+      "hits": 1
+    },
+    {
+      "vehicle": "switchback",
+      "ball": "yo-yo",
+      "chain": "elastic",
+      "peak": 591.8,
+      "maximumObservedReach": 141.11,
+      "hits": 1
+    },
+    {
+      "vehicle": "event-horizon",
+      "ball": "iron",
+      "chain": "stock",
+      "peak": 739.17,
+      "maximumObservedReach": 132,
+      "hits": 2
+    },
+    {
+      "vehicle": "event-horizon",
+      "ball": "iron",
+      "chain": "short",
+      "peak": 721.12,
+      "maximumObservedReach": 108.24,
+      "hits": 2
+    },
+    {
+      "vehicle": "event-horizon",
+      "ball": "iron",
+      "chain": "long",
+      "peak": 755.75,
+      "maximumObservedReach": 155.76,
+      "hits": 2
+    },
+    {
+      "vehicle": "event-horizon",
+      "ball": "iron",
+      "chain": "elastic",
+      "peak": 742.59,
+      "maximumObservedReach": 145.48,
+      "hits": 2
+    },
+    {
+      "vehicle": "event-horizon",
+      "ball": "heavy",
+      "chain": "stock",
+      "peak": 740.7,
+      "maximumObservedReach": 132,
+      "hits": 2
+    },
+    {
+      "vehicle": "event-horizon",
+      "ball": "heavy",
+      "chain": "short",
+      "peak": 724.6,
+      "maximumObservedReach": 108.24,
+      "hits": 2
+    },
+    {
+      "vehicle": "event-horizon",
+      "ball": "heavy",
+      "chain": "long",
+      "peak": 745.85,
+      "maximumObservedReach": 155.76,
+      "hits": 2
+    },
+    {
+      "vehicle": "event-horizon",
+      "ball": "heavy",
+      "chain": "elastic",
+      "peak": 740.16,
+      "maximumObservedReach": 145.48,
+      "hits": 2
+    },
+    {
+      "vehicle": "event-horizon",
+      "ball": "spike",
+      "chain": "stock",
+      "peak": 739.64,
+      "maximumObservedReach": 132,
+      "hits": 2
+    },
+    {
+      "vehicle": "event-horizon",
+      "ball": "spike",
+      "chain": "short",
+      "peak": 721.02,
+      "maximumObservedReach": 108.24,
+      "hits": 2
+    },
+    {
+      "vehicle": "event-horizon",
+      "ball": "spike",
+      "chain": "long",
+      "peak": 754.72,
+      "maximumObservedReach": 155.76,
+      "hits": 2
+    },
+    {
+      "vehicle": "event-horizon",
+      "ball": "spike",
+      "chain": "elastic",
+      "peak": 742.18,
+      "maximumObservedReach": 145.48,
+      "hits": 2
+    },
+    {
+      "vehicle": "event-horizon",
+      "ball": "arc",
+      "chain": "stock",
+      "peak": 738.63,
+      "maximumObservedReach": 132,
+      "hits": 2
+    },
+    {
+      "vehicle": "event-horizon",
+      "ball": "arc",
+      "chain": "short",
+      "peak": 721.4,
+      "maximumObservedReach": 108.24,
+      "hits": 2
+    },
+    {
+      "vehicle": "event-horizon",
+      "ball": "arc",
+      "chain": "long",
+      "peak": 760.08,
+      "maximumObservedReach": 155.76,
+      "hits": 2
+    },
+    {
+      "vehicle": "event-horizon",
+      "ball": "arc",
+      "chain": "elastic",
+      "peak": 743.89,
+      "maximumObservedReach": 145.48,
+      "hits": 2
+    },
+    {
+      "vehicle": "event-horizon",
+      "ball": "blast",
+      "chain": "stock",
+      "peak": 740.18,
+      "maximumObservedReach": 132,
+      "hits": 2
+    },
+    {
+      "vehicle": "event-horizon",
+      "ball": "blast",
+      "chain": "short",
+      "peak": 723.5,
+      "maximumObservedReach": 108.24,
+      "hits": 2
+    },
+    {
+      "vehicle": "event-horizon",
+      "ball": "blast",
+      "chain": "long",
+      "peak": 750.97,
+      "maximumObservedReach": 155.76,
+      "hits": 2
+    },
+    {
+      "vehicle": "event-horizon",
+      "ball": "blast",
+      "chain": "elastic",
+      "peak": 740.77,
+      "maximumObservedReach": 145.48,
+      "hits": 2
+    },
+    {
+      "vehicle": "event-horizon",
+      "ball": "twin",
+      "chain": "stock",
+      "peak": 732.78,
+      "maximumObservedReach": 132,
+      "hits": 2
+    },
+    {
+      "vehicle": "event-horizon",
+      "ball": "twin",
+      "chain": "short",
+      "peak": 726.07,
+      "maximumObservedReach": 108.24,
+      "hits": 2
+    },
+    {
+      "vehicle": "event-horizon",
+      "ball": "twin",
+      "chain": "long",
+      "peak": 766.26,
+      "maximumObservedReach": 155.76,
+      "hits": 2
+    },
+    {
+      "vehicle": "event-horizon",
+      "ball": "twin",
+      "chain": "elastic",
+      "peak": 745.93,
+      "maximumObservedReach": 145.48,
+      "hits": 2
+    },
+    {
+      "vehicle": "event-horizon",
+      "ball": "magnet",
+      "chain": "stock",
+      "peak": 739.35,
+      "maximumObservedReach": 132,
+      "hits": 2
+    },
+    {
+      "vehicle": "event-horizon",
+      "ball": "magnet",
+      "chain": "short",
+      "peak": 721.08,
+      "maximumObservedReach": 108.24,
+      "hits": 2
+    },
+    {
+      "vehicle": "event-horizon",
+      "ball": "magnet",
+      "chain": "long",
+      "peak": 755.36,
+      "maximumObservedReach": 155.76,
+      "hits": 2
+    },
+    {
+      "vehicle": "event-horizon",
+      "ball": "magnet",
+      "chain": "elastic",
+      "peak": 741.82,
+      "maximumObservedReach": 145.48,
+      "hits": 2
+    },
+    {
+      "vehicle": "event-horizon",
+      "ball": "yo-yo",
+      "chain": "stock",
+      "peak": 700.92,
+      "maximumObservedReach": 128.04,
+      "hits": 2
+    },
+    {
+      "vehicle": "event-horizon",
+      "ball": "yo-yo",
+      "chain": "short",
+      "peak": 709.12,
+      "maximumObservedReach": 104.99,
+      "hits": 2
+    },
+    {
+      "vehicle": "event-horizon",
+      "ball": "yo-yo",
+      "chain": "long",
+      "peak": 695.39,
+      "maximumObservedReach": 151.09,
+      "hits": 2
+    },
+    {
+      "vehicle": "event-horizon",
+      "ball": "yo-yo",
+      "chain": "elastic",
+      "peak": 729.65,
+      "maximumObservedReach": 141.11,
+      "hits": 2
+    }
+  ]
+}

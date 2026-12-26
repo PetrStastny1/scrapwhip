@@ -1,0 +1,114 @@
+{
+  "sha256": "251fda0ab1316b9ffbb76aac2cb7fa9ca543e49786ee2b7db957da299c137a7a",
+  "browser": "159.0.8154.112",
+  "methods": "Exact standalone web HTML cold-loaded on local HTTP with CDP throttle 4 Mb/s, 80 ms latency and cache off. Stress HTML copy is identical except QA hook that sets wave 8 and spawns 14 actual foes and twin perk in the production arena. Real inputs, SFX and original music, 16 samples each. Input-to-callback is not physical display latency; short GC heap snapshots are not leak-proof.",
+  "cold": [
+    {
+      "interactiveMs": 2041,
+      "transferBytes": 886112
+    },
+    {
+      "interactiveMs": 1978,
+      "transferBytes": 886112
+    },
+    {
+      "interactiveMs": 1968,
+      "transferBytes": 886112
+    }
+  ],
+  "heavy": [
+    {
+      "w": 907,
+      "h": 510,
+      "requestedDeviceDPR": 1,
+      "effectiveCanvasDPR": 1,
+      "canvasPixels": [
+        907,
+        510
+      ],
+      "canvasCSS": [
+        907,
+        510
+      ],
+      "cpu": 1,
+      "frames": 214,
+      "avgRafHz": 57.06,
+      "p95GapMs": 16.8,
+      "worstGapMs": 83.3,
+      "p95GameLoopMs": 7,
+      "p95InputToNextCallbackMs": 13.7,
+      "inputSamples": 16,
+      "heapStart": 3133204,
+      "heapEnd": 3629668,
+      "foesRange": [
+        6,
+        14
+      ],
+      "ballCount": 2,
+      "runSamples": 16,
+      "errors": []
+    },
+    {
+      "w": 390,
+      "h": 844,
+      "requestedDeviceDPR": 2,
+      "effectiveCanvasDPR": 1.65,
+      "canvasPixels": [
+        644,
+        1393
+      ],
+      "canvasCSS": [
+        390,
+        844
+      ],
+      "cpu": 1,
+      "frames": 215,
+      "avgRafHz": 53.5,
+      "p95GapMs": 33.4,
+      "worstGapMs": 83.4,
+      "p95GameLoopMs": 5.9,
+      "p95InputToNextCallbackMs": 8.5,
+      "inputSamples": 16,
+      "heapStart": 3167344,
+      "heapEnd": 3529180,
+      "foesRange": [
+        10,
+        14
+      ],
+      "ballCount": 2,
+      "runSamples": 16,
+      "errors": []
+    },
+    {
+      "w": 800,
+      "h": 450,
+      "requestedDeviceDPR": 1,
+      "effectiveCanvasDPR": 1,
+      "canvasPixels": [
+        800,
+        450
+      ],
+      "canvasCSS": [
+        800,
+        450
+      ],
+      "cpu": 4,
+      "frames": 75,
+      "avgRafHz": 12.13,
+      "p95GapMs": 150,
+      "worstGapMs": 183.3,
+      "p95GameLoopMs": 79.4,
+      "p95InputToNextCallbackMs": 112.6,
+      "inputSamples": 16,
+      "heapStart": 3302148,
+      "heapEnd": 3929832,
+      "foesRange": [
+        8,
+        14
+      ],
+      "ballCount": 2,
+      "runSamples": 16,
+      "errors": []
+    }
+  ]
+}

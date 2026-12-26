@@ -1,0 +1,77 @@
+{
+  "engine": "159.0.8154.112",
+  "device": "headless desktop Linux; not physical mobile",
+  "worlds": [
+    {
+      "world": "Salvage Yard",
+      "ms": 77.2,
+      "width": 2100,
+      "height": 1580
+    },
+    {
+      "world": "Dune Circuit",
+      "ms": 22,
+      "width": 2032,
+      "height": 1512
+    },
+    {
+      "world": "Pressworks",
+      "ms": 16.4,
+      "width": 2032,
+      "height": 1512
+    },
+    {
+      "world": "Glacier Quarry",
+      "ms": 23.8,
+      "width": 2100,
+      "height": 1580
+    },
+    {
+      "world": "Container Bay",
+      "ms": 17.2,
+      "width": 2100,
+      "height": 1580
+    },
+    {
+      "world": "Skyhook Site",
+      "ms": 13.3,
+      "width": 2032,
+      "height": 1512
+    },
+    {
+      "world": "Caldera Run",
+      "ms": 9.8,
+      "width": 2032,
+      "height": 1512
+    },
+    {
+      "world": "Neon Belt",
+      "ms": 7.5,
+      "width": 2032,
+      "height": 1512
+    },
+    {
+      "world": "Signal Depot",
+      "ms": 21,
+      "width": 2032,
+      "height": 1512
+    },
+    {
+      "world": "Ion Foundry",
+      "ms": 13,
+      "width": 2032,
+      "height": 1512
+    }
+  ],
+  "rigs": 12,
+  "bossRigs": 10,
+  "balls": 8,
+  "equipment": 18,
+  "tuningViews": 5,
+  "errors": [],
+  "checksums": {
+    "world-atlas.jpg": "e01e83edcf8558677a2322e1aeb5d447ef5528845d7309c93ac56a5acee7b1d6",
+    "rigs-and-balls.jpg": "b8c7a1b181c493ad02d28ef6459ed71dad43cfb14fab7a3ba106b9b9cc3673ce",
+    "equipment-and-tuning.jpg": "d51ba96506053ee26df733d4d7eb4ed62e335cd01e5c563c6b4c40c74e6ac299"
+  }
+}

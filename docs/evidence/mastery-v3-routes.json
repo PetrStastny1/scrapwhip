@@ -1,0 +1,4302 @@
+{
+  "tickRate": 120,
+  "method": "Production per-contract seed and unmodified fixed-step engine; input-only reference route and fresh independent replay of every recorded control stream. Per-level first successful reference variant, no state writes.",
+  "replayCount": 101,
+  "results": [
+    {
+      "id": "TRAIN",
+      "seed": 1009,
+      "policyVariant": 0,
+      "won": true,
+      "stars": 3,
+      "seconds": 4.38,
+      "firstObjective": 0.32,
+      "damage": 0,
+      "objectives": 4,
+      "total": 4,
+      "score": 1379,
+      "chainReactions": 0,
+      "lastStage": 4,
+      "lastObjective": "TRAIN:3:0",
+      "inputSHA256": "3047c1abedbd008de5ce8de778f9b02da2154beb4ee171a665fc9e0355af60e7",
+      "attempts": [
+        {
+          "variant": 0,
+          "won": true,
+          "stars": 3,
+          "seconds": 4.38
+        }
+      ]
+    },
+    {
+      "id": "W01-01",
+      "seed": 1009,
+      "policyVariant": 0,
+      "won": true,
+      "stars": 3,
+      "seconds": 0.84,
+      "firstObjective": 0.84,
+      "damage": 0,
+      "objectives": 1,
+      "total": 1,
+      "score": 590,
+      "chainReactions": 0,
+      "lastStage": 1,
+      "lastObjective": "W01-01:0:0",
+      "inputSHA256": "6ccb230134432b53ea0273dd532e9b64cffdec35649b22695df09bb6a01655fe",
+      "attempts": [
+        {
+          "variant": 0,
+          "won": true,
+          "stars": 3,
+          "seconds": 0.84
+        }
+      ]
+    },
+    {
+      "id": "W01-02",
+      "seed": 1010,
+      "policyVariant": 0,
+      "won": true,
+      "stars": 3,
+      "seconds": 2.55,
+      "firstObjective": 0.75,
+      "damage": 0,
+      "objectives": 3,
+      "total": 3,
+      "score": 933,
+      "chainReactions": 0,
+      "lastStage": 3,
+      "lastObjective": "W01-02:2:0",
+      "inputSHA256": "78de66b5d5bcf7315981cbe51658d0ca5898b1091290abd4edcd8d7bdcf30dc0",
+      "attempts": [
+        {
+          "variant": 0,
+          "won": true,
+          "stars": 3,
+          "seconds": 2.55
+        }
+      ]
+    },
+    {
+      "id": "W01-03",
+      "seed": 1011,
+      "policyVariant": 0,
+      "won": true,
+      "stars": 3,
+      "seconds": 4.34,
+      "firstObjective": 1.23,
+      "damage": 0,
+      "objectives": 3,
+      "total": 3,
+      "score": 986,
+      "chainReactions": 0,
+      "lastStage": 2,
+      "lastObjective": "W01-03:1:0",
+      "inputSHA256": "df4542a67750e12eaf77e8894ac8dfa9714852597dd44d6dfc3baf04d9b892bd",
+      "attempts": [
+        {
+          "variant": 0,
+          "won": true,
+          "stars": 3,
+          "seconds": 4.34
+        }
+      ]
+    },
+    {
+      "id": "W01-04",
+      "seed": 1012,
+      "policyVariant": 0,
+      "won": true,
+      "stars": 3,
+      "seconds": 3.14,
+      "firstObjective": 2.23,
+      "damage": 0,
+      "objectives": 2,
+      "total": 2,
+      "score": 990,
+      "chainReactions": 0,
+      "lastStage": 2,
+      "lastObjective": "W01-04:1:0",
+      "inputSHA256": "63a67ff66d216971fe23029e5f807c27346a2920a351085c59c40bddf2a11fcd",
+      "attempts": [
+        {
+          "variant": 0,
+          "won": true,
+          "stars": 3,
+          "seconds": 3.14
+        }
+      ]
+    },
+    {
+      "id": "W01-05",
+      "seed": 1013,
+      "policyVariant": 1,
+      "won": true,
+      "stars": 3,
+      "seconds": 2.62,
+      "firstObjective": 0.51,
+      "damage": 0,
+      "objectives": 3,
+      "total": 3,
+      "score": 1136,
+      "chainReactions": 1,
+      "lastStage": 3,
+      "lastObjective": "W01-05:2:0",
+      "inputSHA256": "604ca35213b7f47108c59893387206b684e9c71e1b3a307b7de646a6205a4f7d",
+      "attempts": [
+        {
+          "variant": 0,
+          "won": true,
+          "stars": 2,
+          "seconds": 6.73
+        },
+        {
+          "variant": 1,
+          "won": true,
+          "stars": 3,
+          "seconds": 2.62
+        }
+      ]
+    },
+    {
+      "id": "W01-06",
+      "seed": 1014,
+      "policyVariant": 0,
+      "won": true,
+      "stars": 3,
+      "seconds": 6.86,
+      "firstObjective": 0.36,
+      "damage": 0,
+      "objectives": 3,
+      "total": 3,
+      "score": 1324,
+      "chainReactions": 0,
+      "lastStage": 3,
+      "lastObjective": "W01-06:2:0",
+      "inputSHA256": "a96811a068d4fb06d003d1d849787395017fb7cbc2c376a7abf71480846f7827",
+      "attempts": [
+        {
+          "variant": 0,
+          "won": true,
+          "stars": 3,
+          "seconds": 6.86
+        }
+      ]
+    },
+    {
+      "id": "W01-07",
+      "seed": 1015,
+      "policyVariant": 0,
+      "won": true,
+      "stars": 3,
+      "seconds": 3.21,
+      "firstObjective": 1.61,
+      "damage": 0,
+      "objectives": 3,
+      "total": 3,
+      "score": 1008,
+      "chainReactions": 0,
+      "lastStage": 3,
+      "lastObjective": "W01-07:2:0",
+      "inputSHA256": "d634104770d34374903ce76e106d9f51eb462072e55cd94a8e1ba76c8bd4119d",
+      "attempts": [
+        {
+          "variant": 0,
+          "won": true,
+          "stars": 3,
+          "seconds": 3.21
+        }
+      ]
+    },
+    {
+      "id": "W01-08",
+      "seed": 1016,
+      "policyVariant": 0,
+      "won": true,
+      "stars": 3,
+      "seconds": 9.32,
+      "firstObjective": 2.77,
+      "damage": 1,
+      "objectives": 4,
+      "total": 4,
+      "score": 1409,
+      "chainReactions": 0,
+      "lastStage": 3,
+      "lastObjective": "W01-08:2:0",
+      "inputSHA256": "e1d2e111f8c1cd5cb80a115e43e251fbf455716fca7e8dd113dbc7039332e0d1",
+      "attempts": [
+        {
+          "variant": 0,
+          "won": true,
+          "stars": 3,
+          "seconds": 9.32
+        }
+      ]
+    },
+    {
+      "id": "W01-09",
+      "seed": 1017,
+      "policyVariant": 0,
+      "won": true,
+      "stars": 3,
+      "seconds": 7.45,
+      "firstObjective": 1.3,
+      "damage": 0,
+      "objectives": 4,
+      "total": 4,
+      "score": 1273,
+      "chainReactions": 1,
+      "lastStage": 3,
+      "lastObjective": "W01-09:2:0",
+      "inputSHA256": "5ef96c227e64b2bf09850530a59b4ff1791b3c906c6b26505db51402d0c9afe9",
+      "attempts": [
+        {
+          "variant": 0,
+          "won": true,
+          "stars": 3,
+          "seconds": 7.45
+        }
+      ]
+    },
+    {
+      "id": "W01-10",
+      "seed": 1018,
+      "policyVariant": 3,
+      "won": true,
+      "stars": 3,
+      "seconds": 4.61,
+      "firstObjective": 1.02,
+      "damage": 1,
+      "objectives": 2,
+      "total": 2,
+      "score": 2057,
+      "chainReactions": 0,
+      "lastStage": 2,
+      "lastObjective": "W01-10:1:0",
+      "inputSHA256": "23da6c6a75b8f2101c530bab2669a65a35dd15c100d52b99531b3d702dac3d49",
+      "attempts": [
+        {
+          "variant": 0,
+          "won": true,
+          "stars": 2,
+          "seconds": 6.38
+        },
+        {
+          "variant": 1,
+          "won": true,
+          "stars": 2,
+          "seconds": 5.13
+        },
+        {
+          "variant": 2,
+          "won": true,
+          "stars": 2,
+          "seconds": 5.59
+        },
+        {
+          "variant": 3,
+          "won": true,
+          "stars": 3,
+          "seconds": 4.61
+        }
+      ]
+    },
+    {
+      "id": "W02-01",
+      "seed": 2028,
+      "policyVariant": 0,
+      "won": true,
+      "stars": 3,
+      "seconds": 2.75,
+      "firstObjective": 1.08,
+      "damage": 0,
+      "objectives": 3,
+      "total": 3,
+      "score": 921,
+      "chainReactions": 0,
+      "lastStage": 3,
+      "lastObjective": "W02-01:2:0",
+      "inputSHA256": "dde1d11694ae3d5360a3fdd03d6be1eb3b82448b2854eb7a03c369b0bfe56aa0",
+      "attempts": [
+        {
+          "variant": 0,
+          "won": true,
+          "stars": 3,
+          "seconds": 2.75
+        }
+      ]
+    },
+    {
+      "id": "W02-02",
+      "seed": 2029,
+      "policyVariant": 0,
+      "won": true,
+      "stars": 3,
+      "seconds": 5.53,
+      "firstObjective": 2.62,
+      "damage": 0,
+      "objectives": 3,
+      "total": 3,
+      "score": 1158,
+      "chainReactions": 0,
+      "lastStage": 3,
+      "lastObjective": "W02-02:2:0",
+      "inputSHA256": "8e9c028ab23261b03df4edc2dba59049014d44458bf5901d3e1fb2a72afa6c1f",
+      "attempts": [
+        {
+          "variant": 0,
+          "won": true,
+          "stars": 3,
+          "seconds": 5.53
+        }
+      ]
+    },
+    {
+      "id": "W02-03",
+      "seed": 2030,
+      "policyVariant": 0,
+      "won": true,
+      "stars": 3,
+      "seconds": 3.57,
+      "firstObjective": 0.29,
+      "damage": 0,
+      "objectives": 5,
+      "total": 5,
+      "score": 1313,
+      "chainReactions": 0,
+      "lastStage": 5,
+      "lastObjective": "W02-03:4:0",
+      "inputSHA256": "ab6a5617d6c6d54efdcfc50a459c07a9c8ee93902969e27973c6d8af2276870d",
+      "attempts": [
+        {
+          "variant": 0,
+          "won": true,
+          "stars": 3,
+          "seconds": 3.57
+        }
+      ]
+    },
+    {
+      "id": "W02-04",
+      "seed": 2031,
+      "policyVariant": 0,
+      "won": true,
+      "stars": 3,
+      "seconds": 8.09,
+      "firstObjective": 3.8,
+      "damage": 1,
+      "objectives": 3,
+      "total": 3,
+      "score": 1070,
+      "chainReactions": 0,
+      "lastStage": 3,
+      "lastObjective": "W02-04:2:0",
+      "inputSHA256": "b10884c4061c3515592b3c2851c8ac51fe65f7201d9cb1b078facd819fdcac3c",
+      "attempts": [
+        {
+          "variant": 0,
+          "won": true,
+          "stars": 3,
+          "seconds": 8.09
+        }
+      ]
+    },
+    {
+      "id": "W02-05",
+      "seed": 2032,
+      "policyVariant": 0,
+      "won": true,
+      "stars": 3,
+      "seconds": 2.82,
+      "firstObjective": 0.74,
+      "damage": 0,
+      "objectives": 3,
+      "total": 3,
+      "score": 1146,
+      "chainReactions": 0,
+      "lastStage": 3,
+      "lastObjective": "W02-05:2:0",
+      "inputSHA256": "22f3dca32b1bff60f680930cc204ea784e8c3205375ae6c183b7256f3a04df38",
+      "attempts": [
+        {
+          "variant": 0,
+          "won": true,
+          "stars": 3,
+          "seconds": 2.82
+        }
+      ]
+    },
+    {
+      "id": "W02-06",
+      "seed": 2033,
+      "policyVariant": 1,
+      "won": true,
+      "stars": 3,
+      "seconds": 7.73,
+      "firstObjective": 2.53,
+      "damage": 0,
+      "objectives": 4,
+      "total": 4,
+      "score": 1444,
+      "chainReactions": 1,
+      "lastStage": 3,
+      "lastObjective": "W02-06:2:0",
+      "inputSHA256": "b0d5583bd710ca9fd1bada6cc22da4992c0cba9a7877ec728b5b14282134feeb",
+      "attempts": [
+        {
+          "variant": 0,
+          "won": true,
+          "stars": 2,
+          "seconds": 14.12
+        },
+        {
+          "variant": 1,
+          "won": true,
+          "stars": 3,
+          "seconds": 7.73
+        }
+      ]
+    },
+    {
+      "id": "W02-07",
+      "seed": 2034,
+      "policyVariant": 0,
+      "won": true,
+      "stars": 3,
+      "seconds": 6.55,
+      "firstObjective": 5.02,
+      "damage": 1,
+      "objectives": 2,
+      "total": 2,
+      "score": 1118,
+      "chainReactions": 0,
+      "lastStage": 2,
+      "lastObjective": "W02-07:1:0",
+      "inputSHA256": "37878ef6e0d7cd5837dbc2ae40b97823a6cab7f33dd73339d46ac0d2344fd23e",
+      "attempts": [
+        {
+          "variant": 0,
+          "won": true,
+          "stars": 3,
+          "seconds": 6.55
+        }
+      ]
+    },
+    {
+      "id": "W02-08",
+      "seed": 2035,
+      "policyVariant": 0,
+      "won": true,
+      "stars": 3,
+      "seconds": 6.01,
+      "firstObjective": 1.52,
+      "damage": 0,
+      "objectives": 4,
+      "total": 4,
+      "score": 1384,
+      "chainReactions": 0,
+      "lastStage": 4,
+      "lastObjective": "W02-08:3:0",
+      "inputSHA256": "1e63c03857fb851181cf859f2bd894b86243566f99328cd65b9445d807cfd8b9",
+      "attempts": [
+        {
+          "variant": 0,
+          "won": true,
+          "stars": 3,
+          "seconds": 6.01
+        }
+      ]
+    },
+    {
+      "id": "W02-09",
+      "seed": 2036,
+      "policyVariant": 0,
+      "won": true,
+      "stars": 3,
+      "seconds": 3.85,
+      "firstObjective": 1.57,
+      "damage": 0,
+      "objectives": 5,
+      "total": 5,
+      "score": 1447,
+      "chainReactions": 1,
+      "lastStage": 5,
+      "lastObjective": "W02-09:4:0",
+      "inputSHA256": "c3e5c9ec937b35c26f301aec1ea478dc62eef5ef3e80bc5b7458d1d4475500e6",
+      "attempts": [
+        {
+          "variant": 0,
+          "won": true,
+          "stars": 3,
+          "seconds": 3.85
+        }
+      ]
+    },
+    {
+      "id": "W02-10",
+      "seed": 2037,
+      "policyVariant": 1,
+      "won": true,
+      "stars": 3,
+      "seconds": 4.86,
+      "firstObjective": 0.72,
+      "damage": 1,
+      "objectives": 3,
+      "total": 3,
+      "score": 2204,
+      "chainReactions": 0,
+      "lastStage": 3,
+      "lastObjective": "W02-10:2:0",
+      "inputSHA256": "ba33125dbd4326918a1fd76f1c6dd38d695d7a2d4403510ef337f67b74eaec1b",
+      "attempts": [
+        {
+          "variant": 0,
+          "won": true,
+          "stars": 2,
+          "seconds": 6.23
+        },
+        {
+          "variant": 1,
+          "won": true,
+          "stars": 3,
+          "seconds": 4.86
+        }
+      ]
+    },
+    {
+      "id": "W03-01",
+      "seed": 3047,
+      "policyVariant": 0,
+      "won": true,
+      "stars": 3,
+      "seconds": 2.27,
+      "firstObjective": 0.27,
+      "damage": 0,
+      "objectives": 3,
+      "total": 3,
+      "score": 975,
+      "chainReactions": 0,
+      "lastStage": 3,
+      "lastObjective": "W03-01:2:0",
+      "inputSHA256": "547ed98183ee5dbf823ca24d8dbec2d53213d8ed69bd30cadc8955dee7a1ae10",
+      "attempts": [
+        {
+          "variant": 0,
+          "won": true,
+          "stars": 3,
+          "seconds": 2.27
+        }
+      ]
+    },
+    {
+      "id": "W03-02",
+      "seed": 3048,
+      "policyVariant": 0,
+      "won": true,
+      "stars": 3,
+      "seconds": 5.55,
+      "firstObjective": 1.25,
+      "damage": 0,
+      "objectives": 2,
+      "total": 2,
+      "score": 943,
+      "chainReactions": 1,
+      "lastStage": 2,
+      "lastObjective": "W03-02:1:0",
+      "inputSHA256": "b70bacc21836049e2db7f3663c96cb7a8e0f761339f22d760467f05d030b4bf5",
+      "attempts": [
+        {
+          "variant": 0,
+          "won": true,
+          "stars": 3,
+          "seconds": 5.55
+        }
+      ]
+    },
+    {
+      "id": "W03-03",
+      "seed": 3049,
+      "policyVariant": 0,
+      "won": true,
+      "stars": 3,
+      "seconds": 6.23,
+      "firstObjective": 0.71,
+      "damage": 0,
+      "objectives": 3,
+      "total": 3,
+      "score": 909,
+      "chainReactions": 0,
+      "lastStage": 3,
+      "lastObjective": "W03-03:2:0",
+      "inputSHA256": "ef96e038b89b7efd762ba3ac0ceecd88ed1d880ed13ed295d0aabcde34a87689",
+      "attempts": [
+        {
+          "variant": 0,
+          "won": true,
+          "stars": 3,
+          "seconds": 6.23
+        }
+      ]
+    },
+    {
+      "id": "W03-04",
+      "seed": 3050,
+      "policyVariant": 0,
+      "won": true,
+      "stars": 3,
+      "seconds": 5.22,
+      "firstObjective": 2.69,
+      "damage": 0,
+      "objectives": 2,
+      "total": 2,
+      "score": 1027,
+      "chainReactions": 0,
+      "lastStage": 2,
+      "lastObjective": "W03-04:1:0",
+      "inputSHA256": "ab6ed4b045b3af45a1ac0484977404a3a356f1c85a28f6d61cd9292fa81337bf",
+      "attempts": [
+        {
+          "variant": 0,
+          "won": true,
+          "stars": 3,
+          "seconds": 5.22
+        }
+      ]
+    },
+    {
+      "id": "W03-05",
+      "seed": 3051,
+      "policyVariant": 0,
+      "won": true,
+      "stars": 3,
+      "seconds": 7.98,
+      "firstObjective": 1.23,
+      "damage": 0,
+      "objectives": 4,
+      "total": 4,
+      "score": 1295,
+      "chainReactions": 1,
+      "lastStage": 3,
+      "lastObjective": "W03-05:2:0",
+      "inputSHA256": "7b46dd892340a8e16effd776f870f75bcd4dbedcef38251f5aaed172039f4d80",
+      "attempts": [
+        {
+          "variant": 0,
+          "won": true,
+          "stars": 3,
+          "seconds": 7.98
+        }
+      ]
+    },
+    {
+      "id": "W03-06",
+      "seed": 3052,
+      "policyVariant": 5,
+      "won": true,
+      "stars": 3,
+      "seconds": 5.48,
+      "firstObjective": 0.77,
+      "damage": 0,
+      "objectives": 4,
+      "total": 4,
+      "score": 1372,
+      "chainReactions": 0,
+      "lastStage": 4,
+      "lastObjective": "W03-06:3:0",
+      "inputSHA256": "ad4af2870f25f9b42d3bbf32795afd81ff5f286216e70674a559028fc7cba306",
+      "attempts": [
+        {
+          "variant": 0,
+          "won": true,
+          "stars": 2,
+          "seconds": 5.08
+        },
+        {
+          "variant": 1,
+          "won": true,
+          "stars": 2,
+          "seconds": 5.08
+        },
+        {
+          "variant": 2,
+          "won": true,
+          "stars": 2,
+          "seconds": 5.08
+        },
+        {
+          "variant": 3,
+          "won": true,
+          "stars": 2,
+          "seconds": 5.08
+        },
+        {
+          "variant": 4,
+          "won": true,
+          "stars": 2,
+          "seconds": 5.08
+        },
+        {
+          "variant": 5,
+          "won": true,
+          "stars": 3,
+          "seconds": 5.48
+        }
+      ]
+    },
+    {
+      "id": "W03-07",
+      "seed": 3053,
+      "policyVariant": 0,
+      "won": true,
+      "stars": 3,
+      "seconds": 4.48,
+      "firstObjective": 1.05,
+      "damage": 0,
+      "objectives": 3,
+      "total": 3,
+      "score": 1048,
+      "chainReactions": 0,
+      "lastStage": 3,
+      "lastObjective": "W03-07:2:0",
+      "inputSHA256": "28d10c42ac21aeb102ea483323ed1e611a1cfaae8bae83b16c441ad403c8ee8f",
+      "attempts": [
+        {
+          "variant": 0,
+          "won": true,
+          "stars": 3,
+          "seconds": 4.48
+        }
+      ]
+    },
+    {
+      "id": "W03-08",
+      "seed": 3054,
+      "policyVariant": 0,
+      "won": true,
+      "stars": 3,
+      "seconds": 6.18,
+      "firstObjective": 1.57,
+      "damage": 0,
+      "objectives": 3,
+      "total": 3,
+      "score": 1082,
+      "chainReactions": 1,
+      "lastStage": 3,
+      "lastObjective": "W03-08:2:0",
+      "inputSHA256": "16f4369f6d4b1e7a214eb6122ecd92f4e6b86f79de5c6f3e9215b4db9a63b6ad",
+      "attempts": [
+        {
+          "variant": 0,
+          "won": true,
+          "stars": 3,
+          "seconds": 6.18
+        }
+      ]
+    },
+    {
+      "id": "W03-09",
+      "seed": 3055,
+      "policyVariant": 0,
+      "won": true,
+      "stars": 3,
+      "seconds": 7.44,
+      "firstObjective": 2.44,
+      "damage": 0,
+      "objectives": 4,
+      "total": 4,
+      "score": 1702,
+      "chainReactions": 0,
+      "lastStage": 4,
+      "lastObjective": "W03-09:3:0",
+      "inputSHA256": "e3e1e08adad026182f8ea6015b3880a78683172cfe52619802396662cb2c8e94",
+      "attempts": [
+        {
+          "variant": 0,
+          "won": true,
+          "stars": 3,
+          "seconds": 7.44
+        }
+      ]
+    },
+    {
+      "id": "W03-10",
+      "seed": 3056,
+      "policyVariant": 6,
+      "won": true,
+      "stars": 3,
+      "seconds": 15.57,
+      "firstObjective": 3.26,
+      "damage": 0,
+      "objectives": 3,
+      "total": 3,
+      "score": 2265,
+      "chainReactions": 1,
+      "lastStage": 3,
+      "lastObjective": "W03-10:2:0",
+      "inputSHA256": "8fea2a26c5d009934ef3655974e0f493b55b9a6fece25df401b8d833b870977a",
+      "attempts": [
+        {
+          "variant": 0,
+          "won": true,
+          "stars": 2,
+          "seconds": 6.84
+        },
+        {
+          "variant": 1,
+          "won": true,
+          "stars": 2,
+          "seconds": 5.28
+        },
+        {
+          "variant": 2,
+          "won": true,
+          "stars": 2,
+          "seconds": 15.85
+        },
+        {
+          "variant": 3,
+          "won": true,
+          "stars": 2,
+          "seconds": 9.57
+        },
+        {
+          "variant": 4,
+          "won": true,
+          "stars": 2,
+          "seconds": 15.77
+        },
+        {
+          "variant": 5,
+          "won": true,
+          "stars": 2,
+          "seconds": 8.73
+        },
+        {
+          "variant": 6,
+          "won": true,
+          "stars": 3,
+          "seconds": 15.57
+        }
+      ]
+    },
+    {
+      "id": "W04-01",
+      "seed": 4066,
+      "policyVariant": 0,
+      "won": true,
+      "stars": 3,
+      "seconds": 2.08,
+      "firstObjective": 0.36,
+      "damage": 0,
+      "objectives": 3,
+      "total": 3,
+      "score": 929,
+      "chainReactions": 0,
+      "lastStage": 3,
+      "lastObjective": "W04-01:2:0",
+      "inputSHA256": "8a093643fe51acedc3075d5beb1ef8909c814006d6e924e4e86d750c18001581",
+      "attempts": [
+        {
+          "variant": 0,
+          "won": true,
+          "stars": 3,
+          "seconds": 2.08
+        }
+      ]
+    },
+    {
+      "id": "W04-02",
+      "seed": 4067,
+      "policyVariant": 0,
+      "won": true,
+      "stars": 3,
+      "seconds": 1.52,
+      "firstObjective": 0.47,
+      "damage": 0,
+      "objectives": 3,
+      "total": 3,
+      "score": 918,
+      "chainReactions": 0,
+      "lastStage": 3,
+      "lastObjective": "W04-02:2:0",
+      "inputSHA256": "dfabab1d586da2f6ea9861aada8cf550b929ce87fad70e05d2a69c14428f98e5",
+      "attempts": [
+        {
+          "variant": 0,
+          "won": true,
+          "stars": 3,
+          "seconds": 1.52
+        }
+      ]
+    },
+    {
+      "id": "W04-03",
+      "seed": 4068,
+      "policyVariant": 0,
+      "won": true,
+      "stars": 3,
+      "seconds": 6.87,
+      "firstObjective": 5.69,
+      "damage": 0,
+      "objectives": 2,
+      "total": 2,
+      "score": 1092,
+      "chainReactions": 0,
+      "lastStage": 2,
+      "lastObjective": "W04-03:1:0",
+      "inputSHA256": "24e605202b4f2b3571236bac6fdbcc61253e93b517e8e0f8d8193ac32ea96077",
+      "attempts": [
+        {
+          "variant": 0,
+          "won": true,
+          "stars": 3,
+          "seconds": 6.87
+        }
+      ]
+    },
+    {
+      "id": "W04-04",
+      "seed": 4069,
+      "policyVariant": 0,
+      "won": true,
+      "stars": 3,
+      "seconds": 4.98,
+      "firstObjective": 1.44,
+      "damage": 0,
+      "objectives": 4,
+      "total": 4,
+      "score": 1200,
+      "chainReactions": 1,
+      "lastStage": 4,
+      "lastObjective": "W04-04:3:0",
+      "inputSHA256": "750282ef881808c9cf9793a52a25c0320597a8f0d92296c39ac183158fae2473",
+      "attempts": [
+        {
+          "variant": 0,
+          "won": true,
+          "stars": 3,
+          "seconds": 4.98
+        }
+      ]
+    },
+    {
+      "id": "W04-05",
+      "seed": 4070,
+      "policyVariant": 0,
+      "won": true,
+      "stars": 3,
+      "seconds": 5.02,
+      "firstObjective": 2.27,
+      "damage": 0,
+      "objectives": 3,
+      "total": 3,
+      "score": 1408,
+      "chainReactions": 0,
+      "lastStage": 3,
+      "lastObjective": "W04-05:2:0",
+      "inputSHA256": "d65e8634c2b53786e90eed788506bd7c4c703e157c8b62e8f44c24d40033460d",
+      "attempts": [
+        {
+          "variant": 0,
+          "won": true,
+          "stars": 3,
+          "seconds": 5.02
+        }
+      ]
+    },
+    {
+      "id": "W04-06",
+      "seed": 4071,
+      "policyVariant": 3,
+      "won": true,
+      "stars": 3,
+      "seconds": 5.47,
+      "firstObjective": 1.08,
+      "damage": 0,
+      "objectives": 3,
+      "total": 3,
+      "score": 1255,
+      "chainReactions": 0,
+      "lastStage": 2,
+      "lastObjective": "W04-06:1:0",
+      "inputSHA256": "83612c2993fef2400190230f9f9773bcbff154984c3e56a74dcca7cdd4f66fdb",
+      "attempts": [
+        {
+          "variant": 0,
+          "won": true,
+          "stars": 2,
+          "seconds": 7.99
+        },
+        {
+          "variant": 1,
+          "won": true,
+          "stars": 2,
+          "seconds": 6.08
+        },
+        {
+          "variant": 2,
+          "won": true,
+          "stars": 2,
+          "seconds": 5.92
+        },
+        {
+          "variant": 3,
+          "won": true,
+          "stars": 3,
+          "seconds": 5.47
+        }
+      ]
+    },
+    {
+      "id": "W04-07",
+      "seed": 4072,
+      "policyVariant": 2,
+      "won": true,
+      "stars": 3,
+      "seconds": 5.33,
+      "firstObjective": 1.37,
+      "damage": 0,
+      "objectives": 4,
+      "total": 4,
+      "score": 1351,
+      "chainReactions": 0,
+      "lastStage": 3,
+      "lastObjective": "W04-07:2:0",
+      "inputSHA256": "ead70de708495c8c9ecf66d75a590113ac1710107ca8b0e787a365a6d14d5e57",
+      "attempts": [
+        {
+          "variant": 0,
+          "won": true,
+          "stars": 2,
+          "seconds": 7.01
+        },
+        {
+          "variant": 1,
+          "won": true,
+          "stars": 2,
+          "seconds": 6.85
+        },
+        {
+          "variant": 2,
+          "won": true,
+          "stars": 3,
+          "seconds": 5.33
+        }
+      ]
+    },
+    {
+      "id": "W04-08",
+      "seed": 4073,
+      "policyVariant": 0,
+      "won": true,
+      "stars": 3,
+      "seconds": 8.65,
+      "firstObjective": 2.44,
+      "damage": 0,
+      "objectives": 3,
+      "total": 3,
+      "score": 1264,
+      "chainReactions": 0,
+      "lastStage": 3,
+      "lastObjective": "W04-08:2:0",
+      "inputSHA256": "4ffabe414a2ee9d96b3ac90cd6407d5117dcc4eeb13939decab323668e41063e",
+      "attempts": [
+        {
+          "variant": 0,
+          "won": true,
+          "stars": 3,
+          "seconds": 8.65
+        }
+      ]
+    },
+    {
+      "id": "W04-09",
+      "seed": 4074,
+      "policyVariant": 0,
+      "won": true,
+      "stars": 3,
+      "seconds": 7.88,
+      "firstObjective": 2.62,
+      "damage": 0,
+      "objectives": 4,
+      "total": 4,
+      "score": 1556,
+      "chainReactions": 0,
+      "lastStage": 4,
+      "lastObjective": "W04-09:3:0",
+      "inputSHA256": "92da0ceae7b73740b25f9e115113a0cc2cd10fe2ffe3cd3b2f8ec33ba37d71c1",
+      "attempts": [
+        {
+          "variant": 0,
+          "won": true,
+          "stars": 3,
+          "seconds": 7.88
+        }
+      ]
+    },
+    {
+      "id": "W04-10",
+      "seed": 4075,
+      "policyVariant": 5,
+      "won": true,
+      "stars": 3,
+      "seconds": 9.76,
+      "firstObjective": 1.92,
+      "damage": 0,
+      "objectives": 3,
+      "total": 3,
+      "score": 2457,
+      "chainReactions": 0,
+      "lastStage": 3,
+      "lastObjective": "W04-10:2:0",
+      "inputSHA256": "a07bc5b06747f8b12f7a0c112d10f1df1209bf89f5884cbe5ee20265bfca09cc",
+      "attempts": [
+        {
+          "variant": 0,
+          "won": true,
+          "stars": 2,
+          "seconds": 9.07
+        },
+        {
+          "variant": 1,
+          "won": true,
+          "stars": 2,
+          "seconds": 7.92
+        },
+        {
+          "variant": 2,
+          "won": true,
+          "stars": 2,
+          "seconds": 6.93
+        },
+        {
+          "variant": 3,
+          "won": true,
+          "stars": 2,
+          "seconds": 12.5
+        },
+        {
+          "variant": 4,
+          "won": true,
+          "stars": 2,
+          "seconds": 9.49
+        },
+        {
+          "variant": 5,
+          "won": true,
+          "stars": 3,
+          "seconds": 9.76
+        }
+      ]
+    },
+    {
+      "id": "W05-01",
+      "seed": 5085,
+      "policyVariant": 0,
+      "won": true,
+      "stars": 3,
+      "seconds": 3.26,
+      "firstObjective": 0.77,
+      "damage": 0,
+      "objectives": 4,
+      "total": 4,
+      "score": 1093,
+      "chainReactions": 0,
+      "lastStage": 4,
+      "lastObjective": "W05-01:3:0",
+      "inputSHA256": "d47ee18432cfe2214742eb9c769fcfff49ca03fed5edae666071f571258a1a4c",
+      "attempts": [
+        {
+          "variant": 0,
+          "won": true,
+          "stars": 3,
+          "seconds": 3.26
+        }
+      ]
+    },
+    {
+      "id": "W05-02",
+      "seed": 5086,
+      "policyVariant": 0,
+      "won": true,
+      "stars": 3,
+      "seconds": 5,
+      "firstObjective": 3.41,
+      "damage": 0,
+      "objectives": 2,
+      "total": 2,
+      "score": 1218,
+      "chainReactions": 0,
+      "lastStage": 2,
+      "lastObjective": "W05-02:1:0",
+      "inputSHA256": "9d752dacdf5ba881cc5e0ad79fc6f6fe5d683d0f2855429ee40522c392c49d4d",
+      "attempts": [
+        {
+          "variant": 0,
+          "won": true,
+          "stars": 3,
+          "seconds": 5
+        }
+      ]
+    },
+    {
+      "id": "W05-03",
+      "seed": 5087,
+      "policyVariant": 0,
+      "won": true,
+      "stars": 3,
+      "seconds": 5.43,
+      "firstObjective": 5.03,
+      "damage": 0,
+      "objectives": 2,
+      "total": 2,
+      "score": 1073,
+      "chainReactions": 0,
+      "lastStage": 2,
+      "lastObjective": "W05-03:1:0",
+      "inputSHA256": "99ea47d746261345aff74684168c77a20bbe1ac2fa2af0a1538f97723ac73401",
+      "attempts": [
+        {
+          "variant": 0,
+          "won": true,
+          "stars": 3,
+          "seconds": 5.43
+        }
+      ]
+    },
+    {
+      "id": "W05-04",
+      "seed": 5088,
+      "policyVariant": 0,
+      "won": true,
+      "stars": 3,
+      "seconds": 8.68,
+      "firstObjective": 1.11,
+      "damage": 0,
+      "objectives": 3,
+      "total": 3,
+      "score": 1033,
+      "chainReactions": 1,
+      "lastStage": 3,
+      "lastObjective": "W05-04:2:0",
+      "inputSHA256": "7fb4c544f812537294cdeb8ff5a91a12f6bc13cab9cd06a9c5f92b153c263fdd",
+      "attempts": [
+        {
+          "variant": 0,
+          "won": true,
+          "stars": 3,
+          "seconds": 8.68
+        }
+      ]
+    },
+    {
+      "id": "W05-05",
+      "seed": 5089,
+      "policyVariant": 0,
+      "won": true,
+      "stars": 3,
+      "seconds": 11.67,
+      "firstObjective": 2.28,
+      "damage": 0,
+      "objectives": 4,
+      "total": 4,
+      "score": 1601,
+      "chainReactions": 0,
+      "lastStage": 3,
+      "lastObjective": "W05-05:2:0",
+      "inputSHA256": "3cd885c5fa90fd97f9ec3b5e690ebc2bdd11e91807acf713d2db418106ed46bd",
+      "attempts": [
+        {
+          "variant": 0,
+          "won": true,
+          "stars": 3,
+          "seconds": 11.67
+        }
+      ]
+    },
+    {
+      "id": "W05-06",
+      "seed": 5090,
+      "policyVariant": 5,
+      "won": true,
+      "stars": 3,
+      "seconds": 6.83,
+      "firstObjective": 2.17,
+      "damage": 0,
+      "objectives": 4,
+      "total": 4,
+      "score": 1251,
+      "chainReactions": 0,
+      "lastStage": 4,
+      "lastObjective": "W05-06:3:0",
+      "inputSHA256": "06502441d839b92c4ff2ba94a8b9988ce3f6e8b9a463f93dbc813c1f68def792",
+      "attempts": [
+        {
+          "variant": 0,
+          "won": true,
+          "stars": 2,
+          "seconds": 6.84
+        },
+        {
+          "variant": 1,
+          "won": true,
+          "stars": 2,
+          "seconds": 6.84
+        },
+        {
+          "variant": 2,
+          "won": true,
+          "stars": 2,
+          "seconds": 6.84
+        },
+        {
+          "variant": 3,
+          "won": true,
+          "stars": 2,
+          "seconds": 6.84
+        },
+        {
+          "variant": 4,
+          "won": true,
+          "stars": 2,
+          "seconds": 6.84
+        },
+        {
+          "variant": 5,
+          "won": true,
+          "stars": 3,
+          "seconds": 6.83
+        }
+      ]
+    },
+    {
+      "id": "W05-07",
+      "seed": 5091,
+      "policyVariant": 0,
+      "won": true,
+      "stars": 3,
+      "seconds": 6.89,
+      "firstObjective": 1.06,
+      "damage": 0,
+      "objectives": 3,
+      "total": 3,
+      "score": 1366,
+      "chainReactions": 0,
+      "lastStage": 3,
+      "lastObjective": "W05-07:2:0",
+      "inputSHA256": "71c9fa9e30bee02dfbb799c4037e89680cc8ccf28475cd7661e93a70d36cc60e",
+      "attempts": [
+        {
+          "variant": 0,
+          "won": true,
+          "stars": 3,
+          "seconds": 6.89
+        }
+      ]
+    },
+    {
+      "id": "W05-08",
+      "seed": 5092,
+      "policyVariant": 1,
+      "won": true,
+      "stars": 3,
+      "seconds": 8.24,
+      "firstObjective": 1.01,
+      "damage": 0,
+      "objectives": 3,
+      "total": 3,
+      "score": 1334,
+      "chainReactions": 0,
+      "lastStage": 3,
+      "lastObjective": "W05-08:2:0",
+      "inputSHA256": "33974ed5dc58d12e43379f5eca97e5c2da1b68583c1377879edb1b71f4867840",
+      "attempts": [
+        {
+          "variant": 0,
+          "won": true,
+          "stars": 2,
+          "seconds": 8.35
+        },
+        {
+          "variant": 1,
+          "won": true,
+          "stars": 3,
+          "seconds": 8.24
+        }
+      ]
+    },
+    {
+      "id": "W05-09",
+      "seed": 5093,
+      "policyVariant": 0,
+      "won": true,
+      "stars": 3,
+      "seconds": 13.35,
+      "firstObjective": 1.27,
+      "damage": 0,
+      "objectives": 5,
+      "total": 5,
+      "score": 1865,
+      "chainReactions": 1,
+      "lastStage": 5,
+      "lastObjective": "W05-09:4:0",
+      "inputSHA256": "25c24f55a947b4bf175dd9ad3a1993fb119c5f357bd1ae4fa0c44f55422f643d",
+      "attempts": [
+        {
+          "variant": 0,
+          "won": true,
+          "stars": 3,
+          "seconds": 13.35
+        }
+      ]
+    },
+    {
+      "id": "W05-10",
+      "seed": 5094,
+      "policyVariant": 5,
+      "won": true,
+      "stars": 3,
+      "seconds": 12.12,
+      "firstObjective": 1.22,
+      "damage": 0,
+      "objectives": 3,
+      "total": 3,
+      "score": 2285,
+      "chainReactions": 1,
+      "lastStage": 3,
+      "lastObjective": "W05-10:2:0",
+      "inputSHA256": "b53e5e50a6121cf991c4464803d9e8d595560fca2b1165551af3c4f9d06906d9",
+      "attempts": [
+        {
+          "variant": 0,
+          "won": true,
+          "stars": 2,
+          "seconds": 12.54
+        },
+        {
+          "variant": 1,
+          "won": true,
+          "stars": 2,
+          "seconds": 9.1
+        },
+        {
+          "variant": 2,
+          "won": true,
+          "stars": 2,
+          "seconds": 17.54
+        },
+        {
+          "variant": 3,
+          "won": true,
+          "stars": 2,
+          "seconds": 10.03
+        },
+        {
+          "variant": 4,
+          "won": true,
+          "stars": 2,
+          "seconds": 15.42
+        },
+        {
+          "variant": 5,
+          "won": true,
+          "stars": 3,
+          "seconds": 12.12
+        }
+      ]
+    },
+    {
+      "id": "W06-01",
+      "seed": 6104,
+      "policyVariant": 0,
+      "won": true,
+      "stars": 3,
+      "seconds": 2.67,
+      "firstObjective": 0.32,
+      "damage": 0,
+      "objectives": 3,
+      "total": 3,
+      "score": 958,
+      "chainReactions": 0,
+      "lastStage": 3,
+      "lastObjective": "W06-01:2:0",
+      "inputSHA256": "1586bf118a59ce1c02863e39c1bf00d3acc361618c3789f833f44b6d852ca638",
+      "attempts": [
+        {
+          "variant": 0,
+          "won": true,
+          "stars": 3,
+          "seconds": 2.67
+        }
+      ]
+    },
+    {
+      "id": "W06-02",
+      "seed": 6105,
+      "policyVariant": 0,
+      "won": true,
+      "stars": 3,
+      "seconds": 2.2,
+      "firstObjective": 0.75,
+      "damage": 0,
+      "objectives": 3,
+      "total": 3,
+      "score": 966,
+      "chainReactions": 0,
+      "lastStage": 3,
+      "lastObjective": "W06-02:2:0",
+      "inputSHA256": "99c0e574c8ee78605e4240d49780ecda8554d5a3984232a68de1b1ab479ff432",
+      "attempts": [
+        {
+          "variant": 0,
+          "won": true,
+          "stars": 3,
+          "seconds": 2.2
+        }
+      ]
+    },
+    {
+      "id": "W06-03",
+      "seed": 6106,
+      "policyVariant": 0,
+      "won": true,
+      "stars": 3,
+      "seconds": 5.35,
+      "firstObjective": 2.62,
+      "damage": 0,
+      "objectives": 3,
+      "total": 3,
+      "score": 1216,
+      "chainReactions": 0,
+      "lastStage": 3,
+      "lastObjective": "W06-03:2:0",
+      "inputSHA256": "ea4ba7b5b9cd31258c62e8d4a12d761de8601c6e9324579ec56046a4fcae9509",
+      "attempts": [
+        {
+          "variant": 0,
+          "won": true,
+          "stars": 3,
+          "seconds": 5.35
+        }
+      ]
+    },
+    {
+      "id": "W06-04",
+      "seed": 6107,
+      "policyVariant": 5,
+      "won": true,
+      "stars": 3,
+      "seconds": 6.18,
+      "firstObjective": 2.62,
+      "damage": 0,
+      "objectives": 3,
+      "total": 3,
+      "score": 1400,
+      "chainReactions": 0,
+      "lastStage": 3,
+      "lastObjective": "W06-04:2:0",
+      "inputSHA256": "93f5f47cbe7f000bbc58b0a49f3120b954571e8b4286596cc4a3a8fc2b2641f1",
+      "attempts": [
+        {
+          "variant": 0,
+          "won": true,
+          "stars": 2,
+          "seconds": 5.77
+        },
+        {
+          "variant": 1,
+          "won": true,
+          "stars": 2,
+          "seconds": 5.77
+        },
+        {
+          "variant": 2,
+          "won": true,
+          "stars": 2,
+          "seconds": 5.77
+        },
+        {
+          "variant": 3,
+          "won": true,
+          "stars": 2,
+          "seconds": 5.77
+        },
+        {
+          "variant": 4,
+          "won": true,
+          "stars": 2,
+          "seconds": 5.77
+        },
+        {
+          "variant": 5,
+          "won": true,
+          "stars": 3,
+          "seconds": 6.18
+        }
+      ]
+    },
+    {
+      "id": "W06-05",
+      "seed": 6108,
+      "policyVariant": 0,
+      "won": true,
+      "stars": 3,
+      "seconds": 5.65,
+      "firstObjective": 1.46,
+      "damage": 0,
+      "objectives": 3,
+      "total": 3,
+      "score": 1048,
+      "chainReactions": 0,
+      "lastStage": 3,
+      "lastObjective": "W06-05:2:0",
+      "inputSHA256": "aeb3ea3d9f8dc5760e2a94f97318b33bca74c65a52966d79ffa461391daf959e",
+      "attempts": [
+        {
+          "variant": 0,
+          "won": true,
+          "stars": 3,
+          "seconds": 5.65
+        }
+      ]
+    },
+    {
+      "id": "W06-06",
+      "seed": 6109,
+      "policyVariant": 1,
+      "won": true,
+      "stars": 3,
+      "seconds": 4.22,
+      "firstObjective": 0.58,
+      "damage": 0,
+      "objectives": 4,
+      "total": 4,
+      "score": 1319,
+      "chainReactions": 1,
+      "lastStage": 4,
+      "lastObjective": "W06-06:3:0",
+      "inputSHA256": "094162cba8da8873a2ece765fa9e7f9abc1fab0faefb97cde1d617b46cd5c3c1",
+      "attempts": [
+        {
+          "variant": 0,
+          "won": true,
+          "stars": 2,
+          "seconds": 8.46
+        },
+        {
+          "variant": 1,
+          "won": true,
+          "stars": 3,
+          "seconds": 4.22
+        }
+      ]
+    },
+    {
+      "id": "W06-07",
+      "seed": 6110,
+      "policyVariant": 0,
+      "won": true,
+      "stars": 3,
+      "seconds": 4.85,
+      "firstObjective": 0.98,
+      "damage": 0,
+      "objectives": 4,
+      "total": 4,
+      "score": 1370,
+      "chainReactions": 0,
+      "lastStage": 4,
+      "lastObjective": "W06-07:3:0",
+      "inputSHA256": "c703cfac2d9f2b6e64e306c6f664c3f73c538fdf39ead062358f7f501435ae03",
+      "attempts": [
+        {
+          "variant": 0,
+          "won": true,
+          "stars": 3,
+          "seconds": 4.85
+        }
+      ]
+    },
+    {
+      "id": "W06-08",
+      "seed": 6111,
+      "policyVariant": 0,
+      "won": true,
+      "stars": 3,
+      "seconds": 8.26,
+      "firstObjective": 3.96,
+      "damage": 0,
+      "objectives": 4,
+      "total": 4,
+      "score": 1344,
+      "chainReactions": 0,
+      "lastStage": 3,
+      "lastObjective": "W06-08:2:0",
+      "inputSHA256": "bddec1c2def484f828eb9d26e934fbe7c5601236f4e2aeb94a04c613b627aa0f",
+      "attempts": [
+        {
+          "variant": 0,
+          "won": true,
+          "stars": 3,
+          "seconds": 8.26
+        }
+      ]
+    },
+    {
+      "id": "W06-09",
+      "seed": 6112,
+      "policyVariant": 1,
+      "won": true,
+      "stars": 3,
+      "seconds": 5.18,
+      "firstObjective": 0.25,
+      "damage": 0,
+      "objectives": 4,
+      "total": 4,
+      "score": 1695,
+      "chainReactions": 0,
+      "lastStage": 4,
+      "lastObjective": "W06-09:3:0",
+      "inputSHA256": "bcdba018edb1c00903f47ed5cfc09c56b2020ac0a7c942af8c5a1850946d5fda",
+      "attempts": [
+        {
+          "variant": 0,
+          "won": true,
+          "stars": 2,
+          "seconds": 5.49
+        },
+        {
+          "variant": 1,
+          "won": true,
+          "stars": 3,
+          "seconds": 5.18
+        }
+      ]
+    },
+    {
+      "id": "W06-10",
+      "seed": 6113,
+      "policyVariant": 25,
+      "won": true,
+      "stars": 3,
+      "seconds": 10.03,
+      "firstObjective": 1.91,
+      "damage": 0,
+      "objectives": 3,
+      "total": 3,
+      "score": 2208,
+      "chainReactions": 0,
+      "lastStage": 3,
+      "lastObjective": "W06-10:2:0",
+      "inputSHA256": "490b2a18cdf656f3ad75338805b149a9fd270f50725c637fc45ff22d06cf2367",
+      "attempts": [
+        {
+          "variant": 0,
+          "won": true,
+          "stars": 2,
+          "seconds": 10.21
+        },
+        {
+          "variant": 1,
+          "won": true,
+          "stars": 2,
+          "seconds": 8.53
+        },
+        {
+          "variant": 2,
+          "won": true,
+          "stars": 2,
+          "seconds": 10.97
+        },
+        {
+          "variant": 3,
+          "won": true,
+          "stars": 2,
+          "seconds": 8.17
+        },
+        {
+          "variant": 4,
+          "won": true,
+          "stars": 2,
+          "seconds": 8.15
+        },
+        {
+          "variant": 5,
+          "won": true,
+          "stars": 2,
+          "seconds": 9.43
+        },
+        {
+          "variant": 6,
+          "won": true,
+          "stars": 2,
+          "seconds": 13.03
+        },
+        {
+          "variant": 7,
+          "won": true,
+          "stars": 2,
+          "seconds": 9.75
+        },
+        {
+          "variant": 8,
+          "won": true,
+          "stars": 2,
+          "seconds": 10.2
+        },
+        {
+          "variant": 9,
+          "won": true,
+          "stars": 2,
+          "seconds": 10.49
+        },
+        {
+          "variant": 10,
+          "won": true,
+          "stars": 2,
+          "seconds": 9.79
+        },
+        {
+          "variant": 11,
+          "won": true,
+          "stars": 2,
+          "seconds": 12.42
+        },
+        {
+          "variant": 12,
+          "won": true,
+          "stars": 2,
+          "seconds": 10.17
+        },
+        {
+          "variant": 13,
+          "won": true,
+          "stars": 2,
+          "seconds": 12.35
+        },
+        {
+          "variant": 14,
+          "won": true,
+          "stars": 2,
+          "seconds": 11.58
+        },
+        {
+          "variant": 15,
+          "won": true,
+          "stars": 2,
+          "seconds": 8.77
+        },
+        {
+          "variant": 16,
+          "won": true,
+          "stars": 2,
+          "seconds": 11.28
+        },
+        {
+          "variant": 17,
+          "won": true,
+          "stars": 2,
+          "seconds": 8.44
+        },
+        {
+          "variant": 18,
+          "won": true,
+          "stars": 2,
+          "seconds": 11.32
+        },
+        {
+          "variant": 19,
+          "won": true,
+          "stars": 2,
+          "seconds": 8.23
+        },
+        {
+          "variant": 20,
+          "won": true,
+          "stars": 2,
+          "seconds": 9.84
+        },
+        {
+          "variant": 21,
+          "won": true,
+          "stars": 2,
+          "seconds": 8.5
+        },
+        {
+          "variant": 22,
+          "won": true,
+          "stars": 2,
+          "seconds": 12.64
+        },
+        {
+          "variant": 23,
+          "won": true,
+          "stars": 2,
+          "seconds": 9.63
+        },
+        {
+          "variant": 24,
+          "won": true,
+          "stars": 2,
+          "seconds": 14.79
+        },
+        {
+          "variant": 25,
+          "won": true,
+          "stars": 3,
+          "seconds": 10.03
+        }
+      ]
+    },
+    {
+      "id": "W07-01",
+      "seed": 7123,
+      "policyVariant": 0,
+      "won": true,
+      "stars": 3,
+      "seconds": 3.21,
+      "firstObjective": 1.63,
+      "damage": 0,
+      "objectives": 3,
+      "total": 3,
+      "score": 952,
+      "chainReactions": 0,
+      "lastStage": 3,
+      "lastObjective": "W07-01:2:0",
+      "inputSHA256": "6875d1a14b286dc0c7cb61261205971fe634405215b321f4449a231d3b77dbb9",
+      "attempts": [
+        {
+          "variant": 0,
+          "won": true,
+          "stars": 3,
+          "seconds": 3.21
+        }
+      ]
+    },
+    {
+      "id": "W07-02",
+      "seed": 7124,
+      "policyVariant": 0,
+      "won": true,
+      "stars": 3,
+      "seconds": 4.73,
+      "firstObjective": 1.65,
+      "damage": 0,
+      "objectives": 3,
+      "total": 3,
+      "score": 1203,
+      "chainReactions": 0,
+      "lastStage": 3,
+      "lastObjective": "W07-02:2:0",
+      "inputSHA256": "8f8b668c23f22b3c8b1a54145afce15386337877e42a76bb942e3f8cf3217bfa",
+      "attempts": [
+        {
+          "variant": 0,
+          "won": true,
+          "stars": 3,
+          "seconds": 4.73
+        }
+      ]
+    },
+    {
+      "id": "W07-03",
+      "seed": 7125,
+      "policyVariant": 1,
+      "won": true,
+      "stars": 3,
+      "seconds": 3.36,
+      "firstObjective": 0.64,
+      "damage": 0,
+      "objectives": 4,
+      "total": 4,
+      "score": 1332,
+      "chainReactions": 2,
+      "lastStage": 4,
+      "lastObjective": "W07-03:3:0",
+      "inputSHA256": "4ea9e74b6dfab9ccbf8176b2133a9c3184b7e4549f357cbf3224bebdf5e69057",
+      "attempts": [
+        {
+          "variant": 0,
+          "won": true,
+          "stars": 2,
+          "seconds": 7.95
+        },
+        {
+          "variant": 1,
+          "won": true,
+          "stars": 3,
+          "seconds": 3.36
+        }
+      ]
+    },
+    {
+      "id": "W07-04",
+      "seed": 7126,
+      "policyVariant": 2,
+      "won": true,
+      "stars": 3,
+      "seconds": 9.03,
+      "firstObjective": 2.77,
+      "damage": 0,
+      "objectives": 3,
+      "total": 3,
+      "score": 1075,
+      "chainReactions": 0,
+      "lastStage": 3,
+      "lastObjective": "W07-04:2:0",
+      "inputSHA256": "9320c6e4bf3b48ac570d143c0b394681051c46765b17fb35e489b30adf79026f",
+      "attempts": [
+        {
+          "variant": 0,
+          "won": true,
+          "stars": 2,
+          "seconds": 5.47
+        },
+        {
+          "variant": 1,
+          "won": true,
+          "stars": 2,
+          "seconds": 5.34
+        },
+        {
+          "variant": 2,
+          "won": true,
+          "stars": 3,
+          "seconds": 9.03
+        }
+      ]
+    },
+    {
+      "id": "W07-05",
+      "seed": 7127,
+      "policyVariant": 0,
+      "won": true,
+      "stars": 3,
+      "seconds": 8.59,
+      "firstObjective": 2.17,
+      "damage": 0,
+      "objectives": 4,
+      "total": 4,
+      "score": 1342,
+      "chainReactions": 0,
+      "lastStage": 3,
+      "lastObjective": "W07-05:2:0",
+      "inputSHA256": "5c80b3a87e99cce06835e5e0f1fe771e690f229c4517500da885c2be72c5dd82",
+      "attempts": [
+        {
+          "variant": 0,
+          "won": true,
+          "stars": 3,
+          "seconds": 8.59
+        }
+      ]
+    },
+    {
+      "id": "W07-06",
+      "seed": 7128,
+      "policyVariant": 0,
+      "won": true,
+      "stars": 3,
+      "seconds": 4.46,
+      "firstObjective": 3.42,
+      "damage": 0,
+      "objectives": 2,
+      "total": 2,
+      "score": 1054,
+      "chainReactions": 0,
+      "lastStage": 2,
+      "lastObjective": "W07-06:1:0",
+      "inputSHA256": "b9ce5607ca32174547fac8f6fc75cd19751e7679598c341c06c33a767990a029",
+      "attempts": [
+        {
+          "variant": 0,
+          "won": true,
+          "stars": 3,
+          "seconds": 4.46
+        }
+      ]
+    },
+    {
+      "id": "W07-07",
+      "seed": 7129,
+      "policyVariant": 7,
+      "won": true,
+      "stars": 3,
+      "seconds": 5.89,
+      "firstObjective": 2.67,
+      "damage": 0,
+      "objectives": 4,
+      "total": 4,
+      "score": 1476,
+      "chainReactions": 1,
+      "lastStage": 4,
+      "lastObjective": "W07-07:3:0",
+      "inputSHA256": "ebc4ce3d2346024ab99c8006ba87606dd61c1b23c50ca9c91af209cab638aca8",
+      "attempts": [
+        {
+          "variant": 0,
+          "won": true,
+          "stars": 2,
+          "seconds": 8.13
+        },
+        {
+          "variant": 1,
+          "won": true,
+          "stars": 2,
+          "seconds": 5.69
+        },
+        {
+          "variant": 2,
+          "won": true,
+          "stars": 2,
+          "seconds": 5.82
+        },
+        {
+          "variant": 3,
+          "won": true,
+          "stars": 2,
+          "seconds": 8.13
+        },
+        {
+          "variant": 4,
+          "won": true,
+          "stars": 2,
+          "seconds": 9.62
+        },
+        {
+          "variant": 5,
+          "won": true,
+          "stars": 2,
+          "seconds": 9.63
+        },
+        {
+          "variant": 6,
+          "won": true,
+          "stars": 2,
+          "seconds": 8.13
+        },
+        {
+          "variant": 7,
+          "won": true,
+          "stars": 3,
+          "seconds": 5.89
+        }
+      ]
+    },
+    {
+      "id": "W07-08",
+      "seed": 7130,
+      "policyVariant": 19,
+      "won": true,
+      "stars": 3,
+      "seconds": 5.3,
+      "firstObjective": 2.88,
+      "damage": 0,
+      "objectives": 3,
+      "total": 3,
+      "score": 1449,
+      "chainReactions": 1,
+      "lastStage": 3,
+      "lastObjective": "W07-08:2:0",
+      "inputSHA256": "3036f653b22c3fdb5fea00dec80b4613c5c4478a87cc9870e11391465f51b233",
+      "attempts": [
+        {
+          "variant": 0,
+          "won": true,
+          "stars": 2,
+          "seconds": 5.08
+        },
+        {
+          "variant": 1,
+          "won": true,
+          "stars": 2,
+          "seconds": 5.08
+        },
+        {
+          "variant": 2,
+          "won": true,
+          "stars": 2,
+          "seconds": 5.08
+        },
+        {
+          "variant": 3,
+          "won": true,
+          "stars": 2,
+          "seconds": 5.08
+        },
+        {
+          "variant": 4,
+          "won": true,
+          "stars": 2,
+          "seconds": 5.08
+        },
+        {
+          "variant": 5,
+          "won": true,
+          "stars": 2,
+          "seconds": 5.25
+        },
+        {
+          "variant": 6,
+          "won": true,
+          "stars": 2,
+          "seconds": 5.27
+        },
+        {
+          "variant": 7,
+          "won": true,
+          "stars": 2,
+          "seconds": 5.26
+        },
+        {
+          "variant": 8,
+          "won": true,
+          "stars": 2,
+          "seconds": 5.26
+        },
+        {
+          "variant": 9,
+          "won": true,
+          "stars": 2,
+          "seconds": 5.26
+        },
+        {
+          "variant": 10,
+          "won": true,
+          "stars": 2,
+          "seconds": 5.28
+        },
+        {
+          "variant": 11,
+          "won": true,
+          "stars": 2,
+          "seconds": 5.26
+        },
+        {
+          "variant": 12,
+          "won": true,
+          "stars": 2,
+          "seconds": 5.26
+        },
+        {
+          "variant": 13,
+          "won": true,
+          "stars": 2,
+          "seconds": 5.24
+        },
+        {
+          "variant": 14,
+          "won": true,
+          "stars": 2,
+          "seconds": 5.26
+        },
+        {
+          "variant": 15,
+          "won": true,
+          "stars": 2,
+          "seconds": 5.24
+        },
+        {
+          "variant": 16,
+          "won": true,
+          "stars": 2,
+          "seconds": 5.23
+        },
+        {
+          "variant": 17,
+          "won": true,
+          "stars": 2,
+          "seconds": 5.24
+        },
+        {
+          "variant": 18,
+          "won": true,
+          "stars": 2,
+          "seconds": 5.27
+        },
+        {
+          "variant": 19,
+          "won": true,
+          "stars": 3,
+          "seconds": 5.3
+        }
+      ]
+    },
+    {
+      "id": "W07-09",
+      "seed": 7131,
+      "policyVariant": 0,
+      "won": true,
+      "stars": 3,
+      "seconds": 7.2,
+      "firstObjective": 1.23,
+      "damage": 0,
+      "objectives": 5,
+      "total": 5,
+      "score": 1565,
+      "chainReactions": 2,
+      "lastStage": 4,
+      "lastObjective": "W07-09:3:0",
+      "inputSHA256": "408204819bf0287b83392b287316e4cd9b6ab232721afc45ca46fb4bd407904d",
+      "attempts": [
+        {
+          "variant": 0,
+          "won": true,
+          "stars": 3,
+          "seconds": 7.2
+        }
+      ]
+    },
+    {
+      "id": "W07-10",
+      "seed": 7132,
+      "policyVariant": 9,
+      "won": true,
+      "stars": 3,
+      "seconds": 12.26,
+      "firstObjective": 1.63,
+      "damage": 0,
+      "objectives": 4,
+      "total": 4,
+      "score": 2555,
+      "chainReactions": 1,
+      "lastStage": 4,
+      "lastObjective": "W07-10:3:0",
+      "inputSHA256": "13533d90759d39e54ad1caf7dda22a2fecfc408b9fccdf6c01eb19d5b427abb9",
+      "attempts": [
+        {
+          "variant": 0,
+          "won": true,
+          "stars": 2,
+          "seconds": 11.81
+        },
+        {
+          "variant": 1,
+          "won": true,
+          "stars": 2,
+          "seconds": 7.7
+        },
+        {
+          "variant": 2,
+          "won": true,
+          "stars": 2,
+          "seconds": 10.53
+        },
+        {
+          "variant": 3,
+          "won": true,
+          "stars": 2,
+          "seconds": 8.75
+        },
+        {
+          "variant": 4,
+          "won": true,
+          "stars": 2,
+          "seconds": 13.77
+        },
+        {
+          "variant": 5,
+          "won": true,
+          "stars": 2,
+          "seconds": 17.53
+        },
+        {
+          "variant": 6,
+          "won": true,
+          "stars": 2,
+          "seconds": 16.34
+        },
+        {
+          "variant": 7,
+          "won": true,
+          "stars": 2,
+          "seconds": 9.84
+        },
+        {
+          "variant": 8,
+          "won": true,
+          "stars": 2,
+          "seconds": 13.92
+        },
+        {
+          "variant": 9,
+          "won": true,
+          "stars": 3,
+          "seconds": 12.26
+        }
+      ]
+    },
+    {
+      "id": "W08-01",
+      "seed": 8142,
+      "policyVariant": 0,
+      "won": true,
+      "stars": 3,
+      "seconds": 1.66,
+      "firstObjective": 0.28,
+      "damage": 0,
+      "objectives": 3,
+      "total": 3,
+      "score": 916,
+      "chainReactions": 0,
+      "lastStage": 3,
+      "lastObjective": "W08-01:2:0",
+      "inputSHA256": "5f5fe69493b89f114f9e2b7e66dbc32a01152e1135d7071790f4901f463fc7aa",
+      "attempts": [
+        {
+          "variant": 0,
+          "won": true,
+          "stars": 3,
+          "seconds": 1.66
+        }
+      ]
+    },
+    {
+      "id": "W08-02",
+      "seed": 8143,
+      "policyVariant": 0,
+      "won": true,
+      "stars": 3,
+      "seconds": 7.87,
+      "firstObjective": 4.07,
+      "damage": 0,
+      "objectives": 3,
+      "total": 3,
+      "score": 1260,
+      "chainReactions": 0,
+      "lastStage": 3,
+      "lastObjective": "W08-02:2:0",
+      "inputSHA256": "cd6c30f3805d453e12f3ef4b91d0f571c7d7b61ff52411131e5a3b8de7204e94",
+      "attempts": [
+        {
+          "variant": 0,
+          "won": true,
+          "stars": 3,
+          "seconds": 7.87
+        }
+      ]
+    },
+    {
+      "id": "W08-03",
+      "seed": 8144,
+      "policyVariant": 0,
+      "won": true,
+      "stars": 3,
+      "seconds": 5.96,
+      "firstObjective": 3.35,
+      "damage": 0,
+      "objectives": 3,
+      "total": 3,
+      "score": 1112,
+      "chainReactions": 0,
+      "lastStage": 3,
+      "lastObjective": "W08-03:2:0",
+      "inputSHA256": "ad6a7051d684a02ebd1738387b38115e17cd2b33eaecc74a365309fac148d212",
+      "attempts": [
+        {
+          "variant": 0,
+          "won": true,
+          "stars": 3,
+          "seconds": 5.96
+        }
+      ]
+    },
+    {
+      "id": "W08-04",
+      "seed": 8145,
+      "policyVariant": 0,
+      "won": true,
+      "stars": 3,
+      "seconds": 5.32,
+      "firstObjective": 1.37,
+      "damage": 0,
+      "objectives": 3,
+      "total": 3,
+      "score": 1026,
+      "chainReactions": 1,
+      "lastStage": 3,
+      "lastObjective": "W08-04:2:0",
+      "inputSHA256": "0ba043b4cbae631f0a0747a5e8d6fe67154058ea6af7d03678eb5ab002a60a6e",
+      "attempts": [
+        {
+          "variant": 0,
+          "won": true,
+          "stars": 3,
+          "seconds": 5.32
+        }
+      ]
+    },
+    {
+      "id": "W08-05",
+      "seed": 8146,
+      "policyVariant": 5,
+      "won": true,
+      "stars": 3,
+      "seconds": 6.2,
+      "firstObjective": 1.37,
+      "damage": 0,
+      "objectives": 4,
+      "total": 4,
+      "score": 1364,
+      "chainReactions": 0,
+      "lastStage": 4,
+      "lastObjective": "W08-05:3:0",
+      "inputSHA256": "7011ed09d385c3c72d92cd877336f7067d5d3f80e6ae0ae81537971c81f37e8f",
+      "attempts": [
+        {
+          "variant": 0,
+          "won": true,
+          "stars": 2,
+          "seconds": 5.59
+        },
+        {
+          "variant": 1,
+          "won": true,
+          "stars": 2,
+          "seconds": 5.59
+        },
+        {
+          "variant": 2,
+          "won": true,
+          "stars": 2,
+          "seconds": 5.59
+        },
+        {
+          "variant": 3,
+          "won": true,
+          "stars": 2,
+          "seconds": 5.59
+        },
+        {
+          "variant": 4,
+          "won": true,
+          "stars": 2,
+          "seconds": 5.59
+        },
+        {
+          "variant": 5,
+          "won": true,
+          "stars": 3,
+          "seconds": 6.2
+        }
+      ]
+    },
+    {
+      "id": "W08-06",
+      "seed": 8147,
+      "policyVariant": 0,
+      "won": true,
+      "stars": 3,
+      "seconds": 6.24,
+      "firstObjective": 1.37,
+      "damage": 0,
+      "objectives": 4,
+      "total": 4,
+      "score": 1195,
+      "chainReactions": 0,
+      "lastStage": 3,
+      "lastObjective": "W08-06:2:0",
+      "inputSHA256": "eb68261f245a04c44aa9be0b3088f6b31ac3ce2434e6419c4aaa37be710ded54",
+      "attempts": [
+        {
+          "variant": 0,
+          "won": true,
+          "stars": 3,
+          "seconds": 6.24
+        }
+      ]
+    },
+    {
+      "id": "W08-07",
+      "seed": 8148,
+      "policyVariant": 0,
+      "won": true,
+      "stars": 3,
+      "seconds": 9.69,
+      "firstObjective": 0.68,
+      "damage": 0,
+      "objectives": 3,
+      "total": 3,
+      "score": 1355,
+      "chainReactions": 0,
+      "lastStage": 3,
+      "lastObjective": "W08-07:2:0",
+      "inputSHA256": "192dafdeec252e60533da3b6bca1657cdbfd8bef6c3308f27dac69f890faedac",
+      "attempts": [
+        {
+          "variant": 0,
+          "won": true,
+          "stars": 3,
+          "seconds": 9.69
+        }
+      ]
+    },
+    {
+      "id": "W08-08",
+      "seed": 8149,
+      "policyVariant": 1,
+      "won": true,
+      "stars": 3,
+      "seconds": 7.7,
+      "firstObjective": 1.72,
+      "damage": 0,
+      "objectives": 4,
+      "total": 4,
+      "score": 1427,
+      "chainReactions": 1,
+      "lastStage": 4,
+      "lastObjective": "W08-08:3:0",
+      "inputSHA256": "c2cbd5071c54893f78b2ea33f9aa0edc97af4e83a28fe6ced9e07fc864aaf9e3",
+      "attempts": [
+        {
+          "variant": 0,
+          "won": true,
+          "stars": 2,
+          "seconds": 10.13
+        },
+        {
+          "variant": 1,
+          "won": true,
+          "stars": 3,
+          "seconds": 7.7
+        }
+      ]
+    },
+    {
+      "id": "W08-09",
+      "seed": 8150,
+      "policyVariant": 1,
+      "won": true,
+      "stars": 3,
+      "seconds": 7.27,
+      "firstObjective": 1.37,
+      "damage": 0,
+      "objectives": 4,
+      "total": 4,
+      "score": 1596,
+      "chainReactions": 0,
+      "lastStage": 4,
+      "lastObjective": "W08-09:3:0",
+      "inputSHA256": "30a4026733d1eaf719dbaa1b715517907f5f8ca6b640a0651d02b9bde25f415b",
+      "attempts": [
+        {
+          "variant": 0,
+          "won": true,
+          "stars": 2,
+          "seconds": 10.93
+        },
+        {
+          "variant": 1,
+          "won": true,
+          "stars": 3,
+          "seconds": 7.27
+        }
+      ]
+    },
+    {
+      "id": "W08-10",
+      "seed": 8151,
+      "policyVariant": 5,
+      "won": true,
+      "stars": 3,
+      "seconds": 12.02,
+      "firstObjective": 1.02,
+      "damage": 0,
+      "objectives": 3,
+      "total": 3,
+      "score": 2280,
+      "chainReactions": 0,
+      "lastStage": 3,
+      "lastObjective": "W08-10:2:0",
+      "inputSHA256": "a42a6b3da6acb6eeae7b07fa31ef93bef516ab1aee4f4d692bd198e39a668ae0",
+      "attempts": [
+        {
+          "variant": 0,
+          "won": true,
+          "stars": 2,
+          "seconds": 9.28
+        },
+        {
+          "variant": 1,
+          "won": true,
+          "stars": 2,
+          "seconds": 10.23
+        },
+        {
+          "variant": 2,
+          "won": true,
+          "stars": 2,
+          "seconds": 10.78
+        },
+        {
+          "variant": 3,
+          "won": true,
+          "stars": 2,
+          "seconds": 11.56
+        },
+        {
+          "variant": 4,
+          "won": true,
+          "stars": 2,
+          "seconds": 11.82
+        },
+        {
+          "variant": 5,
+          "won": true,
+          "stars": 3,
+          "seconds": 12.02
+        }
+      ]
+    },
+    {
+      "id": "W09-01",
+      "seed": 9161,
+      "policyVariant": 0,
+      "won": true,
+      "stars": 3,
+      "seconds": 3.95,
+      "firstObjective": 0.71,
+      "damage": 0,
+      "objectives": 3,
+      "total": 3,
+      "score": 1025,
+      "chainReactions": 0,
+      "lastStage": 3,
+      "lastObjective": "W09-01:2:0",
+      "inputSHA256": "a76f05a4ab6d005a95562b492804d119b4a1856e1b22c85e4b7bc4021c688504",
+      "attempts": [
+        {
+          "variant": 0,
+          "won": true,
+          "stars": 3,
+          "seconds": 3.95
+        }
+      ]
+    },
+    {
+      "id": "W09-02",
+      "seed": 9162,
+      "policyVariant": 0,
+      "won": true,
+      "stars": 3,
+      "seconds": 6.39,
+      "firstObjective": 1.99,
+      "damage": 0,
+      "objectives": 3,
+      "total": 3,
+      "score": 1361,
+      "chainReactions": 0,
+      "lastStage": 3,
+      "lastObjective": "W09-02:2:0",
+      "inputSHA256": "9a01362bf78cccec28ea4c18be279c49a8d3aa8608ea63e59a620338436f2303",
+      "attempts": [
+        {
+          "variant": 0,
+          "won": true,
+          "stars": 3,
+          "seconds": 6.39
+        }
+      ]
+    },
+    {
+      "id": "W09-03",
+      "seed": 9163,
+      "policyVariant": 5,
+      "won": true,
+      "stars": 3,
+      "seconds": 7.11,
+      "firstObjective": 0.91,
+      "damage": 0,
+      "objectives": 3,
+      "total": 3,
+      "score": 1228,
+      "chainReactions": 0,
+      "lastStage": 3,
+      "lastObjective": "W09-03:2:0",
+      "inputSHA256": "41e2ba26fc6b4401c2d4f714b37e79045204e37663c04ccdd3e2081823d8afcc",
+      "attempts": [
+        {
+          "variant": 0,
+          "won": true,
+          "stars": 2,
+          "seconds": 9.65
+        },
+        {
+          "variant": 1,
+          "won": true,
+          "stars": 2,
+          "seconds": 5.45
+        },
+        {
+          "variant": 2,
+          "won": true,
+          "stars": 2,
+          "seconds": 5.28
+        },
+        {
+          "variant": 3,
+          "won": true,
+          "stars": 2,
+          "seconds": 5.33
+        },
+        {
+          "variant": 4,
+          "won": true,
+          "stars": 2,
+          "seconds": 7.01
+        },
+        {
+          "variant": 5,
+          "won": true,
+          "stars": 3,
+          "seconds": 7.11
+        }
+      ]
+    },
+    {
+      "id": "W09-04",
+      "seed": 9164,
+      "policyVariant": 4,
+      "won": true,
+      "stars": 3,
+      "seconds": 6.94,
+      "firstObjective": 1.09,
+      "damage": 0,
+      "objectives": 4,
+      "total": 4,
+      "score": 1403,
+      "chainReactions": 0,
+      "lastStage": 4,
+      "lastObjective": "W09-04:3:0",
+      "inputSHA256": "050186465c37412379daa05c9b838de4cd87ae5a27c5483be232e354b7b36245",
+      "attempts": [
+        {
+          "variant": 0,
+          "won": true,
+          "stars": 2,
+          "seconds": 8.47
+        },
+        {
+          "variant": 1,
+          "won": true,
+          "stars": 2,
+          "seconds": 7.37
+        },
+        {
+          "variant": 2,
+          "won": true,
+          "stars": 2,
+          "seconds": 6.04
+        },
+        {
+          "variant": 3,
+          "won": true,
+          "stars": 2,
+          "seconds": 7.75
+        },
+        {
+          "variant": 4,
+          "won": true,
+          "stars": 3,
+          "seconds": 6.94
+        }
+      ]
+    },
+    {
+      "id": "W09-05",
+      "seed": 9165,
+      "policyVariant": 5,
+      "won": true,
+      "stars": 3,
+      "seconds": 6.13,
+      "firstObjective": 3.45,
+      "damage": 0,
+      "objectives": 3,
+      "total": 3,
+      "score": 1250,
+      "chainReactions": 0,
+      "lastStage": 3,
+      "lastObjective": "W09-05:2:0",
+      "inputSHA256": "076cd83b808da52a267e3cacbee657851585ea03fbe38e46f3ed6a8aa5b0849e",
+      "attempts": [
+        {
+          "variant": 0,
+          "won": true,
+          "stars": 2,
+          "seconds": 5.98
+        },
+        {
+          "variant": 1,
+          "won": true,
+          "stars": 2,
+          "seconds": 5.73
+        },
+        {
+          "variant": 2,
+          "won": true,
+          "stars": 2,
+          "seconds": 6.24
+        },
+        {
+          "variant": 3,
+          "won": true,
+          "stars": 2,
+          "seconds": 6.46
+        },
+        {
+          "variant": 4,
+          "won": true,
+          "stars": 2,
+          "seconds": 8.1
+        },
+        {
+          "variant": 5,
+          "won": true,
+          "stars": 3,
+          "seconds": 6.13
+        }
+      ]
+    },
+    {
+      "id": "W09-06",
+      "seed": 9166,
+      "policyVariant": 5,
+      "won": true,
+      "stars": 3,
+      "seconds": 7.92,
+      "firstObjective": 1.39,
+      "damage": 0,
+      "objectives": 4,
+      "total": 4,
+      "score": 1333,
+      "chainReactions": 1,
+      "lastStage": 4,
+      "lastObjective": "W09-06:3:0",
+      "inputSHA256": "2a3a67cea825e89745767ee33112d8876bc77b48a88d7a803585d5d7720ee8d4",
+      "attempts": [
+        {
+          "variant": 0,
+          "won": true,
+          "stars": 2,
+          "seconds": 6.03
+        },
+        {
+          "variant": 1,
+          "won": true,
+          "stars": 2,
+          "seconds": 6.33
+        },
+        {
+          "variant": 2,
+          "won": true,
+          "stars": 2,
+          "seconds": 6.58
+        },
+        {
+          "variant": 3,
+          "won": true,
+          "stars": 2,
+          "seconds": 8.81
+        },
+        {
+          "variant": 4,
+          "won": true,
+          "stars": 2,
+          "seconds": 20.58
+        },
+        {
+          "variant": 5,
+          "won": true,
+          "stars": 3,
+          "seconds": 7.92
+        }
+      ]
+    },
+    {
+      "id": "W09-07",
+      "seed": 9167,
+      "policyVariant": 0,
+      "won": true,
+      "stars": 3,
+      "seconds": 4.69,
+      "firstObjective": 0.73,
+      "damage": 0,
+      "objectives": 5,
+      "total": 5,
+      "score": 1429,
+      "chainReactions": 0,
+      "lastStage": 5,
+      "lastObjective": "W09-07:4:0",
+      "inputSHA256": "5b0598b961e6d87e7b3ea58d2fe9135f3d728c3c171442db2409e401d19ab524",
+      "attempts": [
+        {
+          "variant": 0,
+          "won": true,
+          "stars": 3,
+          "seconds": 4.69
+        }
+      ]
+    },
+    {
+      "id": "W09-08",
+      "seed": 9168,
+      "policyVariant": 4,
+      "won": true,
+      "stars": 3,
+      "seconds": 13.69,
+      "firstObjective": 1.73,
+      "damage": 0,
+      "objectives": 4,
+      "total": 4,
+      "score": 1695,
+      "chainReactions": 0,
+      "lastStage": 3,
+      "lastObjective": "W09-08:2:0",
+      "inputSHA256": "c9d4a55058865db561be66eada4053392ac21d0518ebd35a17b86f0f7f199dec",
+      "attempts": [
+        {
+          "variant": 0,
+          "won": true,
+          "stars": 2,
+          "seconds": 8.38
+        },
+        {
+          "variant": 1,
+          "won": true,
+          "stars": 2,
+          "seconds": 8.32
+        },
+        {
+          "variant": 2,
+          "won": true,
+          "stars": 2,
+          "seconds": 8.28
+        },
+        {
+          "variant": 3,
+          "won": true,
+          "stars": 2,
+          "seconds": 13.72
+        },
+        {
+          "variant": 4,
+          "won": true,
+          "stars": 3,
+          "seconds": 13.69
+        }
+      ]
+    },
+    {
+      "id": "W09-09",
+      "seed": 9169,
+      "policyVariant": 0,
+      "won": true,
+      "stars": 3,
+      "seconds": 10.37,
+      "firstObjective": 1.57,
+      "damage": 0,
+      "objectives": 5,
+      "total": 5,
+      "score": 1478,
+      "chainReactions": 1,
+      "lastStage": 5,
+      "lastObjective": "W09-09:4:0",
+      "inputSHA256": "cdccabbb20a0109da78a59116e39ca612f28631d707164f212e51d8a8b03e5cd",
+      "attempts": [
+        {
+          "variant": 0,
+          "won": true,
+          "stars": 3,
+          "seconds": 10.37
+        }
+      ]
+    },
+    {
+      "id": "W09-10",
+      "seed": 9170,
+      "policyVariant": 141,
+      "won": true,
+      "stars": 3,
+      "seconds": 12.65,
+      "firstObjective": 2.77,
+      "damage": 0,
+      "objectives": 4,
+      "total": 4,
+      "score": 2480,
+      "chainReactions": 0,
+      "lastStage": 4,
+      "lastObjective": "W09-10:3:0",
+      "inputSHA256": "c51ec6fc4bb3068b3f2c616b51915a202926fd0ce645e874a417b4bce64a29cb",
+      "attempts": [
+        {
+          "variant": 0,
+          "won": true,
+          "stars": 2,
+          "seconds": 12.32
+        },
+        {
+          "variant": 1,
+          "won": true,
+          "stars": 2,
+          "seconds": 10.35
+        },
+        {
+          "variant": 2,
+          "won": true,
+          "stars": 2,
+          "seconds": 12.82
+        },
+        {
+          "variant": 3,
+          "won": true,
+          "stars": 2,
+          "seconds": 10.78
+        },
+        {
+          "variant": 4,
+          "won": true,
+          "stars": 2,
+          "seconds": 10.83
+        },
+        {
+          "variant": 5,
+          "won": true,
+          "stars": 2,
+          "seconds": 16.83
+        },
+        {
+          "variant": 6,
+          "won": true,
+          "stars": 2,
+          "seconds": 12.84
+        },
+        {
+          "variant": 7,
+          "won": true,
+          "stars": 2,
+          "seconds": 12.22
+        },
+        {
+          "variant": 8,
+          "won": true,
+          "stars": 2,
+          "seconds": 14.58
+        },
+        {
+          "variant": 9,
+          "won": true,
+          "stars": 2,
+          "seconds": 13.28
+        },
+        {
+          "variant": 10,
+          "won": true,
+          "stars": 2,
+          "seconds": 18.85
+        },
+        {
+          "variant": 11,
+          "won": true,
+          "stars": 2,
+          "seconds": 13.2
+        },
+        {
+          "variant": 12,
+          "won": true,
+          "stars": 2,
+          "seconds": 15.4
+        },
+        {
+          "variant": 13,
+          "won": true,
+          "stars": 2,
+          "seconds": 14.57
+        },
+        {
+          "variant": 14,
+          "won": true,
+          "stars": 2,
+          "seconds": 11.82
+        },
+        {
+          "variant": 15,
+          "won": true,
+          "stars": 2,
+          "seconds": 11.79
+        },
+        {
+          "variant": 16,
+          "won": true,
+          "stars": 2,
+          "seconds": 12.97
+        },
+        {
+          "variant": 17,
+          "won": true,
+          "stars": 2,
+          "seconds": 10.88
+        },
+        {
+          "variant": 18,
+          "won": true,
+          "stars": 2,
+          "seconds": 12.24
+        },
+        {
+          "variant": 19,
+          "won": true,
+          "stars": 2,
+          "seconds": 11.57
+        },
+        {
+          "variant": 20,
+          "won": true,
+          "stars": 2,
+          "seconds": 13.54
+        },
+        {
+          "variant": 21,
+          "won": true,
+          "stars": 2,
+          "seconds": 11.15
+        },
+        {
+          "variant": 22,
+          "won": true,
+          "stars": 2,
+          "seconds": 12.64
+        },
+        {
+          "variant": 23,
+          "won": true,
+          "stars": 2,
+          "seconds": 13.18
+        },
+        {
+          "variant": 24,
+          "won": true,
+          "stars": 2,
+          "seconds": 13.51
+        },
+        {
+          "variant": 25,
+          "won": true,
+          "stars": 2,
+          "seconds": 14.66
+        },
+        {
+          "variant": 26,
+          "won": true,
+          "stars": 2,
+          "seconds": 14.62
+        },
+        {
+          "variant": 27,
+          "won": true,
+          "stars": 2,
+          "seconds": 17.77
+        },
+        {
+          "variant": 28,
+          "won": true,
+          "stars": 2,
+          "seconds": 15.25
+        },
+        {
+          "variant": 29,
+          "won": true,
+          "stars": 2,
+          "seconds": 11.67
+        },
+        {
+          "variant": 30,
+          "won": true,
+          "stars": 2,
+          "seconds": 13.39
+        },
+        {
+          "variant": 31,
+          "won": true,
+          "stars": 2,
+          "seconds": 13.32
+        },
+        {
+          "variant": 32,
+          "won": true,
+          "stars": 2,
+          "seconds": 17.51
+        },
+        {
+          "variant": 33,
+          "won": true,
+          "stars": 2,
+          "seconds": 12.97
+        },
+        {
+          "variant": 34,
+          "won": true,
+          "stars": 2,
+          "seconds": 10.98
+        },
+        {
+          "variant": 35,
+          "won": true,
+          "stars": 2,
+          "seconds": 19.34
+        },
+        {
+          "variant": 36,
+          "won": true,
+          "stars": 2,
+          "seconds": 12.15
+        },
+        {
+          "variant": 37,
+          "won": true,
+          "stars": 2,
+          "seconds": 16.43
+        },
+        {
+          "variant": 38,
+          "won": true,
+          "stars": 2,
+          "seconds": 16.47
+        },
+        {
+          "variant": 39,
+          "won": true,
+          "stars": 2,
+          "seconds": 12.92
+        },
+        {
+          "variant": 40,
+          "won": true,
+          "stars": 2,
+          "seconds": 18.04
+        },
+        {
+          "variant": 41,
+          "won": true,
+          "stars": 2,
+          "seconds": 18.55
+        },
+        {
+          "variant": 42,
+          "won": true,
+          "stars": 2,
+          "seconds": 17.95
+        },
+        {
+          "variant": 43,
+          "won": true,
+          "stars": 2,
+          "seconds": 17.87
+        },
+        {
+          "variant": 44,
+          "won": true,
+          "stars": 2,
+          "seconds": 13.96
+        },
+        {
+          "variant": 45,
+          "won": true,
+          "stars": 2,
+          "seconds": 16.61
+        },
+        {
+          "variant": 46,
+          "won": true,
+          "stars": 2,
+          "seconds": 16.27
+        },
+        {
+          "variant": 47,
+          "won": true,
+          "stars": 2,
+          "seconds": 14.42
+        },
+        {
+          "variant": 48,
+          "won": true,
+          "stars": 2,
+          "seconds": 17.99
+        },
+        {
+          "variant": 49,
+          "won": true,
+          "stars": 2,
+          "seconds": 12.46
+        },
+        {
+          "variant": 50,
+          "won": true,
+          "stars": 2,
+          "seconds": 15.67
+        },
+        {
+          "variant": 51,
+          "won": true,
+          "stars": 2,
+          "seconds": 12.9
+        },
+        {
+          "variant": 52,
+          "won": true,
+          "stars": 2,
+          "seconds": 20.08
+        },
+        {
+          "variant": 53,
+          "won": true,
+          "stars": 2,
+          "seconds": 11.24
+        },
+        {
+          "variant": 54,
+          "won": true,
+          "stars": 2,
+          "seconds": 13.17
+        },
+        {
+          "variant": 55,
+          "won": true,
+          "stars": 2,
+          "seconds": 10.2
+        },
+        {
+          "variant": 56,
+          "won": true,
+          "stars": 2,
+          "seconds": 15.48
+        },
+        {
+          "variant": 57,
+          "won": true,
+          "stars": 2,
+          "seconds": 13.38
+        },
+        {
+          "variant": 58,
+          "won": true,
+          "stars": 2,
+          "seconds": 12.86
+        },
+        {
+          "variant": 59,
+          "won": true,
+          "stars": 2,
+          "seconds": 16.12
+        },
+        {
+          "variant": 60,
+          "won": true,
+          "stars": 2,
+          "seconds": 12.14
+        },
+        {
+          "variant": 61,
+          "won": true,
+          "stars": 2,
+          "seconds": 11.41
+        },
+        {
+          "variant": 62,
+          "won": true,
+          "stars": 2,
+          "seconds": 11.52
+        },
+        {
+          "variant": 63,
+          "won": true,
+          "stars": 2,
+          "seconds": 13.26
+        },
+        {
+          "variant": 64,
+          "won": true,
+          "stars": 2,
+          "seconds": 13.09
+        },
+        {
+          "variant": 65,
+          "won": true,
+          "stars": 2,
+          "seconds": 11.46
+        },
+        {
+          "variant": 66,
+          "won": true,
+          "stars": 2,
+          "seconds": 13.29
+        },
+        {
+          "variant": 67,
+          "won": true,
+          "stars": 2,
+          "seconds": 14.37
+        },
+        {
+          "variant": 68,
+          "won": true,
+          "stars": 2,
+          "seconds": 13.28
+        },
+        {
+          "variant": 69,
+          "won": true,
+          "stars": 2,
+          "seconds": 11.59
+        },
+        {
+          "variant": 70,
+          "won": true,
+          "stars": 2,
+          "seconds": 13.42
+        },
+        {
+          "variant": 71,
+          "won": true,
+          "stars": 2,
+          "seconds": 17.16
+        },
+        {
+          "variant": 72,
+          "won": true,
+          "stars": 2,
+          "seconds": 17.12
+        },
+        {
+          "variant": 73,
+          "won": true,
+          "stars": 2,
+          "seconds": 12.64
+        },
+        {
+          "variant": 74,
+          "won": true,
+          "stars": 2,
+          "seconds": 14.97
+        },
+        {
+          "variant": 75,
+          "won": true,
+          "stars": 2,
+          "seconds": 15.27
+        },
+        {
+          "variant": 76,
+          "won": true,
+          "stars": 2,
+          "seconds": 16.87
+        },
+        {
+          "variant": 77,
+          "won": true,
+          "stars": 2,
+          "seconds": 13.04
+        },
+        {
+          "variant": 78,
+          "won": true,
+          "stars": 2,
+          "seconds": 15.85
+        },
+        {
+          "variant": 79,
+          "won": true,
+          "stars": 2,
+          "seconds": 11.51
+        },
+        {
+          "variant": 80,
+          "won": true,
+          "stars": 2,
+          "seconds": 12.64
+        },
+        {
+          "variant": 81,
+          "won": true,
+          "stars": 2,
+          "seconds": 14.57
+        },
+        {
+          "variant": 82,
+          "won": true,
+          "stars": 2,
+          "seconds": 13.01
+        },
+        {
+          "variant": 83,
+          "won": true,
+          "stars": 2,
+          "seconds": 12.44
+        },
+        {
+          "variant": 84,
+          "won": true,
+          "stars": 2,
+          "seconds": 14.67
+        },
+        {
+          "variant": 85,
+          "won": true,
+          "stars": 2,
+          "seconds": 16.12
+        },
+        {
+          "variant": 86,
+          "won": true,
+          "stars": 2,
+          "seconds": 11.68
+        },
+        {
+          "variant": 87,
+          "won": true,
+          "stars": 2,
+          "seconds": 12.67
+        },
+        {
+          "variant": 88,
+          "won": true,
+          "stars": 2,
+          "seconds": 15.78
+        },
+        {
+          "variant": 89,
+          "won": true,
+          "stars": 2,
+          "seconds": 13.17
+        },
+        {
+          "variant": 90,
+          "won": true,
+          "stars": 2,
+          "seconds": 12.05
+        },
+        {
+          "variant": 91,
+          "won": true,
+          "stars": 2,
+          "seconds": 11.21
+        },
+        {
+          "variant": 92,
+          "won": true,
+          "stars": 2,
+          "seconds": 13.53
+        },
+        {
+          "variant": 93,
+          "won": true,
+          "stars": 2,
+          "seconds": 13.1
+        },
+        {
+          "variant": 94,
+          "won": true,
+          "stars": 2,
+          "seconds": 17.31
+        },
+        {
+          "variant": 95,
+          "won": true,
+          "stars": 2,
+          "seconds": 10.89
+        },
+        {
+          "variant": 96,
+          "won": true,
+          "stars": 2,
+          "seconds": 14.35
+        },
+        {
+          "variant": 97,
+          "won": true,
+          "stars": 2,
+          "seconds": 13.89
+        },
+        {
+          "variant": 98,
+          "won": true,
+          "stars": 2,
+          "seconds": 17.43
+        },
+        {
+          "variant": 99,
+          "won": true,
+          "stars": 2,
+          "seconds": 18.89
+        },
+        {
+          "variant": 100,
+          "won": true,
+          "stars": 2,
+          "seconds": 17.33
+        },
+        {
+          "variant": 101,
+          "won": true,
+          "stars": 2,
+          "seconds": 15.37
+        },
+        {
+          "variant": 102,
+          "won": true,
+          "stars": 2,
+          "seconds": 19.82
+        },
+        {
+          "variant": 103,
+          "won": true,
+          "stars": 2,
+          "seconds": 13.1
+        },
+        {
+          "variant": 104,
+          "won": true,
+          "stars": 2,
+          "seconds": 19.9
+        },
+        {
+          "variant": 105,
+          "won": true,
+          "stars": 2,
+          "seconds": 11.33
+        },
+        {
+          "variant": 106,
+          "won": true,
+          "stars": 2,
+          "seconds": 15.57
+        },
+        {
+          "variant": 107,
+          "won": true,
+          "stars": 2,
+          "seconds": 17.27
+        },
+        {
+          "variant": 108,
+          "won": true,
+          "stars": 2,
+          "seconds": 12.92
+        },
+        {
+          "variant": 109,
+          "won": true,
+          "stars": 2,
+          "seconds": 12.39
+        },
+        {
+          "variant": 110,
+          "won": true,
+          "stars": 2,
+          "seconds": 13.48
+        },
+        {
+          "variant": 111,
+          "won": true,
+          "stars": 2,
+          "seconds": 13.64
+        },
+        {
+          "variant": 112,
+          "won": true,
+          "stars": 2,
+          "seconds": 14.94
+        },
+        {
+          "variant": 113,
+          "won": true,
+          "stars": 2,
+          "seconds": 11.52
+        },
+        {
+          "variant": 114,
+          "won": true,
+          "stars": 2,
+          "seconds": 15.47
+        },
+        {
+          "variant": 115,
+          "won": true,
+          "stars": 2,
+          "seconds": 19.55
+        },
+        {
+          "variant": 116,
+          "won": true,
+          "stars": 2,
+          "seconds": 14.91
+        },
+        {
+          "variant": 117,
+          "won": true,
+          "stars": 2,
+          "seconds": 11.7
+        },
+        {
+          "variant": 118,
+          "won": true,
+          "stars": 2,
+          "seconds": 17.92
+        },
+        {
+          "variant": 119,
+          "won": true,
+          "stars": 2,
+          "seconds": 15.74
+        },
+        {
+          "variant": 120,
+          "won": true,
+          "stars": 2,
+          "seconds": 18.43
+        },
+        {
+          "variant": 121,
+          "won": true,
+          "stars": 2,
+          "seconds": 15.57
+        },
+        {
+          "variant": 122,
+          "won": true,
+          "stars": 2,
+          "seconds": 14.45
+        },
+        {
+          "variant": 123,
+          "won": true,
+          "stars": 2,
+          "seconds": 11.31
+        },
+        {
+          "variant": 124,
+          "won": true,
+          "stars": 2,
+          "seconds": 13.79
+        },
+        {
+          "variant": 125,
+          "won": true,
+          "stars": 2,
+          "seconds": 18.8
+        },
+        {
+          "variant": 126,
+          "won": true,
+          "stars": 2,
+          "seconds": 13.4
+        },
+        {
+          "variant": 127,
+          "won": true,
+          "stars": 2,
+          "seconds": 13.07
+        },
+        {
+          "variant": 128,
+          "won": true,
+          "stars": 2,
+          "seconds": 18.67
+        },
+        {
+          "variant": 129,
+          "won": true,
+          "stars": 2,
+          "seconds": 16.46
+        },
+        {
+          "variant": 130,
+          "won": true,
+          "stars": 2,
+          "seconds": 14.16
+        },
+        {
+          "variant": 131,
+          "won": true,
+          "stars": 2,
+          "seconds": 16.87
+        },
+        {
+          "variant": 132,
+          "won": true,
+          "stars": 2,
+          "seconds": 10.22
+        },
+        {
+          "variant": 133,
+          "won": true,
+          "stars": 2,
+          "seconds": 13.8
+        },
+        {
+          "variant": 134,
+          "won": true,
+          "stars": 2,
+          "seconds": 15.26
+        },
+        {
+          "variant": 135,
+          "won": true,
+          "stars": 2,
+          "seconds": 13.71
+        },
+        {
+          "variant": 136,
+          "won": true,
+          "stars": 2,
+          "seconds": 13.34
+        },
+        {
+          "variant": 137,
+          "won": true,
+          "stars": 2,
+          "seconds": 15.95
+        },
+        {
+          "variant": 138,
+          "won": true,
+          "stars": 2,
+          "seconds": 14.44
+        },
+        {
+          "variant": 139,
+          "won": true,
+          "stars": 2,
+          "seconds": 19.54
+        },
+        {
+          "variant": 140,
+          "won": true,
+          "stars": 2,
+          "seconds": 15.87
+        },
+        {
+          "variant": 141,
+          "won": true,
+          "stars": 3,
+          "seconds": 12.65
+        }
+      ]
+    },
+    {
+      "id": "W10-01",
+      "seed": 10180,
+      "policyVariant": 0,
+      "won": true,
+      "stars": 3,
+      "seconds": 2.37,
+      "firstObjective": 1.12,
+      "damage": 0,
+      "objectives": 3,
+      "total": 3,
+      "score": 982,
+      "chainReactions": 0,
+      "lastStage": 3,
+      "lastObjective": "W10-01:2:0",
+      "inputSHA256": "ffb29a551774038320b2da6eadb7588779cc6afd6946a74c833d12450043c678",
+      "attempts": [
+        {
+          "variant": 0,
+          "won": true,
+          "stars": 3,
+          "seconds": 2.37
+        }
+      ]
+    },
+    {
+      "id": "W10-02",
+      "seed": 10181,
+      "policyVariant": 0,
+      "won": true,
+      "stars": 3,
+      "seconds": 6,
+      "firstObjective": 1.47,
+      "damage": 0,
+      "objectives": 4,
+      "total": 4,
+      "score": 1530,
+      "chainReactions": 0,
+      "lastStage": 4,
+      "lastObjective": "W10-02:3:0",
+      "inputSHA256": "46adff53e42ee71e837e1d134ea1f0c1637ad775e050e6f57e35875dbafdb0d0",
+      "attempts": [
+        {
+          "variant": 0,
+          "won": true,
+          "stars": 3,
+          "seconds": 6
+        }
+      ]
+    },
+    {
+      "id": "W10-03",
+      "seed": 10182,
+      "policyVariant": 0,
+      "won": true,
+      "stars": 3,
+      "seconds": 3.56,
+      "firstObjective": 0.82,
+      "damage": 0,
+      "objectives": 4,
+      "total": 4,
+      "score": 1181,
+      "chainReactions": 0,
+      "lastStage": 4,
+      "lastObjective": "W10-03:3:0",
+      "inputSHA256": "17dbfd3fdaa0f195ce77ee18b6ca3480073bcfcb6298f3c927e5385da1e48915",
+      "attempts": [
+        {
+          "variant": 0,
+          "won": true,
+          "stars": 3,
+          "seconds": 3.56
+        }
+      ]
+    },
+    {
+      "id": "W10-04",
+      "seed": 10183,
+      "policyVariant": 1,
+      "won": true,
+      "stars": 3,
+      "seconds": 7.57,
+      "firstObjective": 2.55,
+      "damage": 0,
+      "objectives": 4,
+      "total": 4,
+      "score": 1352,
+      "chainReactions": 0,
+      "lastStage": 3,
+      "lastObjective": "W10-04:2:0",
+      "inputSHA256": "ee9228054db998bb53e1dfa9570e0954672b59596b9c757fa644f29fec675909",
+      "attempts": [
+        {
+          "variant": 0,
+          "won": true,
+          "stars": 2,
+          "seconds": 8.33
+        },
+        {
+          "variant": 1,
+          "won": true,
+          "stars": 3,
+          "seconds": 7.57
+        }
+      ]
+    },
+    {
+      "id": "W10-05",
+      "seed": 10184,
+      "policyVariant": 0,
+      "won": true,
+      "stars": 3,
+      "seconds": 11.68,
+      "firstObjective": 2.77,
+      "damage": 0,
+      "objectives": 4,
+      "total": 4,
+      "score": 1441,
+      "chainReactions": 1,
+      "lastStage": 4,
+      "lastObjective": "W10-05:3:0",
+      "inputSHA256": "9527482fb35b14117760aaa43ca4a520ff2400cf052c427b02d026a115501f56",
+      "attempts": [
+        {
+          "variant": 0,
+          "won": true,
+          "stars": 3,
+          "seconds": 11.68
+        }
+      ]
+    },
+    {
+      "id": "W10-06",
+      "seed": 10185,
+      "policyVariant": 5,
+      "won": true,
+      "stars": 3,
+      "seconds": 8.51,
+      "firstObjective": 2.83,
+      "damage": 0,
+      "objectives": 4,
+      "total": 4,
+      "score": 1452,
+      "chainReactions": 0,
+      "lastStage": 4,
+      "lastObjective": "W10-06:3:0",
+      "inputSHA256": "7f605b84ba42c22d39fc15ee06cfd30eed7258460cce9064ea25e4d1c11ea57b",
+      "attempts": [
+        {
+          "variant": 0,
+          "won": true,
+          "stars": 2,
+          "seconds": 9.74
+        },
+        {
+          "variant": 1,
+          "won": true,
+          "stars": 2,
+          "seconds": 8.18
+        },
+        {
+          "variant": 2,
+          "won": true,
+          "stars": 2,
+          "seconds": 8.19
+        },
+        {
+          "variant": 3,
+          "won": true,
+          "stars": 2,
+          "seconds": 8.15
+        },
+        {
+          "variant": 4,
+          "won": true,
+          "stars": 2,
+          "seconds": 8.31
+        },
+        {
+          "variant": 5,
+          "won": true,
+          "stars": 3,
+          "seconds": 8.51
+        }
+      ]
+    },
+    {
+      "id": "W10-07",
+      "seed": 10186,
+      "policyVariant": 0,
+      "won": true,
+      "stars": 3,
+      "seconds": 10.61,
+      "firstObjective": 4.69,
+      "damage": 0,
+      "objectives": 4,
+      "total": 4,
+      "score": 1452,
+      "chainReactions": 1,
+      "lastStage": 3,
+      "lastObjective": "W10-07:2:0",
+      "inputSHA256": "28295a6006ed1cf0cd5e44521e60fb0a927db0f092465fe97ff4b4fc8d141087",
+      "attempts": [
+        {
+          "variant": 0,
+          "won": true,
+          "stars": 3,
+          "seconds": 10.61
+        }
+      ]
+    },
+    {
+      "id": "W10-08",
+      "seed": 10187,
+      "policyVariant": 0,
+      "won": true,
+      "stars": 3,
+      "seconds": 11.04,
+      "firstObjective": 1.13,
+      "damage": 0,
+      "objectives": 5,
+      "total": 5,
+      "score": 1728,
+      "chainReactions": 0,
+      "lastStage": 5,
+      "lastObjective": "W10-08:4:0",
+      "inputSHA256": "c7b47960fc36c9e3ba21004019fc7dd836f8d02f3fc35bdfdbd2c5465feb3f9d",
+      "attempts": [
+        {
+          "variant": 0,
+          "won": true,
+          "stars": 3,
+          "seconds": 11.04
+        }
+      ]
+    },
+    {
+      "id": "W10-09",
+      "seed": 10188,
+      "policyVariant": 0,
+      "won": true,
+      "stars": 3,
+      "seconds": 11.17,
+      "firstObjective": 1.37,
+      "damage": 0,
+      "objectives": 6,
+      "total": 6,
+      "score": 2039,
+      "chainReactions": 1,
+      "lastStage": 6,
+      "lastObjective": "W10-09:5:0",
+      "inputSHA256": "e600c813e350bc61820b895a42e5667fbc5e4130ca2c05289690d9f7331356e6",
+      "attempts": [
+        {
+          "variant": 0,
+          "won": true,
+          "stars": 3,
+          "seconds": 11.17
+        }
+      ]
+    },
+    {
+      "id": "W10-10",
+      "seed": 10189,
+      "policyVariant": 5,
+      "won": true,
+      "stars": 3,
+      "seconds": 10.59,
+      "firstObjective": 1.4,
+      "damage": 0,
+      "objectives": 4,
+      "total": 4,
+      "score": 2757,
+      "chainReactions": 1,
+      "lastStage": 4,
+      "lastObjective": "W10-10:3:0",
+      "inputSHA256": "1fbd76b52aaeb2dc9e0115fe07cf5e2211abab8a21a57d8c6ed70ba12c9034ca",
+      "attempts": [
+        {
+          "variant": 0,
+          "won": true,
+          "stars": 2,
+          "seconds": 16.37
+        },
+        {
+          "variant": 1,
+          "won": true,
+          "stars": 2,
+          "seconds": 13.52
+        },
+        {
+          "variant": 2,
+          "won": true,
+          "stars": 2,
+          "seconds": 15.52
+        },
+        {
+          "variant": 3,
+          "won": true,
+          "stars": 2,
+          "seconds": 15.29
+        },
+        {
+          "variant": 4,
+          "won": true,
+          "stars": 2,
+          "seconds": 14.33
+        },
+        {
+          "variant": 5,
+          "won": true,
+          "stars": 3,
+          "seconds": 10.59
+        }
+      ]
+    }
+  ]
+}

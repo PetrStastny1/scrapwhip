@@ -1,0 +1,257 @@
+{
+  "tickRate": 120,
+  "method": "Production per-contract seed and unmodified fixed-step engine; input-only reference route and fresh independent replay of every recorded control stream. Per-level first successful reference variant, no state writes.",
+  "replayCount": 10,
+  "results": [
+    {
+      "id": "W01-10",
+      "seed": 1018,
+      "policyVariant": 0,
+      "won": true,
+      "stars": 2,
+      "seconds": 4.79,
+      "firstObjective": 4.79,
+      "damage": 2,
+      "objectives": 1,
+      "total": 1,
+      "score": 1804,
+      "chainReactions": 0,
+      "lastStage": 1,
+      "lastObjective": "W01-10:1:0",
+      "inputSHA256": "d1d09b4038f4576c1036190c50750230d2a544987934a238ab59d5f33e96a89e",
+      "attempts": [
+        {
+          "variant": 0,
+          "won": true,
+          "stars": 2,
+          "seconds": 4.79
+        }
+      ]
+    },
+    {
+      "id": "W02-10",
+      "seed": 2037,
+      "policyVariant": 0,
+      "won": true,
+      "stars": 2,
+      "seconds": 5.93,
+      "firstObjective": 5.93,
+      "damage": 3,
+      "objectives": 1,
+      "total": 1,
+      "score": 1821,
+      "chainReactions": 0,
+      "lastStage": 1,
+      "lastObjective": "W02-10:2:0",
+      "inputSHA256": "bf95f37b7820d50f656ecbf0ae697787c48a77dd2c6a1b063de8e0c49abb6269",
+      "attempts": [
+        {
+          "variant": 0,
+          "won": true,
+          "stars": 2,
+          "seconds": 5.93
+        }
+      ]
+    },
+    {
+      "id": "W03-10",
+      "seed": 3056,
+      "policyVariant": 0,
+      "won": true,
+      "stars": 2,
+      "seconds": 4.5,
+      "firstObjective": 4.5,
+      "damage": 2,
+      "objectives": 1,
+      "total": 1,
+      "score": 1818,
+      "chainReactions": 0,
+      "lastStage": 1,
+      "lastObjective": "W03-10:2:0",
+      "inputSHA256": "61585049224d5d1bbb3ef30e230990fda1ca2f42112307ece8d11aec98554d08",
+      "attempts": [
+        {
+          "variant": 0,
+          "won": true,
+          "stars": 2,
+          "seconds": 4.5
+        }
+      ]
+    },
+    {
+      "id": "W04-10",
+      "seed": 4075,
+      "policyVariant": 0,
+      "won": true,
+      "stars": 2,
+      "seconds": 3.87,
+      "firstObjective": 3.87,
+      "damage": 2,
+      "objectives": 1,
+      "total": 1,
+      "score": 1888,
+      "chainReactions": 0,
+      "lastStage": 1,
+      "lastObjective": "W04-10:2:0",
+      "inputSHA256": "5c08968ece7425acdb8ba9bb62b3d55abcc6d570e279d8412864a13654451170",
+      "attempts": [
+        {
+          "variant": 0,
+          "won": true,
+          "stars": 2,
+          "seconds": 3.87
+        }
+      ]
+    },
+    {
+      "id": "W05-10",
+      "seed": 5094,
+      "policyVariant": 0,
+      "won": true,
+      "stars": 2,
+      "seconds": 8.31,
+      "firstObjective": 8.31,
+      "damage": 4,
+      "objectives": 1,
+      "total": 1,
+      "score": 1780,
+      "chainReactions": 0,
+      "lastStage": 1,
+      "lastObjective": "W05-10:2:0",
+      "inputSHA256": "bf77d38cdd2e12e540c55046c7c06a02c1ad0671edf568557f75b877e51d4a5d",
+      "attempts": [
+        {
+          "variant": 0,
+          "won": true,
+          "stars": 2,
+          "seconds": 8.31
+        }
+      ]
+    },
+    {
+      "id": "W06-10",
+      "seed": 6113,
+      "policyVariant": 0,
+      "won": true,
+      "stars": 2,
+      "seconds": 5.73,
+      "firstObjective": 5.73,
+      "damage": 3,
+      "objectives": 1,
+      "total": 1,
+      "score": 1759,
+      "chainReactions": 0,
+      "lastStage": 1,
+      "lastObjective": "W06-10:2:0",
+      "inputSHA256": "718cba31827afdd6b294da61825bda3b9229548387c10dd7e4953d951f72b00b",
+      "attempts": [
+        {
+          "variant": 0,
+          "won": true,
+          "stars": 2,
+          "seconds": 5.73
+        }
+      ]
+    },
+    {
+      "id": "W07-10",
+      "seed": 7132,
+      "policyVariant": 0,
+      "won": true,
+      "stars": 2,
+      "seconds": 4.73,
+      "firstObjective": 4.73,
+      "damage": 2,
+      "objectives": 1,
+      "total": 1,
+      "score": 1955,
+      "chainReactions": 0,
+      "lastStage": 1,
+      "lastObjective": "W07-10:3:0",
+      "inputSHA256": "1e306d1386441aa0eb71458d1de619a5c097e755034a72bfadc2768502216177",
+      "attempts": [
+        {
+          "variant": 0,
+          "won": true,
+          "stars": 2,
+          "seconds": 4.73
+        }
+      ]
+    },
+    {
+      "id": "W08-10",
+      "seed": 8151,
+      "policyVariant": 0,
+      "won": true,
+      "stars": 2,
+      "seconds": 5.49,
+      "firstObjective": 5.49,
+      "damage": 3,
+      "objectives": 1,
+      "total": 1,
+      "score": 1868,
+      "chainReactions": 0,
+      "lastStage": 1,
+      "lastObjective": "W08-10:2:0",
+      "inputSHA256": "3ac49510f2c378f085ded35483ab9217b93791f74e988a3c6e88ffc0ad354daa",
+      "attempts": [
+        {
+          "variant": 0,
+          "won": true,
+          "stars": 2,
+          "seconds": 5.49
+        }
+      ]
+    },
+    {
+      "id": "W09-10",
+      "seed": 9170,
+      "policyVariant": 0,
+      "won": true,
+      "stars": 2,
+      "seconds": 5.27,
+      "firstObjective": 5.27,
+      "damage": 3,
+      "objectives": 1,
+      "total": 1,
+      "score": 1909,
+      "chainReactions": 0,
+      "lastStage": 1,
+      "lastObjective": "W09-10:3:0",
+      "inputSHA256": "f15aa5a43797a0a260475c75b8885403e1a43af67a2eec30d0e0f2736b41c7f6",
+      "attempts": [
+        {
+          "variant": 0,
+          "won": true,
+          "stars": 2,
+          "seconds": 5.27
+        }
+      ]
+    },
+    {
+      "id": "W10-10",
+      "seed": 10189,
+      "policyVariant": 0,
+      "won": true,
+      "stars": 2,
+      "seconds": 10.46,
+      "firstObjective": 10.46,
+      "damage": 6,
+      "objectives": 1,
+      "total": 1,
+      "score": 1948,
+      "chainReactions": 0,
+      "lastStage": 1,
+      "lastObjective": "W10-10:3:0",
+      "inputSHA256": "618843a971e0132cc7359f5070fa25b53d9759a874335c74945ebe88feb7c0c8",
+      "attempts": [
+        {
+          "variant": 0,
+          "won": true,
+          "stars": 2,
+          "seconds": 10.46
+        }
+      ]
+    }
+  ]
+}
