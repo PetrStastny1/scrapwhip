@@ -1,0 +1,38 @@
+[
+  {
+    "eng": "chromium",
+    "version": "158.0.8127.0",
+    "touch": true,
+    "firstHit": 1,
+    "paused": true,
+    "dailyReady": true,
+    "rotated": true,
+    "errors": [],
+    "requests": [],
+    "status": "PASS"
+  },
+  {
+    "eng": "firefox",
+    "version": "153.0",
+    "touch": false,
+    "firstHit": 1,
+    "paused": true,
+    "dailyReady": true,
+    "rotated": true,
+    "errors": [],
+    "requests": [],
+    "status": "PASS"
+  },
+  {
+    "eng": "webkit",
+    "version": "26.5",
+    "touch": true,
+    "firstHit": 1,
+    "paused": true,
+    "dailyReady": true,
+    "rotated": true,
+    "errors": [],
+    "requests": [],
+    "status": "PASS"
+  }
+]

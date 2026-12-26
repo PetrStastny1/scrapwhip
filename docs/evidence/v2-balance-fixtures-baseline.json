@@ -1,0 +1,223 @@
+{
+  "sha256": "54b606023a3e1fc1f255096ee176ab88b952666b5a89f59298c3847767af3cc0",
+  "passiveWrecks": 1,
+  "accurateHitCount": 32,
+  "wrongAngleWrecks": 2,
+  "durableHitDamageRange": [
+    2,
+    3
+  ],
+  "firstTargetSuccess": 32,
+  "firstTargetWreckRange": [
+    0.09999999999999999,
+    0.09999999999999999
+  ],
+  "firstTarget": [
+    {
+      "seed": 37311,
+      "wrecks": 2,
+      "first": 0.09999999999999999
+    },
+    {
+      "seed": 37334,
+      "wrecks": 2,
+      "first": 0.09999999999999999
+    },
+    {
+      "seed": 37357,
+      "wrecks": 2,
+      "first": 0.09999999999999999
+    },
+    {
+      "seed": 37380,
+      "wrecks": 2,
+      "first": 0.09999999999999999
+    },
+    {
+      "seed": 37403,
+      "wrecks": 2,
+      "first": 0.09999999999999999
+    },
+    {
+      "seed": 37426,
+      "wrecks": 2,
+      "first": 0.09999999999999999
+    },
+    {
+      "seed": 37449,
+      "wrecks": 2,
+      "first": 0.09999999999999999
+    },
+    {
+      "seed": 37472,
+      "wrecks": 2,
+      "first": 0.09999999999999999
+    },
+    {
+      "seed": 37495,
+      "wrecks": 2,
+      "first": 0.09999999999999999
+    },
+    {
+      "seed": 37518,
+      "wrecks": 2,
+      "first": 0.09999999999999999
+    },
+    {
+      "seed": 37541,
+      "wrecks": 2,
+      "first": 0.09999999999999999
+    },
+    {
+      "seed": 37564,
+      "wrecks": 2,
+      "first": 0.09999999999999999
+    },
+    {
+      "seed": 37587,
+      "wrecks": 2,
+      "first": 0.09999999999999999
+    },
+    {
+      "seed": 37610,
+      "wrecks": 2,
+      "first": 0.09999999999999999
+    },
+    {
+      "seed": 37633,
+      "wrecks": 2,
+      "first": 0.09999999999999999
+    },
+    {
+      "seed": 37656,
+      "wrecks": 2,
+      "first": 0.09999999999999999
+    },
+    {
+      "seed": 37679,
+      "wrecks": 2,
+      "first": 0.09999999999999999
+    },
+    {
+      "seed": 37702,
+      "wrecks": 2,
+      "first": 0.09999999999999999
+    },
+    {
+      "seed": 37725,
+      "wrecks": 2,
+      "first": 0.09999999999999999
+    },
+    {
+      "seed": 37748,
+      "wrecks": 2,
+      "first": 0.09999999999999999
+    },
+    {
+      "seed": 37771,
+      "wrecks": 2,
+      "first": 0.09999999999999999
+    },
+    {
+      "seed": 37794,
+      "wrecks": 2,
+      "first": 0.09999999999999999
+    },
+    {
+      "seed": 37817,
+      "wrecks": 2,
+      "first": 0.09999999999999999
+    },
+    {
+      "seed": 37840,
+      "wrecks": 2,
+      "first": 0.09999999999999999
+    },
+    {
+      "seed": 37863,
+      "wrecks": 2,
+      "first": 0.09999999999999999
+    },
+    {
+      "seed": 37886,
+      "wrecks": 2,
+      "first": 0.09999999999999999
+    },
+    {
+      "seed": 37909,
+      "wrecks": 2,
+      "first": 0.09999999999999999
+    },
+    {
+      "seed": 37932,
+      "wrecks": 2,
+      "first": 0.09999999999999999
+    },
+    {
+      "seed": 37955,
+      "wrecks": 2,
+      "first": 0.09999999999999999
+    },
+    {
+      "seed": 37978,
+      "wrecks": 2,
+      "first": 0.09999999999999999
+    },
+    {
+      "seed": 38001,
+      "wrecks": 2,
+      "first": 0.09999999999999999
+    },
+    {
+      "seed": 38024,
+      "wrecks": 2,
+      "first": 0.09999999999999999
+    }
+  ],
+  "durableHits": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    2,
+    2,
+    2,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    2,
+    2,
+    2
+  ],
+  "roleProof": {
+    "normalGlance": {
+      "damage": 1,
+      "shield": false
+    },
+    "armoredGlance": {
+      "damage": 1,
+      "shield": false
+    },
+    "armoredDirectedDamage": 2
+  },
+  "method": "Controlled fixtures with no player movement, stationary foes except actual opening target. Wrong angle is 147.6° from the selected target. First-target test uses unmodified production spawn and a single aimed press."
+}

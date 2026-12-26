@@ -1,0 +1,56 @@
+{
+  "browser": "158.0.8127.0",
+  "realGameplayInputs": true,
+  "cases": [
+    {
+      "width": 360,
+      "height": 640,
+      "locale": "en",
+      "touch": true,
+      "firstWreck": 1,
+      "firstScore": 100,
+      "boostText": "3%",
+      "modeChecks": true,
+      "syntheticShopUiUpgrade": true,
+      "syntheticEndUiRetry": true
+    },
+    {
+      "width": 430,
+      "height": 932,
+      "locale": "cs",
+      "touch": true,
+      "firstWreck": 1,
+      "firstScore": 100,
+      "boostText": "1%",
+      "modeChecks": true,
+      "syntheticShopUiUpgrade": true,
+      "syntheticEndUiRetry": true
+    },
+    {
+      "width": 640,
+      "height": 360,
+      "locale": "cs",
+      "touch": true,
+      "firstWreck": 1,
+      "firstScore": 100,
+      "boostText": "3%",
+      "modeChecks": true,
+      "syntheticShopUiUpgrade": true,
+      "syntheticEndUiRetry": true
+    },
+    {
+      "width": 800,
+      "height": 450,
+      "locale": "en",
+      "touch": false,
+      "firstWreck": 1,
+      "firstScore": 100,
+      "boostText": "2%",
+      "modeChecks": true,
+      "syntheticShopUiUpgrade": true,
+      "syntheticEndUiRetry": true
+    }
+  ],
+  "consoleErrors": [],
+  "network": []
+}

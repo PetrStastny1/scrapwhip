@@ -1,0 +1,7168 @@
+{
+  "protocol": "scrapwhip-independent-v2.1",
+  "root": "src/core.js",
+  "sha256": "5c5a4504424c9e021f9e8def9b136579b518b70a6c895bc8def1b97b1d2d9a03",
+  "mode": "solo",
+  "seeds": 8,
+  "horizon": 360,
+  "tickRate": 120,
+  "note": "CPU simulation only; policies do not represent measured human skill. Kills from props count as wrecks. First30 is the first 30 simulated tick-seconds or terminal if earlier. Survival means no terminal at budget, not completion.",
+  "elapsedMs": 13358.881147,
+  "results": {
+    "randomDrive": {
+      "summary": {
+        "count": 8,
+        "survive": 0.5,
+        "wave1Clear": 1,
+        "wave3Reached": 1,
+        "medianWave": 16,
+        "minWave": 6,
+        "maxWave": 16,
+        "mean": {
+          "clock": 266.0906249999199,
+          "wave": 12.125,
+          "wrecks": 294,
+          "score": 193625,
+          "hp": 2.625,
+          "loot": 1796.125,
+          "peak": 22.375,
+          "hurt": 36.625,
+          "whips": 619.125,
+          "repairs": 15.125,
+          "boosts": 55.75
+        },
+        "firstWreckRate": 1,
+        "firstWreckWithin10": 1,
+        "firstWreckMedian": 3.4583333333333237,
+        "firstUpgradeRate": 1,
+        "firstUpgradeMedian": 23.199999999999324,
+        "arenaCounts": {
+          "2": 1,
+          "3": 7
+        },
+        "bossMapUnion": [
+          0,
+          1,
+          2
+        ],
+        "wreckRoles": {
+          "0": 1350,
+          "1": 548,
+          "2": 425,
+          "3": 29
+        },
+        "first30": {
+          "clock": 29.99999999999894,
+          "wave": 2,
+          "wrecks": 13.625,
+          "score": 4545,
+          "hp": 5.375,
+          "loot": 108.5,
+          "peak": 4.875,
+          "hurt": 3.25,
+          "whips": 63.125,
+          "repairs": 0.5,
+          "boosts": 7
+        }
+      },
+      "runs": [
+        {
+          "seed": 826366247,
+          "kind": "randomDrive",
+          "timeBudget": 360,
+          "ticks": 43200,
+          "terminal": false,
+          "completedTime": 359.9999999998369,
+          "clock": 359.9999999998369,
+          "wave": 16,
+          "wrecks": 445,
+          "score": 274380,
+          "hp": 6,
+          "max": 13,
+          "loot": 2709,
+          "peak": 24,
+          "hurt": 70,
+          "whips": 788,
+          "repairs": 23,
+          "boosts": 75,
+          "first": {
+            "wreck": 3.4583333333333237,
+            "hurt": 3.824999999999989,
+            "upgrade": 21.2666666666661,
+            "whip": 0.008333333333333333,
+            "repair": 5.066666666666708
+          },
+          "first30": {
+            "clock": 29.999999999998938,
+            "wave": 2,
+            "wrecks": 17,
+            "score": 5540,
+            "hp": 6,
+            "max": 7,
+            "loot": 98,
+            "peak": 5,
+            "hurt": 4,
+            "whips": 63,
+            "repairs": 2,
+            "boosts": 7
+          },
+          "waveLog": [
+            {
+              "wave": 1,
+              "time": 21.2666666666661,
+              "score": 2100,
+              "kills": 8,
+              "health": 5,
+              "upgrade": "mass"
+            },
+            {
+              "wave": 2,
+              "time": 33.83333333333206,
+              "score": 7330,
+              "kills": 19,
+              "health": 7,
+              "upgrade": "twin"
+            },
+            {
+              "wave": 3,
+              "time": 46.449999999998006,
+              "score": 18510,
+              "kills": 34,
+              "health": 7,
+              "upgrade": "cable"
+            },
+            {
+              "wave": 4,
+              "time": 62.3999999999971,
+              "score": 26370,
+              "kills": 51,
+              "health": 3,
+              "upgrade": "armor"
+            },
+            {
+              "wave": 5,
+              "time": 80.76666666667701,
+              "score": 37460,
+              "kills": 71,
+              "health": 4,
+              "upgrade": "cable"
+            },
+            {
+              "wave": 6,
+              "time": 104.00833333336217,
+              "score": 52810,
+              "kills": 95,
+              "health": 2,
+              "upgrade": "repair"
+            },
+            {
+              "wave": 7,
+              "time": 128.65833333338065,
+              "score": 68150,
+              "kills": 121,
+              "health": 6,
+              "upgrade": "cable"
+            },
+            {
+              "wave": 8,
+              "time": 152.90000000002527,
+              "score": 83150,
+              "kills": 149,
+              "health": 2,
+              "upgrade": "repair"
+            },
+            {
+              "wave": 9,
+              "time": 178.87500000000165,
+              "score": 102950,
+              "kills": 180,
+              "health": 4,
+              "upgrade": "armor"
+            },
+            {
+              "wave": 10,
+              "time": 205.98333333331033,
+              "score": 123150,
+              "kills": 212,
+              "health": 4,
+              "upgrade": "armor"
+            },
+            {
+              "wave": 11,
+              "time": 232.56666666661948,
+              "score": 145510,
+              "kills": 246,
+              "health": 5,
+              "upgrade": "mass"
+            },
+            {
+              "wave": 12,
+              "time": 257.69999999992996,
+              "score": 169400,
+              "kills": 283,
+              "health": 1,
+              "upgrade": "repair"
+            },
+            {
+              "wave": 13,
+              "time": 282.34999999990754,
+              "score": 189580,
+              "kills": 321,
+              "health": 6,
+              "upgrade": "motor"
+            },
+            {
+              "wave": 14,
+              "time": 308.0249999998842,
+              "score": 214250,
+              "kills": 361,
+              "health": 1,
+              "upgrade": "repair"
+            },
+            {
+              "wave": 15,
+              "time": 334.0499999998605,
+              "score": 245000,
+              "kills": 404,
+              "health": 8,
+              "upgrade": "mass"
+            }
+          ],
+          "counts": {
+            "boost": 75,
+            "whip": 788,
+            "trail": 7997,
+            "snap": 783,
+            "boom": 126,
+            "box": 506,
+            "nut": 1021,
+            "wreck": 445,
+            "hurt": 70,
+            "repair": 23,
+            "charge": 45,
+            "clear": 15,
+            "dash": 38,
+            "hit": 311,
+            "shield": 81,
+            "boss": 5,
+            "blast": 116
+          },
+          "maps": [
+            0,
+            1,
+            2
+          ],
+          "wreckRoles": {
+            "0": 255,
+            "1": 101,
+            "2": 84,
+            "3": 5
+          },
+          "bossMaps": [
+            0,
+            1,
+            2
+          ],
+          "cpuMs": 563.294369
+        },
+        {
+          "seed": 826470976,
+          "kind": "randomDrive",
+          "timeBudget": 360,
+          "ticks": 43200,
+          "terminal": false,
+          "completedTime": 359.9999999998369,
+          "clock": 359.9999999998369,
+          "wave": 16,
+          "wrecks": 442,
+          "score": 307580,
+          "hp": 3,
+          "max": 11,
+          "loot": 2578,
+          "peak": 33,
+          "hurt": 40,
+          "whips": 893,
+          "repairs": 21,
+          "boosts": 75,
+          "first": {
+            "wreck": 3.9416666666666553,
+            "hurt": 9.091666666666791,
+            "upgrade": 20.233333333332826,
+            "whip": 0.008333333333333333,
+            "repair": 28.683333333332346
+          },
+          "first30": {
+            "clock": 29.999999999998938,
+            "wave": 2,
+            "wrecks": 17,
+            "score": 5460,
+            "hp": 6,
+            "max": 7,
+            "loot": 146,
+            "peak": 4,
+            "hurt": 3,
+            "whips": 63,
+            "repairs": 1,
+            "boosts": 7
+          },
+          "waveLog": [
+            {
+              "wave": 1,
+              "time": 20.233333333332826,
+              "score": 2400,
+              "kills": 8,
+              "health": 6,
+              "upgrade": "mass"
+            },
+            {
+              "wave": 2,
+              "time": 32.199999999998816,
+              "score": 6190,
+              "kills": 19,
+              "health": 7,
+              "upgrade": "twin"
+            },
+            {
+              "wave": 3,
+              "time": 44.32499999999813,
+              "score": 15160,
+              "kills": 34,
+              "health": 7,
+              "upgrade": "mass"
+            },
+            {
+              "wave": 4,
+              "time": 61.02499999999718,
+              "score": 26280,
+              "kills": 51,
+              "health": 7,
+              "upgrade": "mass"
+            },
+            {
+              "wave": 5,
+              "time": 79.95833333334303,
+              "score": 40720,
+              "kills": 71,
+              "health": 6,
+              "upgrade": "motor"
+            },
+            {
+              "wave": 6,
+              "time": 102.88333333336128,
+              "score": 68790,
+              "kills": 95,
+              "health": 7,
+              "upgrade": "storm"
+            },
+            {
+              "wave": 7,
+              "time": 126.55833333338012,
+              "score": 87020,
+              "kills": 121,
+              "health": 6,
+              "upgrade": "armor"
+            },
+            {
+              "wave": 8,
+              "time": 151.82500000002625,
+              "score": 104350,
+              "kills": 149,
+              "health": 7,
+              "upgrade": "motor"
+            },
+            {
+              "wave": 9,
+              "time": 178.0500000000024,
+              "score": 125640,
+              "kills": 180,
+              "health": 7,
+              "upgrade": "motor"
+            },
+            {
+              "wave": 10,
+              "time": 205.0333333333112,
+              "score": 146760,
+              "kills": 212,
+              "health": 5,
+              "upgrade": "cable"
+            },
+            {
+              "wave": 11,
+              "time": 232.0583333332866,
+              "score": 168170,
+              "kills": 246,
+              "health": 2,
+              "upgrade": "repair"
+            },
+            {
+              "wave": 12,
+              "time": 258.95833333326215,
+              "score": 194660,
+              "kills": 283,
+              "health": 6,
+              "upgrade": "armor"
+            },
+            {
+              "wave": 13,
+              "time": 284.9249999999052,
+              "score": 222500,
+              "kills": 321,
+              "health": 8,
+              "upgrade": "ram"
+            },
+            {
+              "wave": 14,
+              "time": 309.9749999998824,
+              "score": 253190,
+              "kills": 361,
+              "health": 7,
+              "upgrade": "storm"
+            },
+            {
+              "wave": 15,
+              "time": 337.00833333319116,
+              "score": 285810,
+              "kills": 404,
+              "health": 6,
+              "upgrade": "cable"
+            }
+          ],
+          "counts": {
+            "boost": 75,
+            "whip": 893,
+            "trail": 7875,
+            "box": 459,
+            "snap": 889,
+            "charge": 46,
+            "boom": 118,
+            "nut": 960,
+            "wreck": 442,
+            "hurt": 40,
+            "clear": 15,
+            "hit": 397,
+            "dash": 40,
+            "repair": 21,
+            "shield": 88,
+            "blast": 104,
+            "boss": 5,
+            "nova": 274
+          },
+          "maps": [
+            0,
+            1,
+            2
+          ],
+          "wreckRoles": {
+            "0": 255,
+            "1": 104,
+            "2": 78,
+            "3": 5
+          },
+          "bossMaps": [
+            0,
+            1,
+            2
+          ],
+          "cpuMs": 490.131131
+        },
+        {
+          "seed": 826575705,
+          "kind": "randomDrive",
+          "timeBudget": 360,
+          "ticks": 24629,
+          "terminal": true,
+          "completedTime": 205.24166666664433,
+          "clock": 205.24166666664433,
+          "wave": 10,
+          "wrecks": 210,
+          "score": 137590,
+          "hp": 0,
+          "max": 7,
+          "loot": 1321,
+          "peak": 27,
+          "hurt": 24,
+          "whips": 441,
+          "repairs": 9,
+          "boosts": 43,
+          "first": {
+            "wreck": 6.341666666666772,
+            "hurt": 6.31666666666677,
+            "upgrade": 21.283333333332767,
+            "whip": 0.008333333333333333,
+            "repair": 35.924999999998604
+          },
+          "first30": {
+            "clock": 29.999999999998938,
+            "wave": 2,
+            "wrecks": 16,
+            "score": 7280,
+            "hp": 4,
+            "max": 7,
+            "loot": 112,
+            "peak": 8,
+            "hurt": 3,
+            "whips": 64,
+            "repairs": 0,
+            "boosts": 7
+          },
+          "waveLog": [
+            {
+              "wave": 1,
+              "time": 21.283333333332767,
+              "score": 1980,
+              "kills": 8,
+              "health": 4,
+              "upgrade": "mass"
+            },
+            {
+              "wave": 2,
+              "time": 35.924999999998604,
+              "score": 8610,
+              "kills": 19,
+              "health": 6,
+              "upgrade": "twin"
+            },
+            {
+              "wave": 3,
+              "time": 49.941666666664474,
+              "score": 18880,
+              "kills": 34,
+              "health": 6,
+              "upgrade": "mass"
+            },
+            {
+              "wave": 4,
+              "time": 64.99166666666446,
+              "score": 27760,
+              "kills": 51,
+              "health": 3,
+              "upgrade": "storm"
+            },
+            {
+              "wave": 5,
+              "time": 83.35833333334574,
+              "score": 41170,
+              "kills": 71,
+              "health": 3,
+              "upgrade": "storm"
+            },
+            {
+              "wave": 6,
+              "time": 106.69166666669764,
+              "score": 59600,
+              "kills": 95,
+              "health": 3,
+              "upgrade": "ram"
+            },
+            {
+              "wave": 7,
+              "time": 130.85833333337865,
+              "score": 72970,
+              "kills": 121,
+              "health": 1,
+              "upgrade": "repair"
+            },
+            {
+              "wave": 8,
+              "time": 156.47500000002202,
+              "score": 91810,
+              "kills": 149,
+              "health": 6,
+              "upgrade": "cable"
+            },
+            {
+              "wave": 9,
+              "time": 182.10833333333204,
+              "score": 120420,
+              "kills": 180,
+              "health": 5,
+              "upgrade": "motor"
+            }
+          ],
+          "counts": {
+            "boost": 43,
+            "whip": 441,
+            "trail": 4529,
+            "box": 252,
+            "snap": 435,
+            "nut": 510,
+            "boom": 62,
+            "dash": 35,
+            "hurt": 24,
+            "wreck": 210,
+            "clear": 9,
+            "hit": 139,
+            "shield": 31,
+            "repair": 9,
+            "charge": 12,
+            "boss": 3,
+            "blast": 52,
+            "nova": 99,
+            "finish": 1
+          },
+          "maps": [
+            0,
+            1,
+            2
+          ],
+          "wreckRoles": {
+            "0": 123,
+            "1": 51,
+            "2": 33,
+            "3": 3
+          },
+          "bossMaps": [
+            0,
+            1,
+            2
+          ],
+          "cpuMs": 213.92658600000004
+        },
+        {
+          "seed": 826680434,
+          "kind": "randomDrive",
+          "timeBudget": 360,
+          "ticks": 43200,
+          "terminal": false,
+          "completedTime": 359.9999999998369,
+          "clock": 359.9999999998369,
+          "wave": 16,
+          "wrecks": 431,
+          "score": 307310,
+          "hp": 6,
+          "max": 13,
+          "loot": 2573,
+          "peak": 24,
+          "hurt": 42,
+          "whips": 863,
+          "repairs": 25,
+          "boosts": 75,
+          "first": {
+            "wreck": 2.283333333333328,
+            "hurt": 7.616666666666835,
+            "upgrade": 21.808333333332737,
+            "whip": 0.008333333333333333,
+            "repair": 17.049999999999674
+          },
+          "first30": {
+            "clock": 29.999999999998938,
+            "wave": 2,
+            "wrecks": 16,
+            "score": 5830,
+            "hp": 7,
+            "max": 7,
+            "loot": 133,
+            "peak": 6,
+            "hurt": 1,
+            "whips": 63,
+            "repairs": 1,
+            "boosts": 7
+          },
+          "waveLog": [
+            {
+              "wave": 1,
+              "time": 21.808333333332737,
+              "score": 2320,
+              "kills": 8,
+              "health": 7,
+              "upgrade": "mass"
+            },
+            {
+              "wave": 2,
+              "time": 40.65833333333167,
+              "score": 6760,
+              "kills": 19,
+              "health": 7,
+              "upgrade": "twin"
+            },
+            {
+              "wave": 3,
+              "time": 53.51666666666427,
+              "score": 20470,
+              "kills": 34,
+              "health": 7,
+              "upgrade": "armor"
+            },
+            {
+              "wave": 4,
+              "time": 68.33333333333378,
+              "score": 30470,
+              "kills": 51,
+              "health": 7,
+              "upgrade": "cable"
+            },
+            {
+              "wave": 5,
+              "time": 88.65000000001662,
+              "score": 41360,
+              "kills": 71,
+              "health": 6,
+              "upgrade": "armor"
+            },
+            {
+              "wave": 6,
+              "time": 114.75833333337073,
+              "score": 67640,
+              "kills": 95,
+              "health": 9,
+              "upgrade": "cable"
+            },
+            {
+              "wave": 7,
+              "time": 138.4416666667051,
+              "score": 87580,
+              "kills": 121,
+              "health": 9,
+              "upgrade": "motor"
+            },
+            {
+              "wave": 8,
+              "time": 164.1000000000151,
+              "score": 103260,
+              "kills": 149,
+              "health": 6,
+              "upgrade": "mass"
+            },
+            {
+              "wave": 9,
+              "time": 189.34999999999212,
+              "score": 121860,
+              "kills": 180,
+              "health": 2,
+              "upgrade": "repair"
+            },
+            {
+              "wave": 10,
+              "time": 214.64166666663579,
+              "score": 142290,
+              "kills": 212,
+              "health": 9,
+              "upgrade": "cable"
+            },
+            {
+              "wave": 11,
+              "time": 240.67499999994544,
+              "score": 164670,
+              "kills": 246,
+              "health": 8,
+              "upgrade": "mass"
+            },
+            {
+              "wave": 12,
+              "time": 267.3583333332545,
+              "score": 200800,
+              "kills": 283,
+              "health": 7,
+              "upgrade": "motor"
+            },
+            {
+              "wave": 13,
+              "time": 291.6166666665658,
+              "score": 227160,
+              "kills": 321,
+              "health": 7,
+              "upgrade": "motor"
+            },
+            {
+              "wave": 14,
+              "time": 316.29166666654334,
+              "score": 257210,
+              "kills": 361,
+              "health": 6,
+              "upgrade": "armor"
+            },
+            {
+              "wave": 15,
+              "time": 343.66666666651844,
+              "score": 289870,
+              "kills": 404,
+              "health": 7,
+              "upgrade": "storm"
+            }
+          ],
+          "counts": {
+            "boost": 75,
+            "whip": 863,
+            "trail": 8181,
+            "box": 475,
+            "snap": 858,
+            "nut": 963,
+            "boom": 116,
+            "wreck": 431,
+            "charge": 45,
+            "hurt": 42,
+            "dash": 34,
+            "shield": 87,
+            "repair": 25,
+            "clear": 15,
+            "hit": 312,
+            "boss": 5,
+            "blast": 107,
+            "nova": 22
+          },
+          "maps": [
+            0,
+            1,
+            2
+          ],
+          "wreckRoles": {
+            "0": 254,
+            "1": 93,
+            "2": 79,
+            "3": 5
+          },
+          "bossMaps": [
+            0,
+            1,
+            2
+          ],
+          "cpuMs": 613.1283589999998
+        },
+        {
+          "seed": 826785163,
+          "kind": "randomDrive",
+          "timeBudget": 360,
+          "ticks": 43200,
+          "terminal": false,
+          "completedTime": 359.9999999998369,
+          "clock": 359.9999999998369,
+          "wave": 16,
+          "wrecks": 418,
+          "score": 293450,
+          "hp": 6,
+          "max": 9,
+          "loot": 2567,
+          "peak": 34,
+          "hurt": 45,
+          "whips": 862,
+          "repairs": 24,
+          "boosts": 75,
+          "first": {
+            "wreck": 2.9833333333333254,
+            "hurt": 11.549999999999985,
+            "upgrade": 28.033333333332383,
+            "whip": 0.008333333333333333,
+            "repair": 41.2499999999983
+          },
+          "first30": {
+            "clock": 29.999999999998938,
+            "wave": 2,
+            "wrecks": 9,
+            "score": 2320,
+            "hp": 4,
+            "max": 7,
+            "loot": 96,
+            "peak": 3,
+            "hurt": 3,
+            "whips": 63,
+            "repairs": 0,
+            "boosts": 7
+          },
+          "waveLog": [
+            {
+              "wave": 1,
+              "time": 28.033333333332383,
+              "score": 2120,
+              "kills": 8,
+              "health": 4,
+              "upgrade": "mass"
+            },
+            {
+              "wave": 2,
+              "time": 42.53333333333156,
+              "score": 6900,
+              "kills": 19,
+              "health": 5,
+              "upgrade": "twin"
+            },
+            {
+              "wave": 3,
+              "time": 61.38333333333049,
+              "score": 18690,
+              "kills": 34,
+              "health": 7,
+              "upgrade": "armor"
+            },
+            {
+              "wave": 4,
+              "time": 75.90833333333981,
+              "score": 29300,
+              "kills": 51,
+              "health": 6,
+              "upgrade": "mass"
+            },
+            {
+              "wave": 5,
+              "time": 95.28333333335523,
+              "score": 42580,
+              "kills": 71,
+              "health": 4,
+              "upgrade": "mass"
+            },
+            {
+              "wave": 6,
+              "time": 117.03333333337254,
+              "score": 60580,
+              "kills": 95,
+              "health": 7,
+              "upgrade": "cable"
+            },
+            {
+              "wave": 7,
+              "time": 140.35833333337,
+              "score": 80030,
+              "kills": 121,
+              "health": 6,
+              "upgrade": "motor"
+            },
+            {
+              "wave": 8,
+              "time": 165.2333333333474,
+              "score": 95110,
+              "kills": 149,
+              "health": 2,
+              "upgrade": "repair"
+            },
+            {
+              "wave": 9,
+              "time": 191.25833333332372,
+              "score": 121710,
+              "kills": 180,
+              "health": 6,
+              "upgrade": "motor"
+            },
+            {
+              "wave": 10,
+              "time": 218.32499999996577,
+              "score": 142470,
+              "kills": 212,
+              "health": 6,
+              "upgrade": "ram"
+            },
+            {
+              "wave": 11,
+              "time": 244.56666666660857,
+              "score": 171050,
+              "kills": 246,
+              "health": 8,
+              "upgrade": "motor"
+            },
+            {
+              "wave": 12,
+              "time": 272.3749999999166,
+              "score": 199790,
+              "kills": 283,
+              "health": 6,
+              "upgrade": "cable"
+            },
+            {
+              "wave": 13,
+              "time": 297.0916666665608,
+              "score": 223320,
+              "kills": 321,
+              "health": 3,
+              "upgrade": "cable"
+            },
+            {
+              "wave": 14,
+              "time": 322.89999999987066,
+              "score": 253070,
+              "kills": 361,
+              "health": 1,
+              "upgrade": "repair"
+            },
+            {
+              "wave": 15,
+              "time": 352.3333333331772,
+              "score": 283590,
+              "kills": 404,
+              "health": 6,
+              "upgrade": "storm"
+            }
+          ],
+          "counts": {
+            "boost": 75,
+            "whip": 862,
+            "trail": 8002,
+            "box": 477,
+            "snap": 858,
+            "nut": 949,
+            "boom": 122,
+            "shield": 106,
+            "wreck": 418,
+            "dash": 38,
+            "hurt": 45,
+            "blast": 101,
+            "clear": 15,
+            "repair": 24,
+            "hit": 332,
+            "boss": 5,
+            "charge": 41,
+            "nova": 10
+          },
+          "maps": [
+            0,
+            1,
+            2
+          ],
+          "wreckRoles": {
+            "0": 231,
+            "1": 94,
+            "2": 88,
+            "3": 5
+          },
+          "bossMaps": [
+            0,
+            1,
+            2
+          ],
+          "cpuMs": 803.184863
+        },
+        {
+          "seed": 826889892,
+          "kind": "randomDrive",
+          "timeBudget": 360,
+          "ticks": 13975,
+          "terminal": true,
+          "completedTime": 116.45833333337208,
+          "clock": 116.45833333337208,
+          "wave": 6,
+          "wrecks": 94,
+          "score": 47270,
+          "hp": 0,
+          "max": 9,
+          "loot": 633,
+          "peak": 9,
+          "hurt": 17,
+          "whips": 243,
+          "repairs": 6,
+          "boosts": 25,
+          "first": {
+            "wreck": 0.10833333333333332,
+            "hurt": 20.616666666666138,
+            "upgrade": 28.51666666666569,
+            "whip": 0.008333333333333333,
+            "repair": 38.808333333331774
+          },
+          "first30": {
+            "clock": 29.999999999998938,
+            "wave": 2,
+            "wrecks": 10,
+            "score": 2990,
+            "hp": 5,
+            "max": 7,
+            "loot": 107,
+            "peak": 4,
+            "hurt": 2,
+            "whips": 63,
+            "repairs": 0,
+            "boosts": 7
+          },
+          "waveLog": [
+            {
+              "wave": 1,
+              "time": 28.51666666666569,
+              "score": 2480,
+              "kills": 8,
+              "health": 5,
+              "upgrade": "mass"
+            },
+            {
+              "wave": 2,
+              "time": 40.60833333333167,
+              "score": 7700,
+              "kills": 19,
+              "health": 6,
+              "upgrade": "twin"
+            },
+            {
+              "wave": 3,
+              "time": 57.04166666666407,
+              "score": 15690,
+              "kills": 34,
+              "health": 7,
+              "upgrade": "armor"
+            },
+            {
+              "wave": 4,
+              "time": 77.3666666666743,
+              "score": 23320,
+              "kills": 51,
+              "health": 5,
+              "upgrade": "mass"
+            },
+            {
+              "wave": 5,
+              "time": 95.25000000002187,
+              "score": 34750,
+              "kills": 71,
+              "health": 4,
+              "upgrade": "cable"
+            }
+          ],
+          "counts": {
+            "boost": 25,
+            "whip": 243,
+            "trail": 2584,
+            "wreck": 94,
+            "snap": 241,
+            "box": 139,
+            "boom": 35,
+            "nut": 247,
+            "shield": 15,
+            "charge": 13,
+            "dash": 20,
+            "hurt": 17,
+            "blast": 20,
+            "clear": 5,
+            "repair": 6,
+            "hit": 43,
+            "boss": 2,
+            "finish": 1
+          },
+          "maps": [
+            0,
+            1
+          ],
+          "wreckRoles": {
+            "0": 52,
+            "1": 30,
+            "2": 10,
+            "3": 2
+          },
+          "bossMaps": [
+            0,
+            1
+          ],
+          "cpuMs": 256.82179799999994
+        },
+        {
+          "seed": 826994621,
+          "kind": "randomDrive",
+          "timeBudget": 360,
+          "ticks": 23738,
+          "terminal": true,
+          "completedTime": 197.8166666666511,
+          "clock": 197.8166666666511,
+          "wave": 9,
+          "wrecks": 167,
+          "score": 105630,
+          "hp": 0,
+          "max": 9,
+          "loot": 1047,
+          "peak": 15,
+          "hurt": 27,
+          "whips": 458,
+          "repairs": 5,
+          "boosts": 42,
+          "first": {
+            "wreck": 3.991666666666655,
+            "hurt": 13.424999999999878,
+            "upgrade": 29.4833333333323,
+            "whip": 0.008333333333333333,
+            "repair": 84.29166666667982
+          },
+          "first30": {
+            "clock": 29.999999999998938,
+            "wave": 2,
+            "wrecks": 9,
+            "score": 2260,
+            "hp": 7,
+            "max": 7,
+            "loot": 60,
+            "peak": 4,
+            "hurt": 5,
+            "whips": 63,
+            "repairs": 0,
+            "boosts": 7
+          },
+          "waveLog": [
+            {
+              "wave": 1,
+              "time": 29.4833333333323,
+              "score": 2140,
+              "kills": 8,
+              "health": 2,
+              "upgrade": "repair"
+            },
+            {
+              "wave": 2,
+              "time": 53.849999999997586,
+              "score": 6760,
+              "kills": 19,
+              "health": 7,
+              "upgrade": "twin"
+            },
+            {
+              "wave": 3,
+              "time": 68.11666666666694,
+              "score": 25830,
+              "kills": 34,
+              "health": 7,
+              "upgrade": "armor"
+            },
+            {
+              "wave": 4,
+              "time": 83.61666666667928,
+              "score": 38500,
+              "kills": 51,
+              "health": 8,
+              "upgrade": "cable"
+            },
+            {
+              "wave": 5,
+              "time": 108.28333333336558,
+              "score": 48210,
+              "kills": 71,
+              "health": 6,
+              "upgrade": "motor"
+            },
+            {
+              "wave": 6,
+              "time": 130.90000000004528,
+              "score": 65440,
+              "kills": 95,
+              "health": 4,
+              "upgrade": "motor"
+            },
+            {
+              "wave": 7,
+              "time": 156.44166666668872,
+              "score": 81550,
+              "kills": 121,
+              "health": 1,
+              "upgrade": "repair"
+            },
+            {
+              "wave": 8,
+              "time": 182.49999999999835,
+              "score": 96720,
+              "kills": 149,
+              "health": 4,
+              "upgrade": "cable"
+            }
+          ],
+          "counts": {
+            "boost": 42,
+            "whip": 458,
+            "trail": 4402,
+            "box": 209,
+            "snap": 455,
+            "nut": 396,
+            "boom": 52,
+            "wreck": 167,
+            "hurt": 27,
+            "dash": 30,
+            "blast": 45,
+            "clear": 8,
+            "shield": 45,
+            "charge": 25,
+            "boss": 3,
+            "hit": 148,
+            "repair": 5,
+            "finish": 1
+          },
+          "maps": [
+            0,
+            1,
+            2
+          ],
+          "wreckRoles": {
+            "0": 87,
+            "1": 44,
+            "2": 34,
+            "3": 2
+          },
+          "bossMaps": [
+            0,
+            1,
+            2
+          ],
+          "cpuMs": 616.5299639999998
+        },
+        {
+          "seed": 827099350,
+          "kind": "randomDrive",
+          "timeBudget": 360,
+          "ticks": 20305,
+          "terminal": true,
+          "completedTime": 169.20833333334377,
+          "clock": 169.20833333334377,
+          "wave": 8,
+          "wrecks": 145,
+          "score": 75790,
+          "hp": 0,
+          "max": 9,
+          "loot": 941,
+          "peak": 13,
+          "hurt": 28,
+          "whips": 405,
+          "repairs": 8,
+          "boosts": 36,
+          "first": {
+            "wreck": 2.499999999999994,
+            "hurt": 5.5833333333334005,
+            "upgrade": 23.199999999999324,
+            "whip": 0.008333333333333333,
+            "repair": 31.63333333333218
+          },
+          "first30": {
+            "clock": 29.999999999998938,
+            "wave": 2,
+            "wrecks": 15,
+            "score": 4680,
+            "hp": 4,
+            "max": 9,
+            "loot": 116,
+            "peak": 5,
+            "hurt": 5,
+            "whips": 63,
+            "repairs": 0,
+            "boosts": 7
+          },
+          "waveLog": [
+            {
+              "wave": 1,
+              "time": 23.199999999999324,
+              "score": 2120,
+              "kills": 8,
+              "health": 3,
+              "upgrade": "armor"
+            },
+            {
+              "wave": 2,
+              "time": 41.083333333331645,
+              "score": 6330,
+              "kills": 19,
+              "health": 5,
+              "upgrade": "twin"
+            },
+            {
+              "wave": 3,
+              "time": 63.316666666663714,
+              "score": 14100,
+              "kills": 34,
+              "health": 3,
+              "upgrade": "motor"
+            },
+            {
+              "wave": 4,
+              "time": 79.9916666666764,
+              "score": 23090,
+              "kills": 51,
+              "health": 5,
+              "upgrade": "cable"
+            },
+            {
+              "wave": 5,
+              "time": 101.70833333336034,
+              "score": 33530,
+              "kills": 71,
+              "health": 2,
+              "upgrade": "repair"
+            },
+            {
+              "wave": 6,
+              "time": 123.10833333337737,
+              "score": 46150,
+              "kills": 95,
+              "health": 5,
+              "upgrade": "motor"
+            },
+            {
+              "wave": 7,
+              "time": 147.06666666669724,
+              "score": 63740,
+              "kills": 121,
+              "health": 5,
+              "upgrade": "cable"
+            }
+          ],
+          "counts": {
+            "boost": 36,
+            "whip": 405,
+            "trail": 3743,
+            "box": 206,
+            "snap": 404,
+            "boom": 51,
+            "nut": 376,
+            "wreck": 145,
+            "hurt": 28,
+            "dash": 29,
+            "charge": 14,
+            "shield": 24,
+            "clear": 7,
+            "hit": 100,
+            "repair": 8,
+            "boss": 2,
+            "blast": 35,
+            "finish": 1
+          },
+          "maps": [
+            0,
+            1,
+            2
+          ],
+          "wreckRoles": {
+            "0": 93,
+            "1": 31,
+            "2": 19,
+            "3": 2
+          },
+          "bossMaps": [
+            0,
+            1
+          ],
+          "cpuMs": 449.7556690000001
+        }
+      ]
+    },
+    "squareRepeat": {
+      "summary": {
+        "count": 8,
+        "survive": 0,
+        "wave1Clear": 1,
+        "wave3Reached": 1,
+        "medianWave": 9,
+        "minWave": 5,
+        "maxWave": 12,
+        "mean": {
+          "clock": 185.79166666665432,
+          "wave": 8.5,
+          "wrecks": 161,
+          "score": 90743.75,
+          "hp": 0,
+          "loot": 971.875,
+          "peak": 13.125,
+          "hurt": 27.5,
+          "whips": 246.625,
+          "repairs": 8.875,
+          "boosts": 0
+        },
+        "firstWreckRate": 1,
+        "firstWreckWithin10": 1,
+        "firstWreckMedian": 0.08333333333333333,
+        "firstUpgradeRate": 1,
+        "firstUpgradeMedian": 24.2083333333326,
+        "arenaCounts": {
+          "2": 2,
+          "3": 6
+        },
+        "bossMapUnion": [
+          0,
+          1,
+          2
+        ],
+        "wreckRoles": {
+          "0": 733,
+          "1": 307,
+          "2": 231,
+          "3": 17
+        },
+        "first30": {
+          "clock": 29.99999999999894,
+          "wave": 2,
+          "wrecks": 15.75,
+          "score": 5523.75,
+          "hp": 5.875,
+          "loot": 100.125,
+          "peak": 6.5,
+          "hurt": 1.875,
+          "whips": 40.25,
+          "repairs": 0.5,
+          "boosts": 0
+        }
+      },
+      "runs": [
+        {
+          "seed": 826366247,
+          "kind": "squareRepeat",
+          "timeBudget": 360,
+          "ticks": 25079,
+          "terminal": true,
+          "completedTime": 208.99166666664092,
+          "clock": 208.99166666664092,
+          "wave": 10,
+          "wrecks": 206,
+          "score": 110410,
+          "hp": 0,
+          "max": 9,
+          "loot": 1215,
+          "peak": 13,
+          "hurt": 40,
+          "whips": 277,
+          "repairs": 12,
+          "boosts": 0,
+          "first": {
+            "wreck": 0.08333333333333333,
+            "hurt": 9.958333333333409,
+            "upgrade": 20.6833333333328,
+            "whip": 0.008333333333333333,
+            "repair": 24.133333333332605
+          },
+          "first30": {
+            "clock": 29.999999999998938,
+            "wave": 2,
+            "wrecks": 16,
+            "score": 4920,
+            "hp": 5,
+            "max": 7,
+            "loot": 124,
+            "peak": 4,
+            "hurt": 4,
+            "whips": 40,
+            "repairs": 1,
+            "boosts": 0
+          },
+          "waveLog": [
+            {
+              "wave": 1,
+              "time": 20.6833333333328,
+              "score": 1940,
+              "kills": 8,
+              "health": 4,
+              "upgrade": "mass"
+            },
+            {
+              "wave": 2,
+              "time": 33.183333333332094,
+              "score": 7370,
+              "kills": 19,
+              "health": 7,
+              "upgrade": "twin"
+            },
+            {
+              "wave": 3,
+              "time": 49.84166666666448,
+              "score": 16130,
+              "kills": 34,
+              "health": 7,
+              "upgrade": "storm"
+            },
+            {
+              "wave": 4,
+              "time": 66.54999999999903,
+              "score": 25090,
+              "kills": 51,
+              "health": 4,
+              "upgrade": "armor"
+            },
+            {
+              "wave": 5,
+              "time": 86.18333333334799,
+              "score": 36870,
+              "kills": 71,
+              "health": 4,
+              "upgrade": "mass"
+            },
+            {
+              "wave": 6,
+              "time": 110.7500000000342,
+              "score": 54060,
+              "kills": 95,
+              "health": 2,
+              "upgrade": "repair"
+            },
+            {
+              "wave": 7,
+              "time": 134.9500000000416,
+              "score": 67380,
+              "kills": 121,
+              "health": 5,
+              "upgrade": "storm"
+            },
+            {
+              "wave": 8,
+              "time": 163.05000000001604,
+              "score": 79460,
+              "kills": 149,
+              "health": 1,
+              "upgrade": "repair"
+            },
+            {
+              "wave": 9,
+              "time": 188.34999999999303,
+              "score": 95780,
+              "kills": 180,
+              "health": 4,
+              "upgrade": "cable"
+            }
+          ],
+          "counts": {
+            "whip": 277,
+            "trail": 5015,
+            "boom": 49,
+            "wreck": 206,
+            "box": 227,
+            "snap": 277,
+            "nut": 456,
+            "hurt": 40,
+            "charge": 17,
+            "clear": 9,
+            "dash": 29,
+            "repair": 12,
+            "hit": 185,
+            "shield": 80,
+            "boss": 3,
+            "blast": 60,
+            "nova": 95,
+            "finish": 1
+          },
+          "maps": [
+            0,
+            1,
+            2
+          ],
+          "wreckRoles": {
+            "0": 123,
+            "1": 42,
+            "2": 38,
+            "3": 3
+          },
+          "bossMaps": [
+            0,
+            1,
+            2
+          ],
+          "cpuMs": 264.8106280000002
+        },
+        {
+          "seed": 826470976,
+          "kind": "squareRepeat",
+          "timeBudget": 360,
+          "ticks": 21841,
+          "terminal": true,
+          "completedTime": 182.00833333333213,
+          "clock": 182.00833333333213,
+          "wave": 9,
+          "wrecks": 163,
+          "score": 80080,
+          "hp": 0,
+          "max": 9,
+          "loot": 941,
+          "peak": 12,
+          "hurt": 34,
+          "whips": 242,
+          "repairs": 10,
+          "boosts": 0,
+          "first": {
+            "wreck": 0.08333333333333333,
+            "hurt": 10.475000000000046,
+            "upgrade": 24.316666666665927,
+            "whip": 0.008333333333333333,
+            "repair": 38.549999999998455
+          },
+          "first30": {
+            "clock": 29.999999999998938,
+            "wave": 2,
+            "wrecks": 15,
+            "score": 5160,
+            "hp": 5,
+            "max": 7,
+            "loot": 92,
+            "peak": 7,
+            "hurt": 2,
+            "whips": 41,
+            "repairs": 0,
+            "boosts": 0
+          },
+          "waveLog": [
+            {
+              "wave": 1,
+              "time": 24.316666666665927,
+              "score": 1680,
+              "kills": 8,
+              "health": 5,
+              "upgrade": "mass"
+            },
+            {
+              "wave": 2,
+              "time": 40.441666666665014,
+              "score": 7470,
+              "kills": 19,
+              "health": 7,
+              "upgrade": "twin"
+            },
+            {
+              "wave": 3,
+              "time": 56.4666666666641,
+              "score": 16570,
+              "kills": 34,
+              "health": 6,
+              "upgrade": "mass"
+            },
+            {
+              "wave": 4,
+              "time": 73.06666666667088,
+              "score": 24040,
+              "kills": 51,
+              "health": 3,
+              "upgrade": "ram"
+            },
+            {
+              "wave": 5,
+              "time": 95.75000000002227,
+              "score": 34970,
+              "kills": 71,
+              "health": 2,
+              "upgrade": "repair"
+            },
+            {
+              "wave": 6,
+              "time": 121.02500000004238,
+              "score": 50150,
+              "kills": 95,
+              "health": 4,
+              "upgrade": "armor"
+            },
+            {
+              "wave": 7,
+              "time": 146.32500000003125,
+              "score": 62670,
+              "kills": 121,
+              "health": 1,
+              "upgrade": "repair"
+            },
+            {
+              "wave": 8,
+              "time": 170.7416666666757,
+              "score": 74490,
+              "kills": 149,
+              "health": 3,
+              "upgrade": "motor"
+            }
+          ],
+          "counts": {
+            "whip": 242,
+            "trail": 4368,
+            "boom": 46,
+            "wreck": 163,
+            "box": 167,
+            "snap": 241,
+            "nut": 349,
+            "charge": 22,
+            "shield": 69,
+            "hurt": 34,
+            "dash": 28,
+            "blast": 42,
+            "clear": 8,
+            "hit": 126,
+            "repair": 10,
+            "boss": 2,
+            "finish": 1
+          },
+          "maps": [
+            0,
+            1,
+            2
+          ],
+          "wreckRoles": {
+            "0": 93,
+            "1": 37,
+            "2": 31,
+            "3": 2
+          },
+          "bossMaps": [
+            0,
+            1
+          ],
+          "cpuMs": 256.48007600000074
+        },
+        {
+          "seed": 826575705,
+          "kind": "squareRepeat",
+          "timeBudget": 360,
+          "ticks": 21894,
+          "terminal": true,
+          "completedTime": 182.4499999999984,
+          "clock": 182.4499999999984,
+          "wave": 9,
+          "wrecks": 166,
+          "score": 101270,
+          "hp": 0,
+          "max": 7,
+          "loot": 1030,
+          "peak": 13,
+          "hurt": 23,
+          "whips": 242,
+          "repairs": 10,
+          "boosts": 0,
+          "first": {
+            "wreck": 0.08333333333333333,
+            "hurt": 22.59999999999936,
+            "upgrade": 24.2083333333326,
+            "whip": 0.008333333333333333,
+            "repair": 38.374999999998465
+          },
+          "first30": {
+            "clock": 29.999999999998938,
+            "wave": 2,
+            "wrecks": 16,
+            "score": 4730,
+            "hp": 5,
+            "max": 7,
+            "loot": 95,
+            "peak": 5,
+            "hurt": 2,
+            "whips": 40,
+            "repairs": 0,
+            "boosts": 0
+          },
+          "waveLog": [
+            {
+              "wave": 1,
+              "time": 24.2083333333326,
+              "score": 1920,
+              "kills": 8,
+              "health": 6,
+              "upgrade": "mass"
+            },
+            {
+              "wave": 2,
+              "time": 38.374999999998465,
+              "score": 5750,
+              "kills": 19,
+              "health": 7,
+              "upgrade": "twin"
+            },
+            {
+              "wave": 3,
+              "time": 56.183333333330786,
+              "score": 18390,
+              "kills": 34,
+              "health": 7,
+              "upgrade": "mass"
+            },
+            {
+              "wave": 4,
+              "time": 74.19166666667178,
+              "score": 31070,
+              "kills": 51,
+              "health": 6,
+              "upgrade": "ram"
+            },
+            {
+              "wave": 5,
+              "time": 92.6500000000198,
+              "score": 43540,
+              "kills": 71,
+              "health": 4,
+              "upgrade": "cable"
+            },
+            {
+              "wave": 6,
+              "time": 116.85000000003906,
+              "score": 60490,
+              "kills": 95,
+              "health": 4,
+              "upgrade": "mass"
+            },
+            {
+              "wave": 7,
+              "time": 142.70000000003455,
+              "score": 75980,
+              "kills": 121,
+              "health": 2,
+              "upgrade": "repair"
+            },
+            {
+              "wave": 8,
+              "time": 167.48333333334534,
+              "score": 92620,
+              "kills": 149,
+              "health": 4,
+              "upgrade": "storm"
+            }
+          ],
+          "counts": {
+            "whip": 242,
+            "trail": 4378,
+            "boom": 51,
+            "wreck": 166,
+            "box": 206,
+            "snap": 241,
+            "nut": 393,
+            "hurt": 23,
+            "clear": 8,
+            "hit": 125,
+            "dash": 35,
+            "shield": 52,
+            "charge": 20,
+            "repair": 10,
+            "boss": 3,
+            "blast": 45,
+            "nova": 7,
+            "finish": 1
+          },
+          "maps": [
+            0,
+            1,
+            2
+          ],
+          "wreckRoles": {
+            "0": 87,
+            "1": 53,
+            "2": 24,
+            "3": 2
+          },
+          "bossMaps": [
+            0,
+            1,
+            2
+          ],
+          "cpuMs": 237.96601699999974
+        },
+        {
+          "seed": 826680434,
+          "kind": "squareRepeat",
+          "timeBudget": 360,
+          "ticks": 32448,
+          "terminal": true,
+          "completedTime": 270.3999999999184,
+          "clock": 270.3999999999184,
+          "wave": 12,
+          "wrecks": 272,
+          "score": 160230,
+          "hp": 0,
+          "max": 9,
+          "loot": 1541,
+          "peak": 17,
+          "hurt": 39,
+          "whips": 359,
+          "repairs": 14,
+          "boosts": 0,
+          "first": {
+            "wreck": 0.08333333333333333,
+            "hurt": 10.008333333333406,
+            "upgrade": 22.72499999999935,
+            "whip": 0.008333333333333333,
+            "repair": 29.149999999998986
+          },
+          "first30": {
+            "clock": 29.999999999998938,
+            "wave": 2,
+            "wrecks": 16,
+            "score": 4240,
+            "hp": 6,
+            "max": 7,
+            "loot": 108,
+            "peak": 5,
+            "hurt": 3,
+            "whips": 40,
+            "repairs": 1,
+            "boosts": 0
+          },
+          "waveLog": [
+            {
+              "wave": 1,
+              "time": 22.72499999999935,
+              "score": 1720,
+              "kills": 8,
+              "health": 5,
+              "upgrade": "mass"
+            },
+            {
+              "wave": 2,
+              "time": 47.98333333333125,
+              "score": 5410,
+              "kills": 19,
+              "health": 7,
+              "upgrade": "twin"
+            },
+            {
+              "wave": 3,
+              "time": 63.98333333333034,
+              "score": 17010,
+              "kills": 34,
+              "health": 7,
+              "upgrade": "mass"
+            },
+            {
+              "wave": 4,
+              "time": 78.67500000000868,
+              "score": 29970,
+              "kills": 51,
+              "health": 7,
+              "upgrade": "ram"
+            },
+            {
+              "wave": 5,
+              "time": 99.72500000002543,
+              "score": 39990,
+              "kills": 71,
+              "health": 6,
+              "upgrade": "cable"
+            },
+            {
+              "wave": 6,
+              "time": 122.48333333337688,
+              "score": 58950,
+              "kills": 95,
+              "health": 4,
+              "upgrade": "armor"
+            },
+            {
+              "wave": 7,
+              "time": 146.88333333336408,
+              "score": 75030,
+              "kills": 121,
+              "health": 3,
+              "upgrade": "mass"
+            },
+            {
+              "wave": 8,
+              "time": 171.71666666667483,
+              "score": 90210,
+              "kills": 149,
+              "health": 1,
+              "upgrade": "repair"
+            },
+            {
+              "wave": 9,
+              "time": 198.8583333333168,
+              "score": 112100,
+              "kills": 180,
+              "health": 5,
+              "upgrade": "storm"
+            },
+            {
+              "wave": 10,
+              "time": 225.83333333329227,
+              "score": 129570,
+              "kills": 212,
+              "health": 2,
+              "upgrade": "repair"
+            },
+            {
+              "wave": 11,
+              "time": 253.27499999993398,
+              "score": 147030,
+              "kills": 246,
+              "health": 3,
+              "upgrade": "ram"
+            }
+          ],
+          "counts": {
+            "whip": 359,
+            "trail": 6489,
+            "boom": 74,
+            "wreck": 272,
+            "box": 281,
+            "snap": 358,
+            "nut": 580,
+            "hurt": 39,
+            "clear": 11,
+            "charge": 32,
+            "repair": 14,
+            "dash": 40,
+            "hit": 232,
+            "blast": 74,
+            "boss": 4,
+            "shield": 98,
+            "nova": 66,
+            "finish": 1
+          },
+          "maps": [
+            0,
+            1,
+            2
+          ],
+          "wreckRoles": {
+            "0": 166,
+            "1": 59,
+            "2": 44,
+            "3": 3
+          },
+          "bossMaps": [
+            0,
+            1,
+            2
+          ],
+          "cpuMs": 327.72943100000066
+        },
+        {
+          "seed": 826785163,
+          "kind": "squareRepeat",
+          "timeBudget": 360,
+          "ticks": 19135,
+          "terminal": true,
+          "completedTime": 159.45833333335264,
+          "clock": 159.45833333335264,
+          "wave": 5,
+          "wrecks": 70,
+          "score": 33500,
+          "hp": 0,
+          "max": 7,
+          "loot": 483,
+          "peak": 9,
+          "hurt": 17,
+          "whips": 213,
+          "repairs": 3,
+          "boosts": 0,
+          "first": {
+            "wreck": 0.08333333333333333,
+            "hurt": 7.066666666666808,
+            "upgrade": 22.641666666666023,
+            "whip": 0.008333333333333333,
+            "repair": 37.1666666666652
+          },
+          "first30": {
+            "clock": 29.999999999998938,
+            "wave": 2,
+            "wrecks": 16,
+            "score": 6500,
+            "hp": 5,
+            "max": 7,
+            "loot": 106,
+            "peak": 8,
+            "hurt": 2,
+            "whips": 40,
+            "repairs": 0,
+            "boosts": 0
+          },
+          "waveLog": [
+            {
+              "wave": 1,
+              "time": 22.641666666666023,
+              "score": 1740,
+              "kills": 8,
+              "health": 5,
+              "upgrade": "mass"
+            },
+            {
+              "wave": 2,
+              "time": 39.274999999998414,
+              "score": 7960,
+              "kills": 19,
+              "health": 7,
+              "upgrade": "mass"
+            },
+            {
+              "wave": 3,
+              "time": 70.53333333333553,
+              "score": 19010,
+              "kills": 34,
+              "health": 6,
+              "upgrade": "motor"
+            },
+            {
+              "wave": 4,
+              "time": 117.29166666670608,
+              "score": 25530,
+              "kills": 51,
+              "health": 2,
+              "upgrade": "repair"
+            }
+          ],
+          "counts": {
+            "whip": 213,
+            "trail": 3827,
+            "boom": 30,
+            "wreck": 70,
+            "box": 102,
+            "snap": 213,
+            "nut": 191,
+            "hurt": 17,
+            "clear": 4,
+            "shield": 100,
+            "dash": 27,
+            "hit": 36,
+            "repair": 3,
+            "boss": 1,
+            "blast": 34,
+            "charge": 8,
+            "finish": 1
+          },
+          "maps": [
+            0,
+            1
+          ],
+          "wreckRoles": {
+            "0": 39,
+            "1": 15,
+            "2": 15,
+            "3": 1
+          },
+          "bossMaps": [
+            0
+          ],
+          "cpuMs": 194.57117900000048
+        },
+        {
+          "seed": 826889892,
+          "kind": "squareRepeat",
+          "timeBudget": 360,
+          "ticks": 20959,
+          "terminal": true,
+          "completedTime": 174.65833333333882,
+          "clock": 174.65833333333882,
+          "wave": 8,
+          "wrecks": 148,
+          "score": 88300,
+          "hp": 0,
+          "max": 7,
+          "loot": 914,
+          "peak": 16,
+          "hurt": 20,
+          "whips": 230,
+          "repairs": 7,
+          "boosts": 0,
+          "first": {
+            "wreck": 0.08333333333333333,
+            "hurt": 11.200000000000005,
+            "upgrade": 22.674999999999354,
+            "whip": 0.008333333333333333,
+            "repair": 29.999999999998938
+          },
+          "first30": {
+            "clock": 29.999999999998938,
+            "wave": 2,
+            "wrecks": 18,
+            "score": 8170,
+            "hp": 7,
+            "max": 7,
+            "loot": 107,
+            "peak": 10,
+            "hurt": 1,
+            "whips": 40,
+            "repairs": 1,
+            "boosts": 0
+          },
+          "waveLog": [
+            {
+              "wave": 1,
+              "time": 22.674999999999354,
+              "score": 2080,
+              "kills": 8,
+              "health": 6,
+              "upgrade": "mass"
+            },
+            {
+              "wave": 2,
+              "time": 32.30833333333214,
+              "score": 9510,
+              "kills": 19,
+              "health": 7,
+              "upgrade": "mass"
+            },
+            {
+              "wave": 3,
+              "time": 58.74999999999731,
+              "score": 18020,
+              "kills": 34,
+              "health": 6,
+              "upgrade": "cable"
+            },
+            {
+              "wave": 4,
+              "time": 80.02500000000975,
+              "score": 28980,
+              "kills": 51,
+              "health": 7,
+              "upgrade": "twin"
+            },
+            {
+              "wave": 5,
+              "time": 100.16666666669245,
+              "score": 39580,
+              "kills": 71,
+              "health": 4,
+              "upgrade": "storm"
+            },
+            {
+              "wave": 6,
+              "time": 123.35000000004423,
+              "score": 58470,
+              "kills": 95,
+              "health": 2,
+              "upgrade": "repair"
+            },
+            {
+              "wave": 7,
+              "time": 148.68333333336244,
+              "score": 73630,
+              "kills": 121,
+              "health": 4,
+              "upgrade": "mass"
+            }
+          ],
+          "counts": {
+            "whip": 230,
+            "trail": 4191,
+            "boom": 48,
+            "wreck": 148,
+            "box": 176,
+            "snap": 230,
+            "nut": 354,
+            "shield": 66,
+            "charge": 12,
+            "hurt": 20,
+            "clear": 7,
+            "dash": 16,
+            "hit": 99,
+            "repair": 7,
+            "boss": 2,
+            "blast": 45,
+            "nova": 46,
+            "finish": 1
+          },
+          "maps": [
+            0,
+            1,
+            2
+          ],
+          "wreckRoles": {
+            "0": 92,
+            "1": 26,
+            "2": 28,
+            "3": 2
+          },
+          "bossMaps": [
+            0,
+            1
+          ],
+          "cpuMs": 179.46960899999976
+        },
+        {
+          "seed": 826994621,
+          "kind": "squareRepeat",
+          "timeBudget": 360,
+          "ticks": 11041,
+          "terminal": true,
+          "completedTime": 92.00833333335262,
+          "clock": 92.00833333335262,
+          "wave": 5,
+          "wrecks": 67,
+          "score": 35580,
+          "hp": 0,
+          "max": 7,
+          "loot": 470,
+          "peak": 8,
+          "hurt": 12,
+          "whips": 123,
+          "repairs": 4,
+          "boosts": 0,
+          "first": {
+            "wreck": 0.08333333333333333,
+            "hurt": 33.24999999999876,
+            "upgrade": 24.316666666665927,
+            "whip": 0.008333333333333333,
+            "repair": 41.97499999999826
+          },
+          "first30": {
+            "clock": 29.999999999998938,
+            "wave": 2,
+            "wrecks": 14,
+            "score": 4560,
+            "hp": 7,
+            "max": 7,
+            "loot": 86,
+            "peak": 6,
+            "hurt": 0,
+            "whips": 41,
+            "repairs": 0,
+            "boosts": 0
+          },
+          "waveLog": [
+            {
+              "wave": 1,
+              "time": 24.316666666665927,
+              "score": 1680,
+              "kills": 8,
+              "health": 7,
+              "upgrade": "mass"
+            },
+            {
+              "wave": 2,
+              "time": 41.97499999999826,
+              "score": 6910,
+              "kills": 19,
+              "health": 7,
+              "upgrade": "twin"
+            },
+            {
+              "wave": 3,
+              "time": 57.00833333333074,
+              "score": 19520,
+              "kills": 34,
+              "health": 7,
+              "upgrade": "mass"
+            },
+            {
+              "wave": 4,
+              "time": 77.20833333334085,
+              "score": 28530,
+              "kills": 51,
+              "health": 4,
+              "upgrade": "cable"
+            }
+          ],
+          "counts": {
+            "whip": 123,
+            "trail": 2208,
+            "boom": 36,
+            "wreck": 67,
+            "box": 97,
+            "snap": 122,
+            "nut": 184,
+            "shield": 34,
+            "charge": 7,
+            "blast": 13,
+            "clear": 4,
+            "dash": 19,
+            "hit": 34,
+            "hurt": 12,
+            "repair": 4,
+            "boss": 1,
+            "finish": 1
+          },
+          "maps": [
+            0,
+            1
+          ],
+          "wreckRoles": {
+            "0": 34,
+            "1": 16,
+            "2": 16,
+            "3": 1
+          },
+          "bossMaps": [
+            0
+          ],
+          "cpuMs": 122.80829999999969
+        },
+        {
+          "seed": 827099350,
+          "kind": "squareRepeat",
+          "timeBudget": 360,
+          "ticks": 25963,
+          "terminal": true,
+          "completedTime": 216.3583333333009,
+          "clock": 216.3583333333009,
+          "wave": 10,
+          "wrecks": 196,
+          "score": 116580,
+          "hp": 0,
+          "max": 9,
+          "loot": 1181,
+          "peak": 17,
+          "hurt": 35,
+          "whips": 287,
+          "repairs": 11,
+          "boosts": 0,
+          "first": {
+            "wreck": 0.08333333333333333,
+            "hurt": 20.141666666666165,
+            "upgrade": 24.258333333332597,
+            "whip": 0.008333333333333333,
+            "repair": 28.75833333333234
+          },
+          "first30": {
+            "clock": 29.999999999998938,
+            "wave": 2,
+            "wrecks": 15,
+            "score": 5910,
+            "hp": 7,
+            "max": 7,
+            "loot": 83,
+            "peak": 7,
+            "hurt": 1,
+            "whips": 40,
+            "repairs": 1,
+            "boosts": 0
+          },
+          "waveLog": [
+            {
+              "wave": 1,
+              "time": 24.258333333332597,
+              "score": 1960,
+              "kills": 8,
+              "health": 6,
+              "upgrade": "mass"
+            },
+            {
+              "wave": 2,
+              "time": 37.8249999999985,
+              "score": 8040,
+              "kills": 19,
+              "health": 7,
+              "upgrade": "mass"
+            },
+            {
+              "wave": 3,
+              "time": 65.14999999999792,
+              "score": 18170,
+              "kills": 34,
+              "health": 7,
+              "upgrade": "mass"
+            },
+            {
+              "wave": 4,
+              "time": 87.20000000001546,
+              "score": 26660,
+              "kills": 51,
+              "health": 4,
+              "upgrade": "twin"
+            },
+            {
+              "wave": 5,
+              "time": 106.36666666669738,
+              "score": 40370,
+              "kills": 71,
+              "health": 4,
+              "upgrade": "cable"
+            },
+            {
+              "wave": 6,
+              "time": 128.11666666671448,
+              "score": 56540,
+              "kills": 95,
+              "health": 1,
+              "upgrade": "repair"
+            },
+            {
+              "wave": 7,
+              "time": 152.24166666669254,
+              "score": 71390,
+              "kills": 121,
+              "health": 4,
+              "upgrade": "armor"
+            },
+            {
+              "wave": 8,
+              "time": 177.78333333333597,
+              "score": 85940,
+              "kills": 149,
+              "health": 2,
+              "upgrade": "repair"
+            },
+            {
+              "wave": 9,
+              "time": 204.81666666664472,
+              "score": 109170,
+              "kills": 180,
+              "health": 3,
+              "upgrade": "storm"
+            }
+          ],
+          "counts": {
+            "whip": 287,
+            "trail": 5192,
+            "boom": 56,
+            "wreck": 196,
+            "box": 210,
+            "snap": 287,
+            "nut": 433,
+            "charge": 21,
+            "shield": 55,
+            "dash": 45,
+            "hurt": 35,
+            "blast": 56,
+            "clear": 9,
+            "hit": 147,
+            "repair": 11,
+            "boss": 3,
+            "nova": 10,
+            "finish": 1
+          },
+          "maps": [
+            0,
+            1,
+            2
+          ],
+          "wreckRoles": {
+            "0": 99,
+            "1": 59,
+            "2": 35,
+            "3": 3
+          },
+          "bossMaps": [
+            0,
+            1,
+            2
+          ],
+          "cpuMs": 248.39250399999946
+        }
+      ]
+    },
+    "simple": {
+      "summary": {
+        "count": 8,
+        "survive": 0,
+        "wave1Clear": 1,
+        "wave3Reached": 1,
+        "medianWave": 11,
+        "minWave": 7,
+        "maxWave": 16,
+        "mean": {
+          "clock": 211.79687499996507,
+          "wave": 11,
+          "wrecks": 249.375,
+          "score": 157260,
+          "hp": 0,
+          "loot": 1186.125,
+          "peak": 16,
+          "hurt": 32.75,
+          "whips": 265.375,
+          "repairs": 11.25,
+          "boosts": 0.875
+        },
+        "firstWreckRate": 1,
+        "firstWreckWithin10": 1,
+        "firstWreckMedian": 0.10833333333333332,
+        "firstUpgradeRate": 1,
+        "firstUpgradeMedian": 20.133333333332832,
+        "arenaCounts": {
+          "3": 8
+        },
+        "bossMapUnion": [
+          0,
+          1,
+          2
+        ],
+        "wreckRoles": {
+          "0": 1130,
+          "1": 487,
+          "2": 352,
+          "3": 26
+        },
+        "first30": {
+          "clock": 29.75937499999895,
+          "wave": 3,
+          "wrecks": 19.375,
+          "score": 10436.25,
+          "hp": 7,
+          "loot": 90.125,
+          "peak": 11,
+          "hurt": 0,
+          "whips": 18.625,
+          "repairs": 0,
+          "boosts": 0.125
+        }
+      },
+      "runs": [
+        {
+          "seed": 826366247,
+          "kind": "simple",
+          "timeBudget": 360,
+          "ticks": 42147,
+          "terminal": true,
+          "completedTime": 344.41666666651776,
+          "clock": 344.41666666651776,
+          "wave": 16,
+          "wrecks": 447,
+          "score": 281010,
+          "hp": 0,
+          "max": 13,
+          "loot": 2060,
+          "peak": 21,
+          "hurt": 59,
+          "whips": 480,
+          "repairs": 21,
+          "boosts": 2,
+          "first": {
+            "wreck": 0.10833333333333332,
+            "hurt": 33.824999999998724,
+            "upgrade": 20.133333333332832,
+            "whip": 0.008333333333333333,
+            "repair": 38.53333333333179
+          },
+          "first30": {
+            "clock": 29.766666666665618,
+            "wave": 3,
+            "wrecks": 20,
+            "score": 9510,
+            "hp": 7,
+            "max": 7,
+            "loot": 93,
+            "peak": 11,
+            "hurt": 0,
+            "whips": 20,
+            "repairs": 0,
+            "boosts": 1
+          },
+          "waveLog": [
+            {
+              "wave": 1,
+              "time": 20.133333333332832,
+              "score": 2100,
+              "kills": 8,
+              "health": 7,
+              "upgrade": "mass"
+            },
+            {
+              "wave": 2,
+              "time": 29.21666666666565,
+              "score": 9410,
+              "kills": 19,
+              "health": 7,
+              "upgrade": "mass"
+            },
+            {
+              "wave": 3,
+              "time": 41.39166666666496,
+              "score": 19210,
+              "kills": 34,
+              "health": 6,
+              "upgrade": "storm"
+            },
+            {
+              "wave": 4,
+              "time": 55.60833333333082,
+              "score": 29430,
+              "kills": 51,
+              "health": 7,
+              "upgrade": "twin"
+            },
+            {
+              "wave": 5,
+              "time": 73.35000000000444,
+              "score": 41790,
+              "kills": 71,
+              "health": 5,
+              "upgrade": "motor"
+            },
+            {
+              "wave": 6,
+              "time": 94.13333333335432,
+              "score": 62270,
+              "kills": 95,
+              "health": 6,
+              "upgrade": "mass"
+            },
+            {
+              "wave": 7,
+              "time": 117.34166666670612,
+              "score": 75710,
+              "kills": 121,
+              "health": 4,
+              "upgrade": "ram"
+            },
+            {
+              "wave": 8,
+              "time": 141.72500000003544,
+              "score": 97210,
+              "kills": 149,
+              "health": 2,
+              "upgrade": "repair"
+            },
+            {
+              "wave": 9,
+              "time": 166.78333333334598,
+              "score": 116560,
+              "kills": 180,
+              "health": 3,
+              "upgrade": "armor"
+            },
+            {
+              "wave": 10,
+              "time": 191.84999999998985,
+              "score": 135220,
+              "kills": 212,
+              "health": 3,
+              "upgrade": "armor"
+            },
+            {
+              "wave": 11,
+              "time": 217.02499999996695,
+              "score": 160240,
+              "kills": 246,
+              "health": 5,
+              "upgrade": "cable"
+            },
+            {
+              "wave": 12,
+              "time": 242.14166666661077,
+              "score": 185620,
+              "kills": 283,
+              "health": 2,
+              "upgrade": "repair"
+            },
+            {
+              "wave": 13,
+              "time": 266.26666666658883,
+              "score": 206020,
+              "kills": 321,
+              "health": 6,
+              "upgrade": "motor"
+            },
+            {
+              "wave": 14,
+              "time": 290.82499999989983,
+              "score": 231380,
+              "kills": 361,
+              "health": 1,
+              "upgrade": "repair"
+            },
+            {
+              "wave": 15,
+              "time": 317.3416666665424,
+              "score": 258360,
+              "kills": 404,
+              "health": 5,
+              "upgrade": "armor"
+            }
+          ],
+          "counts": {
+            "whip": 480,
+            "wreck": 447,
+            "trail": 2390,
+            "snap": 479,
+            "box": 231,
+            "nut": 697,
+            "charge": 32,
+            "boom": 64,
+            "clear": 15,
+            "dash": 8,
+            "boost": 2,
+            "boss": 5,
+            "hit": 129,
+            "hurt": 59,
+            "blast": 91,
+            "repair": 21,
+            "nova": 381,
+            "shield": 5,
+            "finish": 1
+          },
+          "maps": [
+            0,
+            1,
+            2
+          ],
+          "wreckRoles": {
+            "0": 252,
+            "1": 109,
+            "2": 81,
+            "3": 5
+          },
+          "bossMaps": [
+            0,
+            1,
+            2
+          ],
+          "cpuMs": 444.08349999999973
+        },
+        {
+          "seed": 826470976,
+          "kind": "simple",
+          "timeBudget": 360,
+          "ticks": 35278,
+          "terminal": true,
+          "completedTime": 288.76666666656837,
+          "clock": 288.76666666656837,
+          "wave": 14,
+          "wrecks": 357,
+          "score": 225630,
+          "hp": 0,
+          "max": 9,
+          "loot": 1659,
+          "peak": 16,
+          "hurt": 47,
+          "whips": 378,
+          "repairs": 20,
+          "boosts": 0,
+          "first": {
+            "wreck": 0.10833333333333332,
+            "hurt": 34.94166666666533,
+            "upgrade": 20.133333333332832,
+            "whip": 0.008333333333333333,
+            "repair": 37.1666666666652
+          },
+          "first30": {
+            "clock": 29.783333333332283,
+            "wave": 3,
+            "wrecks": 19,
+            "score": 10000,
+            "hp": 7,
+            "max": 7,
+            "loot": 84,
+            "peak": 11,
+            "hurt": 0,
+            "whips": 17,
+            "repairs": 0,
+            "boosts": 0
+          },
+          "waveLog": [
+            {
+              "wave": 1,
+              "time": 20.133333333332832,
+              "score": 2540,
+              "kills": 8,
+              "health": 7,
+              "upgrade": "mass"
+            },
+            {
+              "wave": 2,
+              "time": 29.616666666665626,
+              "score": 10000,
+              "kills": 19,
+              "health": 7,
+              "upgrade": "twin"
+            },
+            {
+              "wave": 3,
+              "time": 41.48333333333162,
+              "score": 22080,
+              "kills": 34,
+              "health": 7,
+              "upgrade": "mass"
+            },
+            {
+              "wave": 4,
+              "time": 56.13333333333079,
+              "score": 31610,
+              "kills": 51,
+              "health": 5,
+              "upgrade": "mass"
+            },
+            {
+              "wave": 5,
+              "time": 74.05833333333834,
+              "score": 44490,
+              "kills": 71,
+              "health": 3,
+              "upgrade": "motor"
+            },
+            {
+              "wave": 6,
+              "time": 94.81666666668819,
+              "score": 62090,
+              "kills": 95,
+              "health": 3,
+              "upgrade": "motor"
+            },
+            {
+              "wave": 7,
+              "time": 118.03333333337333,
+              "score": 79210,
+              "kills": 121,
+              "health": 1,
+              "upgrade": "repair"
+            },
+            {
+              "wave": 8,
+              "time": 142.3916666667015,
+              "score": 95320,
+              "kills": 149,
+              "health": 2,
+              "upgrade": "repair"
+            },
+            {
+              "wave": 9,
+              "time": 167.39166666667876,
+              "score": 113200,
+              "kills": 180,
+              "health": 3,
+              "upgrade": "armor"
+            },
+            {
+              "wave": 10,
+              "time": 192.52499999998923,
+              "score": 136600,
+              "kills": 212,
+              "health": 7,
+              "upgrade": "motor"
+            },
+            {
+              "wave": 11,
+              "time": 218.01666666663272,
+              "score": 155080,
+              "kills": 246,
+              "health": 2,
+              "upgrade": "repair"
+            },
+            {
+              "wave": 12,
+              "time": 242.68333333327695,
+              "score": 180030,
+              "kills": 283,
+              "health": 6,
+              "upgrade": "storm"
+            },
+            {
+              "wave": 13,
+              "time": 266.9999999999215,
+              "score": 203150,
+              "kills": 321,
+              "health": 3,
+              "upgrade": "storm"
+            }
+          ],
+          "counts": {
+            "whip": 378,
+            "wreck": 357,
+            "trail": 2032,
+            "snap": 378,
+            "boom": 50,
+            "box": 186,
+            "nut": 561,
+            "clear": 13,
+            "charge": 18,
+            "hit": 88,
+            "boss": 4,
+            "hurt": 47,
+            "blast": 71,
+            "dash": 3,
+            "repair": 20,
+            "shield": 5,
+            "nova": 71,
+            "finish": 1
+          },
+          "maps": [
+            0,
+            1,
+            2
+          ],
+          "wreckRoles": {
+            "0": 200,
+            "1": 81,
+            "2": 72,
+            "3": 4
+          },
+          "bossMaps": [
+            0,
+            1,
+            2
+          ],
+          "cpuMs": 372.742123
+        },
+        {
+          "seed": 826575705,
+          "kind": "simple",
+          "timeBudget": 360,
+          "ticks": 13494,
+          "terminal": true,
+          "completedTime": 110.78333333336757,
+          "clock": 110.78333333336757,
+          "wave": 7,
+          "wrecks": 115,
+          "score": 73640,
+          "hp": 0,
+          "max": 7,
+          "loot": 600,
+          "peak": 14,
+          "hurt": 12,
+          "whips": 137,
+          "repairs": 5,
+          "boosts": 2,
+          "first": {
+            "wreck": 0.10833333333333332,
+            "hurt": 33.858333333332055,
+            "upgrade": 20.1249999999995,
+            "whip": 0.008333333333333333,
+            "repair": 35.34999999999864
+          },
+          "first30": {
+            "clock": 29.758333333332285,
+            "wave": 3,
+            "wrecks": 21,
+            "score": 10930,
+            "hp": 7,
+            "max": 7,
+            "loot": 99,
+            "peak": 11,
+            "hurt": 0,
+            "whips": 19,
+            "repairs": 0,
+            "boosts": 0
+          },
+          "waveLog": [
+            {
+              "wave": 1,
+              "time": 20.1249999999995,
+              "score": 3760,
+              "kills": 8,
+              "health": 7,
+              "upgrade": "mass"
+            },
+            {
+              "wave": 2,
+              "time": 29.21666666666565,
+              "score": 10610,
+              "kills": 19,
+              "health": 7,
+              "upgrade": "twin"
+            },
+            {
+              "wave": 3,
+              "time": 41.42499999999829,
+              "score": 21120,
+              "kills": 34,
+              "health": 6,
+              "upgrade": "cable"
+            },
+            {
+              "wave": 4,
+              "time": 55.69999999999748,
+              "score": 32780,
+              "kills": 51,
+              "health": 6,
+              "upgrade": "cable"
+            },
+            {
+              "wave": 5,
+              "time": 73.35833333333778,
+              "score": 45960,
+              "kills": 71,
+              "health": 5,
+              "upgrade": "mass"
+            },
+            {
+              "wave": 6,
+              "time": 94.1083333333543,
+              "score": 60820,
+              "kills": 95,
+              "health": 3,
+              "upgrade": "cable"
+            }
+          ],
+          "counts": {
+            "whip": 137,
+            "wreck": 115,
+            "trail": 640,
+            "snap": 137,
+            "box": 98,
+            "nut": 220,
+            "boom": 20,
+            "clear": 6,
+            "dash": 10,
+            "hit": 27,
+            "boss": 2,
+            "hurt": 12,
+            "blast": 19,
+            "shield": 2,
+            "repair": 5,
+            "boost": 2,
+            "charge": 5,
+            "finish": 1
+          },
+          "maps": [
+            0,
+            1,
+            2
+          ],
+          "wreckRoles": {
+            "0": 72,
+            "1": 25,
+            "2": 16,
+            "3": 2
+          },
+          "bossMaps": [
+            0,
+            1
+          ],
+          "cpuMs": 154.8993989999999
+        },
+        {
+          "seed": 826680434,
+          "kind": "simple",
+          "timeBudget": 360,
+          "ticks": 25348,
+          "terminal": true,
+          "completedTime": 207.22499999997586,
+          "clock": 207.22499999997586,
+          "wave": 11,
+          "wrecks": 236,
+          "score": 142040,
+          "hp": 0,
+          "max": 9,
+          "loot": 1132,
+          "peak": 15,
+          "hurt": 34,
+          "whips": 250,
+          "repairs": 9,
+          "boosts": 1,
+          "first": {
+            "wreck": 0.10833333333333332,
+            "hurt": 34.291666666665364,
+            "upgrade": 20.1249999999995,
+            "whip": 0.008333333333333333,
+            "repair": 58.34999999999733
+          },
+          "first30": {
+            "clock": 29.766666666665618,
+            "wave": 3,
+            "wrecks": 19,
+            "score": 9490,
+            "hp": 7,
+            "max": 7,
+            "loot": 79,
+            "peak": 11,
+            "hurt": 0,
+            "whips": 18,
+            "repairs": 0,
+            "boosts": 0
+          },
+          "waveLog": [
+            {
+              "wave": 1,
+              "time": 20.1249999999995,
+              "score": 2380,
+              "kills": 8,
+              "health": 7,
+              "upgrade": "mass"
+            },
+            {
+              "wave": 2,
+              "time": 29.59999999999896,
+              "score": 9490,
+              "kills": 19,
+              "health": 7,
+              "upgrade": "mass"
+            },
+            {
+              "wave": 3,
+              "time": 41.73333333333161,
+              "score": 25010,
+              "kills": 34,
+              "health": 5,
+              "upgrade": "armor"
+            },
+            {
+              "wave": 4,
+              "time": 55.949999999997466,
+              "score": 34430,
+              "kills": 51,
+              "health": 5,
+              "upgrade": "twin"
+            },
+            {
+              "wave": 5,
+              "time": 73.55833333333794,
+              "score": 45660,
+              "kills": 71,
+              "health": 5,
+              "upgrade": "cable"
+            },
+            {
+              "wave": 6,
+              "time": 94.33333333335447,
+              "score": 62310,
+              "kills": 95,
+              "health": 4,
+              "upgrade": "cable"
+            },
+            {
+              "wave": 7,
+              "time": 117.46666666670622,
+              "score": 75280,
+              "kills": 121,
+              "health": 1,
+              "upgrade": "repair"
+            },
+            {
+              "wave": 8,
+              "time": 141.3583333333691,
+              "score": 91810,
+              "kills": 149,
+              "health": 4,
+              "upgrade": "motor"
+            },
+            {
+              "wave": 9,
+              "time": 165.94166666668008,
+              "score": 111370,
+              "kills": 180,
+              "health": 1,
+              "upgrade": "repair"
+            },
+            {
+              "wave": 10,
+              "time": 190.99999999999062,
+              "score": 129370,
+              "kills": 212,
+              "health": 5,
+              "upgrade": "cable"
+            }
+          ],
+          "counts": {
+            "whip": 250,
+            "wreck": 236,
+            "trail": 962,
+            "snap": 249,
+            "nut": 397,
+            "box": 149,
+            "boom": 39,
+            "charge": 13,
+            "clear": 10,
+            "dash": 5,
+            "boss": 3,
+            "hit": 49,
+            "hurt": 34,
+            "blast": 46,
+            "boost": 1,
+            "repair": 9,
+            "shield": 1,
+            "finish": 1
+          },
+          "maps": [
+            0,
+            1,
+            2
+          ],
+          "wreckRoles": {
+            "0": 142,
+            "1": 52,
+            "2": 39,
+            "3": 3
+          },
+          "bossMaps": [
+            0,
+            1,
+            2
+          ],
+          "cpuMs": 277.9861009999995
+        },
+        {
+          "seed": 826785163,
+          "kind": "simple",
+          "timeBudget": 360,
+          "ticks": 13927,
+          "terminal": true,
+          "completedTime": 114.20000000003695,
+          "clock": 114.20000000003695,
+          "wave": 7,
+          "wrecks": 118,
+          "score": 71800,
+          "hp": 0,
+          "max": 9,
+          "loot": 577,
+          "peak": 11,
+          "hurt": 14,
+          "whips": 126,
+          "repairs": 5,
+          "boosts": 0,
+          "first": {
+            "wreck": 0.10833333333333332,
+            "hurt": 33.73333333333206,
+            "upgrade": 20.1249999999995,
+            "whip": 0.008333333333333333,
+            "repair": 35.35833333333197
+          },
+          "first30": {
+            "clock": 29.733333333332286,
+            "wave": 3,
+            "wrecks": 19,
+            "score": 11190,
+            "hp": 7,
+            "max": 7,
+            "loot": 95,
+            "peak": 11,
+            "hurt": 0,
+            "whips": 19,
+            "repairs": 0,
+            "boosts": 0
+          },
+          "waveLog": [
+            {
+              "wave": 1,
+              "time": 20.1249999999995,
+              "score": 3780,
+              "kills": 8,
+              "health": 7,
+              "upgrade": "mass"
+            },
+            {
+              "wave": 2,
+              "time": 29.574999999998962,
+              "score": 11190,
+              "kills": 19,
+              "health": 7,
+              "upgrade": "twin"
+            },
+            {
+              "wave": 3,
+              "time": 41.70833333333161,
+              "score": 21920,
+              "kills": 34,
+              "health": 6,
+              "upgrade": "armor"
+            },
+            {
+              "wave": 4,
+              "time": 56.36666666666411,
+              "score": 31880,
+              "kills": 51,
+              "health": 6,
+              "upgrade": "motor"
+            },
+            {
+              "wave": 5,
+              "time": 73.94166666667158,
+              "score": 42330,
+              "kills": 71,
+              "health": 4,
+              "upgrade": "mass"
+            },
+            {
+              "wave": 6,
+              "time": 94.69166666668809,
+              "score": 59490,
+              "kills": 95,
+              "health": 3,
+              "upgrade": "motor"
+            }
+          ],
+          "counts": {
+            "whip": 126,
+            "wreck": 118,
+            "trail": 622,
+            "snap": 126,
+            "box": 84,
+            "nut": 202,
+            "shield": 2,
+            "charge": 8,
+            "boom": 17,
+            "clear": 6,
+            "dash": 4,
+            "hit": 27,
+            "boss": 2,
+            "hurt": 14,
+            "blast": 20,
+            "repair": 5,
+            "finish": 1
+          },
+          "maps": [
+            0,
+            1,
+            2
+          ],
+          "wreckRoles": {
+            "0": 67,
+            "1": 31,
+            "2": 18,
+            "3": 2
+          },
+          "bossMaps": [
+            0,
+            1
+          ],
+          "cpuMs": 99.72040399999969
+        },
+        {
+          "seed": 826889892,
+          "kind": "simple",
+          "timeBudget": 360,
+          "ticks": 22482,
+          "terminal": true,
+          "completedTime": 183.7749999999972,
+          "clock": 183.7749999999972,
+          "wave": 10,
+          "wrecks": 204,
+          "score": 124650,
+          "hp": 0,
+          "max": 7,
+          "loot": 1002,
+          "peak": 17,
+          "hurt": 27,
+          "whips": 217,
+          "repairs": 9,
+          "boosts": 1,
+          "first": {
+            "wreck": 0.10833333333333332,
+            "hurt": 34.91666666666533,
+            "upgrade": 20.133333333332832,
+            "whip": 0.008333333333333333,
+            "repair": 38.01666666666515
+          },
+          "first30": {
+            "clock": 29.749999999998952,
+            "wave": 3,
+            "wrecks": 19,
+            "score": 10010,
+            "hp": 7,
+            "max": 7,
+            "loot": 97,
+            "peak": 11,
+            "hurt": 0,
+            "whips": 18,
+            "repairs": 0,
+            "boosts": 0
+          },
+          "waveLog": [
+            {
+              "wave": 1,
+              "time": 20.133333333332832,
+              "score": 2540,
+              "kills": 8,
+              "health": 7,
+              "upgrade": "mass"
+            },
+            {
+              "wave": 2,
+              "time": 29.591666666665628,
+              "score": 10010,
+              "kills": 19,
+              "health": 7,
+              "upgrade": "twin"
+            },
+            {
+              "wave": 3,
+              "time": 41.70833333333161,
+              "score": 22200,
+              "kills": 34,
+              "health": 7,
+              "upgrade": "cable"
+            },
+            {
+              "wave": 4,
+              "time": 55.833333333330806,
+              "score": 31410,
+              "kills": 51,
+              "health": 5,
+              "upgrade": "cable"
+            },
+            {
+              "wave": 5,
+              "time": 74.01666666667164,
+              "score": 44360,
+              "kills": 71,
+              "health": 6,
+              "upgrade": "mass"
+            },
+            {
+              "wave": 6,
+              "time": 94.68333333335475,
+              "score": 61830,
+              "kills": 95,
+              "health": 5,
+              "upgrade": "storm"
+            },
+            {
+              "wave": 7,
+              "time": 117.82500000003984,
+              "score": 75670,
+              "kills": 121,
+              "health": 1,
+              "upgrade": "repair"
+            },
+            {
+              "wave": 8,
+              "time": 141.73333333336876,
+              "score": 93070,
+              "kills": 149,
+              "health": 2,
+              "upgrade": "repair"
+            },
+            {
+              "wave": 9,
+              "time": 166.3083333333464,
+              "score": 112440,
+              "kills": 180,
+              "health": 4,
+              "upgrade": "storm"
+            }
+          ],
+          "counts": {
+            "whip": 217,
+            "wreck": 204,
+            "trail": 692,
+            "snap": 216,
+            "nut": 351,
+            "box": 132,
+            "boom": 35,
+            "shield": 3,
+            "clear": 9,
+            "hit": 55,
+            "boss": 3,
+            "hurt": 27,
+            "blast": 40,
+            "repair": 9,
+            "dash": 7,
+            "charge": 5,
+            "nova": 98,
+            "boost": 1,
+            "finish": 1
+          },
+          "maps": [
+            0,
+            1,
+            2
+          ],
+          "wreckRoles": {
+            "0": 115,
+            "1": 57,
+            "2": 29,
+            "3": 3
+          },
+          "bossMaps": [
+            0,
+            1,
+            2
+          ],
+          "cpuMs": 163.48685600000044
+        },
+        {
+          "seed": 826994621,
+          "kind": "simple",
+          "timeBudget": 360,
+          "ticks": 22785,
+          "terminal": true,
+          "completedTime": 186.42499999999478,
+          "clock": 186.42499999999478,
+          "wave": 10,
+          "wrecks": 207,
+          "score": 134220,
+          "hp": 0,
+          "max": 11,
+          "loot": 978,
+          "peak": 15,
+          "hurt": 25,
+          "whips": 221,
+          "repairs": 9,
+          "boosts": 0,
+          "first": {
+            "wreck": 0.11666666666666665,
+            "hurt": 34.54166666666535,
+            "upgrade": 20.133333333332832,
+            "whip": 0.008333333333333333,
+            "repair": 35.91666666666527
+          },
+          "first30": {
+            "clock": 29.766666666665618,
+            "wave": 3,
+            "wrecks": 19,
+            "score": 12190,
+            "hp": 7,
+            "max": 7,
+            "loot": 93,
+            "peak": 11,
+            "hurt": 0,
+            "whips": 19,
+            "repairs": 0,
+            "boosts": 0
+          },
+          "waveLog": [
+            {
+              "wave": 1,
+              "time": 20.133333333332832,
+              "score": 3740,
+              "kills": 8,
+              "health": 7,
+              "upgrade": "mass"
+            },
+            {
+              "wave": 2,
+              "time": 29.21666666666565,
+              "score": 12190,
+              "kills": 19,
+              "health": 7,
+              "upgrade": "twin"
+            },
+            {
+              "wave": 3,
+              "time": 41.38333333333163,
+              "score": 23230,
+              "kills": 34,
+              "health": 7,
+              "upgrade": "mass"
+            },
+            {
+              "wave": 4,
+              "time": 56.066666666664126,
+              "score": 32450,
+              "kills": 51,
+              "health": 6,
+              "upgrade": "motor"
+            },
+            {
+              "wave": 5,
+              "time": 74.06666666667168,
+              "score": 47660,
+              "kills": 71,
+              "health": 5,
+              "upgrade": "cable"
+            },
+            {
+              "wave": 6,
+              "time": 94.76666666668815,
+              "score": 63480,
+              "kills": 95,
+              "health": 3,
+              "upgrade": "mass"
+            },
+            {
+              "wave": 7,
+              "time": 117.76666666670646,
+              "score": 81500,
+              "kills": 121,
+              "health": 2,
+              "upgrade": "repair"
+            },
+            {
+              "wave": 8,
+              "time": 141.80000000003537,
+              "score": 98750,
+              "kills": 149,
+              "health": 3,
+              "upgrade": "armor"
+            },
+            {
+              "wave": 9,
+              "time": 166.48333333334625,
+              "score": 120810,
+              "kills": 180,
+              "health": 3,
+              "upgrade": "armor"
+            }
+          ],
+          "counts": {
+            "whip": 221,
+            "wreck": 207,
+            "trail": 979,
+            "snap": 221,
+            "boom": 33,
+            "box": 120,
+            "nut": 334,
+            "clear": 9,
+            "hit": 46,
+            "boss": 3,
+            "dash": 2,
+            "hurt": 25,
+            "blast": 41,
+            "repair": 9,
+            "charge": 13,
+            "shield": 2,
+            "finish": 1
+          },
+          "maps": [
+            0,
+            1,
+            2
+          ],
+          "wreckRoles": {
+            "0": 110,
+            "1": 58,
+            "2": 36,
+            "3": 3
+          },
+          "bossMaps": [
+            0,
+            1,
+            2
+          ],
+          "cpuMs": 238.07121499999994
+        },
+        {
+          "seed": 827099350,
+          "kind": "simple",
+          "timeBudget": 360,
+          "ticks": 31650,
+          "terminal": true,
+          "completedTime": 258.7833333332623,
+          "clock": 258.7833333332623,
+          "wave": 13,
+          "wrecks": 311,
+          "score": 205090,
+          "hp": 0,
+          "max": 13,
+          "loot": 1481,
+          "peak": 19,
+          "hurt": 44,
+          "whips": 314,
+          "repairs": 12,
+          "boosts": 1,
+          "first": {
+            "wreck": 0.10833333333333332,
+            "hurt": 34.699999999998674,
+            "upgrade": 20.133333333332832,
+            "whip": 0.008333333333333333,
+            "repair": 61.95833333333046
+          },
+          "first30": {
+            "clock": 29.749999999998952,
+            "wave": 3,
+            "wrecks": 19,
+            "score": 10170,
+            "hp": 7,
+            "max": 7,
+            "loot": 81,
+            "peak": 11,
+            "hurt": 0,
+            "whips": 19,
+            "repairs": 0,
+            "boosts": 0
+          },
+          "waveLog": [
+            {
+              "wave": 1,
+              "time": 20.133333333332832,
+              "score": 2380,
+              "kills": 8,
+              "health": 7,
+              "upgrade": "mass"
+            },
+            {
+              "wave": 2,
+              "time": 29.591666666665628,
+              "score": 10170,
+              "kills": 19,
+              "health": 7,
+              "upgrade": "mass"
+            },
+            {
+              "wave": 3,
+              "time": 41.76666666666494,
+              "score": 26240,
+              "kills": 34,
+              "health": 5,
+              "upgrade": "mass"
+            },
+            {
+              "wave": 4,
+              "time": 56.31666666666411,
+              "score": 36110,
+              "kills": 51,
+              "health": 3,
+              "upgrade": "twin"
+            },
+            {
+              "wave": 5,
+              "time": 74.40000000000528,
+              "score": 48620,
+              "kills": 71,
+              "health": 2,
+              "upgrade": "repair"
+            },
+            {
+              "wave": 6,
+              "time": 95.19166666668849,
+              "score": 66200,
+              "kills": 95,
+              "health": 5,
+              "upgrade": "cable"
+            },
+            {
+              "wave": 7,
+              "time": 118.441666666707,
+              "score": 78460,
+              "kills": 121,
+              "health": 2,
+              "upgrade": "repair"
+            },
+            {
+              "wave": 8,
+              "time": 143.21666666670075,
+              "score": 96790,
+              "kills": 149,
+              "health": 3,
+              "upgrade": "armor"
+            },
+            {
+              "wave": 9,
+              "time": 167.81666666667837,
+              "score": 124360,
+              "kills": 180,
+              "health": 3,
+              "upgrade": "armor"
+            },
+            {
+              "wave": 10,
+              "time": 192.8999999999889,
+              "score": 144830,
+              "kills": 212,
+              "health": 2,
+              "upgrade": "repair"
+            },
+            {
+              "wave": 11,
+              "time": 218.29166666663247,
+              "score": 166410,
+              "kills": 246,
+              "health": 6,
+              "upgrade": "armor"
+            },
+            {
+              "wave": 12,
+              "time": 243.07499999994326,
+              "score": 189670,
+              "kills": 283,
+              "health": 3,
+              "upgrade": "cable"
+            }
+          ],
+          "counts": {
+            "whip": 314,
+            "wreck": 311,
+            "trail": 1416,
+            "snap": 313,
+            "box": 166,
+            "boom": 52,
+            "nut": 503,
+            "charge": 13,
+            "shield": 4,
+            "clear": 12,
+            "dash": 6,
+            "boss": 4,
+            "hit": 64,
+            "hurt": 44,
+            "blast": 62,
+            "repair": 12,
+            "boost": 1,
+            "finish": 1
+          },
+          "maps": [
+            0,
+            1,
+            2
+          ],
+          "wreckRoles": {
+            "0": 172,
+            "1": 74,
+            "2": 61,
+            "3": 4
+          },
+          "bossMaps": [
+            0,
+            1,
+            2
+          ],
+          "cpuMs": 330.9877660000002
+        }
+      ]
+    },
+    "planner": {
+      "summary": {
+        "count": 8,
+        "survive": 0.875,
+        "wave1Clear": 1,
+        "wave3Reached": 1,
+        "medianWave": 17,
+        "minWave": 8,
+        "maxWave": 17,
+        "mean": {
+          "clock": 326.36145833320086,
+          "wave": 15.875,
+          "wrecks": 432.125,
+          "score": 346392.5,
+          "hp": 7.5,
+          "loot": 2259.5,
+          "peak": 36.125,
+          "hurt": 25.875,
+          "whips": 468.75,
+          "repairs": 19.625,
+          "boosts": 29.375
+        },
+        "firstWreckRate": 1,
+        "firstWreckWithin10": 1,
+        "firstWreckMedian": 0.12499999999999999,
+        "firstUpgradeRate": 1,
+        "firstUpgradeMedian": 20.00833333333284,
+        "arenaCounts": {
+          "3": 8
+        },
+        "bossMapUnion": [
+          0,
+          1,
+          2
+        ],
+        "wreckRoles": {
+          "0": 2004,
+          "1": 758,
+          "2": 658,
+          "3": 37
+        },
+        "first30": {
+          "clock": 29.782291666665614,
+          "wave": 3,
+          "wrecks": 21.125,
+          "score": 10725,
+          "hp": 7,
+          "loot": 89.5,
+          "peak": 11,
+          "hurt": 0,
+          "whips": 20.125,
+          "repairs": 0,
+          "boosts": 0
+        }
+      },
+      "runs": [
+        {
+          "seed": 826366247,
+          "kind": "planner",
+          "timeBudget": 360,
+          "ticks": 43200,
+          "terminal": false,
+          "completedTime": 353.3333333331763,
+          "clock": 353.3333333331763,
+          "wave": 17,
+          "wrecks": 472,
+          "score": 363380,
+          "hp": 3,
+          "max": 13,
+          "loot": 2458,
+          "peak": 37,
+          "hurt": 33,
+          "whips": 507,
+          "repairs": 23,
+          "boosts": 32,
+          "first": {
+            "wreck": 0.12499999999999999,
+            "hurt": 45.84166666666471,
+            "upgrade": 20.00833333333284,
+            "whip": 0.008333333333333333,
+            "repair": 47.27499999999796
+          },
+          "first30": {
+            "clock": 29.77499999999895,
+            "wave": 3,
+            "wrecks": 20,
+            "score": 10630,
+            "hp": 7,
+            "max": 7,
+            "loot": 91,
+            "peak": 11,
+            "hurt": 0,
+            "whips": 20,
+            "repairs": 0,
+            "boosts": 0
+          },
+          "waveLog": [
+            {
+              "wave": 1,
+              "time": 20.00833333333284,
+              "score": 3240,
+              "kills": 8,
+              "health": 7,
+              "upgrade": "mass"
+            },
+            {
+              "wave": 2,
+              "time": 29.04999999999899,
+              "score": 10470,
+              "kills": 19,
+              "health": 7,
+              "upgrade": "twin"
+            },
+            {
+              "wave": 3,
+              "time": 40.69999999999833,
+              "score": 28870,
+              "kills": 34,
+              "health": 7,
+              "upgrade": "cable"
+            },
+            {
+              "wave": 4,
+              "time": 54.77499999999753,
+              "score": 41430,
+              "kills": 51,
+              "health": 7,
+              "upgrade": "cable"
+            },
+            {
+              "wave": 5,
+              "time": 72.20833333333687,
+              "score": 52610,
+              "kills": 71,
+              "health": 4,
+              "upgrade": "mass"
+            },
+            {
+              "wave": 6,
+              "time": 92.54166666668638,
+              "score": 81010,
+              "kills": 95,
+              "health": 6,
+              "upgrade": "armor"
+            },
+            {
+              "wave": 7,
+              "time": 115.86666666670494,
+              "score": 98430,
+              "kills": 121,
+              "health": 6,
+              "upgrade": "cable"
+            },
+            {
+              "wave": 8,
+              "time": 139.68333333337063,
+              "score": 115760,
+              "kills": 149,
+              "health": 4,
+              "upgrade": "motor"
+            },
+            {
+              "wave": 9,
+              "time": 164.51666666668137,
+              "score": 139750,
+              "kills": 180,
+              "health": 3,
+              "upgrade": "armor"
+            },
+            {
+              "wave": 10,
+              "time": 189.6999999999918,
+              "score": 162900,
+              "kills": 212,
+              "health": 4,
+              "upgrade": "mass"
+            },
+            {
+              "wave": 11,
+              "time": 214.5833333333025,
+              "score": 186760,
+              "kills": 246,
+              "health": 3,
+              "upgrade": "armor"
+            },
+            {
+              "wave": 12,
+              "time": 239.7583333332796,
+              "score": 223260,
+              "kills": 283,
+              "health": 5,
+              "upgrade": "motor"
+            },
+            {
+              "wave": 13,
+              "time": 263.6083333332579,
+              "score": 248960,
+              "kills": 321,
+              "health": 5,
+              "upgrade": "motor"
+            },
+            {
+              "wave": 14,
+              "time": 287.8666666665692,
+              "score": 280020,
+              "kills": 361,
+              "health": 5,
+              "upgrade": "storm"
+            },
+            {
+              "wave": 15,
+              "time": 313.5249999998792,
+              "score": 318250,
+              "kills": 404,
+              "health": 5,
+              "upgrade": "ram"
+            },
+            {
+              "wave": 16,
+              "time": 340.59999999985456,
+              "score": 350530,
+              "kills": 448,
+              "health": 4,
+              "upgrade": "ram"
+            }
+          ],
+          "counts": {
+            "whip": 507,
+            "trail": 2734,
+            "wreck": 472,
+            "snap": 507,
+            "box": 360,
+            "nut": 874,
+            "charge": 34,
+            "boom": 93,
+            "clear": 16,
+            "dash": 4,
+            "hit": 135,
+            "shield": 27,
+            "boss": 5,
+            "boost": 32,
+            "blast": 93,
+            "hurt": 33,
+            "repair": 23,
+            "nova": 103
+          },
+          "maps": [
+            0,
+            1,
+            2
+          ],
+          "wreckRoles": {
+            "0": 277,
+            "1": 104,
+            "2": 86,
+            "3": 5
+          },
+          "bossMaps": [
+            0,
+            1,
+            2
+          ],
+          "cpuMs": 604.1877969999996
+        },
+        {
+          "seed": 826470976,
+          "kind": "planner",
+          "timeBudget": 360,
+          "ticks": 43200,
+          "terminal": false,
+          "completedTime": 353.8499999998425,
+          "clock": 353.8499999998425,
+          "wave": 17,
+          "wrecks": 474,
+          "score": 385800,
+          "hp": 6,
+          "max": 13,
+          "loot": 2500,
+          "peak": 44,
+          "hurt": 28,
+          "whips": 517,
+          "repairs": 21,
+          "boosts": 33,
+          "first": {
+            "wreck": 0.12499999999999999,
+            "hurt": 38.958333333331765,
+            "upgrade": 20.074999999999502,
+            "whip": 0.008333333333333333,
+            "repair": 60.80833333333052
+          },
+          "first30": {
+            "clock": 29.791666666665616,
+            "wave": 3,
+            "wrecks": 20,
+            "score": 9750,
+            "hp": 7,
+            "max": 7,
+            "loot": 85,
+            "peak": 11,
+            "hurt": 0,
+            "whips": 19,
+            "repairs": 0,
+            "boosts": 0
+          },
+          "waveLog": [
+            {
+              "wave": 1,
+              "time": 20.074999999999502,
+              "score": 1900,
+              "kills": 8,
+              "health": 7,
+              "upgrade": "mass"
+            },
+            {
+              "wave": 2,
+              "time": 29.24999999999898,
+              "score": 9590,
+              "kills": 19,
+              "health": 7,
+              "upgrade": "mass"
+            },
+            {
+              "wave": 3,
+              "time": 40.93333333333165,
+              "score": 28060,
+              "kills": 34,
+              "health": 6,
+              "upgrade": "storm"
+            },
+            {
+              "wave": 4,
+              "time": 54.88333333333086,
+              "score": 41630,
+              "kills": 51,
+              "health": 6,
+              "upgrade": "twin"
+            },
+            {
+              "wave": 5,
+              "time": 72.383333333337,
+              "score": 55770,
+              "kills": 71,
+              "health": 6,
+              "upgrade": "cable"
+            },
+            {
+              "wave": 6,
+              "time": 92.79166666668658,
+              "score": 77130,
+              "kills": 95,
+              "health": 6,
+              "upgrade": "armor"
+            },
+            {
+              "wave": 7,
+              "time": 115.7333333333715,
+              "score": 99090,
+              "kills": 121,
+              "health": 8,
+              "upgrade": "mass"
+            },
+            {
+              "wave": 8,
+              "time": 139.5416666667041,
+              "score": 119930,
+              "kills": 149,
+              "health": 8,
+              "upgrade": "cable"
+            },
+            {
+              "wave": 9,
+              "time": 164.0083333333485,
+              "score": 142690,
+              "kills": 180,
+              "health": 6,
+              "upgrade": "motor"
+            },
+            {
+              "wave": 10,
+              "time": 189.2416666666589,
+              "score": 167160,
+              "kills": 212,
+              "health": 6,
+              "upgrade": "cable"
+            },
+            {
+              "wave": 11,
+              "time": 214.11666666663626,
+              "score": 195780,
+              "kills": 246,
+              "health": 5,
+              "upgrade": "storm"
+            },
+            {
+              "wave": 12,
+              "time": 238.5249999999474,
+              "score": 231740,
+              "kills": 283,
+              "health": 5,
+              "upgrade": "armor"
+            },
+            {
+              "wave": 13,
+              "time": 262.35833333325905,
+              "score": 261830,
+              "kills": 321,
+              "health": 6,
+              "upgrade": "motor"
+            },
+            {
+              "wave": 14,
+              "time": 286.633333333237,
+              "score": 290070,
+              "kills": 361,
+              "health": 4,
+              "upgrade": "ram"
+            },
+            {
+              "wave": 15,
+              "time": 312.291666666547,
+              "score": 325540,
+              "kills": 404,
+              "health": 3,
+              "upgrade": "armor"
+            },
+            {
+              "wave": 16,
+              "time": 339.36666666652235,
+              "score": 368350,
+              "kills": 448,
+              "health": 7,
+              "upgrade": "ram"
+            }
+          ],
+          "counts": {
+            "whip": 517,
+            "trail": 3165,
+            "wreck": 474,
+            "snap": 517,
+            "boom": 89,
+            "box": 380,
+            "nut": 887,
+            "clear": 16,
+            "shield": 37,
+            "charge": 41,
+            "boss": 5,
+            "hit": 151,
+            "dash": 3,
+            "boost": 33,
+            "blast": 93,
+            "hurt": 28,
+            "nova": 397,
+            "repair": 21
+          },
+          "maps": [
+            0,
+            1,
+            2
+          ],
+          "wreckRoles": {
+            "0": 266,
+            "1": 115,
+            "2": 88,
+            "3": 5
+          },
+          "bossMaps": [
+            0,
+            1,
+            2
+          ],
+          "cpuMs": 457.07029500000135
+        },
+        {
+          "seed": 826575705,
+          "kind": "planner",
+          "timeBudget": 360,
+          "ticks": 43200,
+          "terminal": false,
+          "completedTime": 353.658333333176,
+          "clock": 353.658333333176,
+          "wave": 17,
+          "wrecks": 473,
+          "score": 376270,
+          "hp": 10,
+          "max": 13,
+          "loot": 2359,
+          "peak": 34,
+          "hurt": 28,
+          "whips": 510,
+          "repairs": 24,
+          "boosts": 37,
+          "first": {
+            "wreck": 0.12499999999999999,
+            "hurt": 38.9916666666651,
+            "upgrade": 19.958333333332842,
+            "whip": 0.008333333333333333,
+            "repair": 47.208333333331296
+          },
+          "first30": {
+            "clock": 29.77499999999895,
+            "wave": 3,
+            "wrecks": 23,
+            "score": 11920,
+            "hp": 7,
+            "max": 7,
+            "loot": 86,
+            "peak": 11,
+            "hurt": 0,
+            "whips": 21,
+            "repairs": 0,
+            "boosts": 0
+          },
+          "waveLog": [
+            {
+              "wave": 1,
+              "time": 19.958333333332842,
+              "score": 3740,
+              "kills": 8,
+              "health": 7,
+              "upgrade": "mass"
+            },
+            {
+              "wave": 2,
+              "time": 29.141666666665653,
+              "score": 10080,
+              "kills": 19,
+              "health": 7,
+              "upgrade": "mass"
+            },
+            {
+              "wave": 3,
+              "time": 41.01666666666498,
+              "score": 26270,
+              "kills": 34,
+              "health": 6,
+              "upgrade": "mass"
+            },
+            {
+              "wave": 4,
+              "time": 55.22499999999751,
+              "score": 36210,
+              "kills": 51,
+              "health": 6,
+              "upgrade": "twin"
+            },
+            {
+              "wave": 5,
+              "time": 72.73333333333728,
+              "score": 48230,
+              "kills": 71,
+              "health": 5,
+              "upgrade": "armor"
+            },
+            {
+              "wave": 6,
+              "time": 93.14166666668686,
+              "score": 66590,
+              "kills": 95,
+              "health": 6,
+              "upgrade": "storm"
+            },
+            {
+              "wave": 7,
+              "time": 116.00833333337172,
+              "score": 87080,
+              "kills": 121,
+              "health": 6,
+              "upgrade": "motor"
+            },
+            {
+              "wave": 8,
+              "time": 139.95000000003705,
+              "score": 104100,
+              "kills": 149,
+              "health": 3,
+              "upgrade": "turbo"
+            },
+            {
+              "wave": 9,
+              "time": 164.4250000000148,
+              "score": 128590,
+              "kills": 180,
+              "health": 3,
+              "upgrade": "armor"
+            },
+            {
+              "wave": 10,
+              "time": 189.23333333332556,
+              "score": 153890,
+              "kills": 212,
+              "health": 5,
+              "upgrade": "cable"
+            },
+            {
+              "wave": 11,
+              "time": 214.24999999996948,
+              "score": 183190,
+              "kills": 246,
+              "health": 5,
+              "upgrade": "cable"
+            },
+            {
+              "wave": 12,
+              "time": 239.03333333328027,
+              "score": 218760,
+              "kills": 283,
+              "health": 5,
+              "upgrade": "motor"
+            },
+            {
+              "wave": 13,
+              "time": 262.94166666659186,
+              "score": 247150,
+              "kills": 321,
+              "health": 5,
+              "upgrade": "cable"
+            },
+            {
+              "wave": 14,
+              "time": 287.20833333323645,
+              "score": 281320,
+              "kills": 361,
+              "health": 6,
+              "upgrade": "armor"
+            },
+            {
+              "wave": 15,
+              "time": 312.8833333332131,
+              "score": 323240,
+              "kills": 404,
+              "health": 10,
+              "upgrade": "motor"
+            },
+            {
+              "wave": 16,
+              "time": 340.2166666665216,
+              "score": 356240,
+              "kills": 448,
+              "health": 10,
+              "upgrade": "storm"
+            }
+          ],
+          "counts": {
+            "whip": 510,
+            "trail": 3280,
+            "wreck": 473,
+            "snap": 510,
+            "box": 318,
+            "nut": 824,
+            "boom": 84,
+            "clear": 16,
+            "dash": 3,
+            "charge": 35,
+            "boss": 5,
+            "hit": 136,
+            "blast": 94,
+            "hurt": 28,
+            "repair": 24,
+            "shield": 16,
+            "boost": 37,
+            "nova": 353
+          },
+          "maps": [
+            0,
+            1,
+            2
+          ],
+          "wreckRoles": {
+            "0": 278,
+            "1": 100,
+            "2": 90,
+            "3": 5
+          },
+          "bossMaps": [
+            0,
+            1,
+            2
+          ],
+          "cpuMs": 491.83223499999986
+        },
+        {
+          "seed": 826680434,
+          "kind": "planner",
+          "timeBudget": 360,
+          "ticks": 43200,
+          "terminal": false,
+          "completedTime": 353.8499999998425,
+          "clock": 353.8499999998425,
+          "wave": 17,
+          "wrecks": 473,
+          "score": 390380,
+          "hp": 8,
+          "max": 11,
+          "loot": 2550,
+          "peak": 34,
+          "hurt": 25,
+          "whips": 514,
+          "repairs": 22,
+          "boosts": 33,
+          "first": {
+            "wreck": 0.12499999999999999,
+            "hurt": 39.158333333331754,
+            "upgrade": 19.899999999999512,
+            "whip": 0.008333333333333333,
+            "repair": 55.87499999999747
+          },
+          "first30": {
+            "clock": 29.791666666665616,
+            "wave": 3,
+            "wrecks": 21,
+            "score": 10150,
+            "hp": 7,
+            "max": 7,
+            "loot": 87,
+            "peak": 11,
+            "hurt": 0,
+            "whips": 20,
+            "repairs": 0,
+            "boosts": 0
+          },
+          "waveLog": [
+            {
+              "wave": 1,
+              "time": 19.899999999999512,
+              "score": 3700,
+              "kills": 8,
+              "health": 7,
+              "upgrade": "mass"
+            },
+            {
+              "wave": 2,
+              "time": 29.083333333332323,
+              "score": 9850,
+              "kills": 19,
+              "health": 7,
+              "upgrade": "twin"
+            },
+            {
+              "wave": 3,
+              "time": 40.74999999999833,
+              "score": 25760,
+              "kills": 34,
+              "health": 6,
+              "upgrade": "mass"
+            },
+            {
+              "wave": 4,
+              "time": 55.333333333330835,
+              "score": 39750,
+              "kills": 51,
+              "health": 5,
+              "upgrade": "ram"
+            },
+            {
+              "wave": 5,
+              "time": 72.81666666667068,
+              "score": 49850,
+              "kills": 71,
+              "health": 3,
+              "upgrade": "cable"
+            },
+            {
+              "wave": 6,
+              "time": 93.30000000002032,
+              "score": 69000,
+              "kills": 95,
+              "health": 3,
+              "upgrade": "storm"
+            },
+            {
+              "wave": 7,
+              "time": 116.16666666670518,
+              "score": 89420,
+              "kills": 121,
+              "health": 4,
+              "upgrade": "armor"
+            },
+            {
+              "wave": 8,
+              "time": 140.05833333337029,
+              "score": 111930,
+              "kills": 149,
+              "health": 6,
+              "upgrade": "cable"
+            },
+            {
+              "wave": 9,
+              "time": 164.6833333333479,
+              "score": 140730,
+              "kills": 180,
+              "health": 8,
+              "upgrade": "cable"
+            },
+            {
+              "wave": 10,
+              "time": 189.52499999999196,
+              "score": 168850,
+              "kills": 212,
+              "health": 9,
+              "upgrade": "mass"
+            },
+            {
+              "wave": 11,
+              "time": 214.9416666666355,
+              "score": 203030,
+              "kills": 246,
+              "health": 9,
+              "upgrade": "motor"
+            },
+            {
+              "wave": 12,
+              "time": 239.34166666661332,
+              "score": 237660,
+              "kills": 283,
+              "health": 8,
+              "upgrade": "armor"
+            },
+            {
+              "wave": 13,
+              "time": 263.19166666659163,
+              "score": 267710,
+              "kills": 321,
+              "health": 11,
+              "upgrade": "storm"
+            },
+            {
+              "wave": 14,
+              "time": 287.46666666656955,
+              "score": 302380,
+              "kills": 361,
+              "health": 9,
+              "upgrade": "motor"
+            },
+            {
+              "wave": 15,
+              "time": 313.4583333332126,
+              "score": 342240,
+              "kills": 404,
+              "health": 10,
+              "upgrade": "motor"
+            },
+            {
+              "wave": 16,
+              "time": 340.53333333318795,
+              "score": 370170,
+              "kills": 448,
+              "health": 7,
+              "upgrade": "ram"
+            }
+          ],
+          "counts": {
+            "whip": 514,
+            "trail": 3341,
+            "wreck": 473,
+            "snap": 514,
+            "nut": 916,
+            "box": 406,
+            "shield": 33,
+            "boom": 98,
+            "charge": 42,
+            "clear": 16,
+            "dash": 2,
+            "boss": 5,
+            "hit": 158,
+            "boost": 33,
+            "blast": 94,
+            "hurt": 25,
+            "repair": 22,
+            "nova": 347
+          },
+          "maps": [
+            0,
+            1,
+            2
+          ],
+          "wreckRoles": {
+            "0": 273,
+            "1": 103,
+            "2": 92,
+            "3": 5
+          },
+          "bossMaps": [
+            0,
+            1,
+            2
+          ],
+          "cpuMs": 391.88797299999896
+        },
+        {
+          "seed": 826785163,
+          "kind": "planner",
+          "timeBudget": 360,
+          "ticks": 43200,
+          "terminal": false,
+          "completedTime": 353.4333333331762,
+          "clock": 353.4333333331762,
+          "wave": 17,
+          "wrecks": 474,
+          "score": 387180,
+          "hp": 10,
+          "max": 11,
+          "loot": 2494,
+          "peak": 39,
+          "hurt": 26,
+          "whips": 533,
+          "repairs": 20,
+          "boosts": 30,
+          "first": {
+            "wreck": 0.16666666666666666,
+            "hurt": 39.10833333333176,
+            "upgrade": 19.74999999999952,
+            "whip": 0.008333333333333333,
+            "repair": 55.41666666666416
+          },
+          "first30": {
+            "clock": 29.77499999999895,
+            "wave": 3,
+            "wrecks": 21,
+            "score": 10980,
+            "hp": 7,
+            "max": 7,
+            "loot": 106,
+            "peak": 11,
+            "hurt": 0,
+            "whips": 20,
+            "repairs": 0,
+            "boosts": 0
+          },
+          "waveLog": [
+            {
+              "wave": 1,
+              "time": 19.74999999999952,
+              "score": 2540,
+              "kills": 8,
+              "health": 7,
+              "upgrade": "mass"
+            },
+            {
+              "wave": 2,
+              "time": 28.99166666666566,
+              "score": 10340,
+              "kills": 19,
+              "health": 7,
+              "upgrade": "twin"
+            },
+            {
+              "wave": 3,
+              "time": 40.741666666665,
+              "score": 26320,
+              "kills": 34,
+              "health": 6,
+              "upgrade": "cable"
+            },
+            {
+              "wave": 4,
+              "time": 54.749999999997534,
+              "score": 37220,
+              "kills": 51,
+              "health": 5,
+              "upgrade": "motor"
+            },
+            {
+              "wave": 5,
+              "time": 72.10000000000345,
+              "score": 47430,
+              "kills": 71,
+              "health": 4,
+              "upgrade": "cable"
+            },
+            {
+              "wave": 6,
+              "time": 92.49166666668634,
+              "score": 68050,
+              "kills": 95,
+              "health": 4,
+              "upgrade": "mass"
+            },
+            {
+              "wave": 7,
+              "time": 115.34166666670453,
+              "score": 91150,
+              "kills": 121,
+              "health": 6,
+              "upgrade": "ram"
+            },
+            {
+              "wave": 8,
+              "time": 139.2250000000377,
+              "score": 111830,
+              "kills": 149,
+              "health": 5,
+              "upgrade": "mass"
+            },
+            {
+              "wave": 9,
+              "time": 163.75833333334873,
+              "score": 147240,
+              "kills": 180,
+              "health": 7,
+              "upgrade": "ram"
+            },
+            {
+              "wave": 10,
+              "time": 188.64999999999276,
+              "score": 169490,
+              "kills": 212,
+              "health": 5,
+              "upgrade": "motor"
+            },
+            {
+              "wave": 11,
+              "time": 213.50833333330348,
+              "score": 192030,
+              "kills": 246,
+              "health": 2,
+              "upgrade": "repair"
+            },
+            {
+              "wave": 12,
+              "time": 237.98333333328122,
+              "score": 228070,
+              "kills": 283,
+              "health": 5,
+              "upgrade": "storm"
+            },
+            {
+              "wave": 13,
+              "time": 261.89999999992614,
+              "score": 255300,
+              "kills": 321,
+              "health": 4,
+              "upgrade": "armor"
+            },
+            {
+              "wave": 14,
+              "time": 286.16666666657073,
+              "score": 286060,
+              "kills": 361,
+              "health": 5,
+              "upgrade": "cable"
+            },
+            {
+              "wave": 15,
+              "time": 312.14999999988044,
+              "score": 329090,
+              "kills": 404,
+              "health": 7,
+              "upgrade": "motor"
+            },
+            {
+              "wave": 16,
+              "time": 339.20833333318916,
+              "score": 367660,
+              "kills": 448,
+              "health": 9,
+              "upgrade": "armor"
+            }
+          ],
+          "counts": {
+            "whip": 533,
+            "trail": 2988,
+            "snap": 532,
+            "wreck": 474,
+            "box": 370,
+            "nut": 888,
+            "shield": 25,
+            "boom": 92,
+            "clear": 16,
+            "hit": 155,
+            "boss": 5,
+            "blast": 93,
+            "charge": 31,
+            "hurt": 26,
+            "repair": 20,
+            "boost": 30,
+            "nova": 183,
+            "dash": 1
+          },
+          "maps": [
+            0,
+            1,
+            2
+          ],
+          "wreckRoles": {
+            "0": 279,
+            "1": 93,
+            "2": 97,
+            "3": 5
+          },
+          "bossMaps": [
+            0,
+            1,
+            2
+          ],
+          "cpuMs": 499.4009640000004
+        },
+        {
+          "seed": 826889892,
+          "kind": "planner",
+          "timeBudget": 360,
+          "ticks": 43200,
+          "terminal": false,
+          "completedTime": 354.19166666650887,
+          "clock": 354.19166666650887,
+          "wave": 17,
+          "wrecks": 472,
+          "score": 388870,
+          "hp": 13,
+          "max": 13,
+          "loot": 2534,
+          "peak": 43,
+          "hurt": 23,
+          "whips": 507,
+          "repairs": 18,
+          "boosts": 33,
+          "first": {
+            "wreck": 0.12499999999999999,
+            "hurt": 50.91666666666442,
+            "upgrade": 19.966666666666175,
+            "whip": 0.008333333333333333,
+            "repair": 61.43333333333049
+          },
+          "first30": {
+            "clock": 29.77499999999895,
+            "wave": 3,
+            "wrecks": 20,
+            "score": 10770,
+            "hp": 7,
+            "max": 7,
+            "loot": 79,
+            "peak": 11,
+            "hurt": 0,
+            "whips": 20,
+            "repairs": 0,
+            "boosts": 0
+          },
+          "waveLog": [
+            {
+              "wave": 1,
+              "time": 19.966666666666175,
+              "score": 3680,
+              "kills": 8,
+              "health": 7,
+              "upgrade": "mass"
+            },
+            {
+              "wave": 2,
+              "time": 28.974999999998996,
+              "score": 10670,
+              "kills": 19,
+              "health": 7,
+              "upgrade": "twin"
+            },
+            {
+              "wave": 3,
+              "time": 41.174999999998306,
+              "score": 29970,
+              "kills": 34,
+              "health": 7,
+              "upgrade": "cable"
+            },
+            {
+              "wave": 4,
+              "time": 55.63333333333082,
+              "score": 43010,
+              "kills": 51,
+              "health": 6,
+              "upgrade": "mass"
+            },
+            {
+              "wave": 5,
+              "time": 73.5916666666713,
+              "score": 60810,
+              "kills": 71,
+              "health": 6,
+              "upgrade": "mass"
+            },
+            {
+              "wave": 6,
+              "time": 94.00833333335422,
+              "score": 77570,
+              "kills": 95,
+              "health": 5,
+              "upgrade": "cable"
+            },
+            {
+              "wave": 7,
+              "time": 116.9416666667058,
+              "score": 90920,
+              "kills": 121,
+              "health": 2,
+              "upgrade": "repair"
+            },
+            {
+              "wave": 8,
+              "time": 140.73333333336967,
+              "score": 111680,
+              "kills": 149,
+              "health": 5,
+              "upgrade": "armor"
+            },
+            {
+              "wave": 9,
+              "time": 165.67500000001365,
+              "score": 137140,
+              "kills": 180,
+              "health": 7,
+              "upgrade": "cable"
+            },
+            {
+              "wave": 10,
+              "time": 190.97499999999064,
+              "score": 167840,
+              "kills": 212,
+              "health": 9,
+              "upgrade": "armor"
+            },
+            {
+              "wave": 11,
+              "time": 215.874999999968,
+              "score": 190680,
+              "kills": 246,
+              "health": 9,
+              "upgrade": "ram"
+            },
+            {
+              "wave": 12,
+              "time": 240.28333333327913,
+              "score": 221370,
+              "kills": 283,
+              "health": 8,
+              "upgrade": "armor"
+            },
+            {
+              "wave": 13,
+              "time": 264.14166666659077,
+              "score": 250510,
+              "kills": 321,
+              "health": 9,
+              "upgrade": "ram"
+            },
+            {
+              "wave": 14,
+              "time": 288.8166666665683,
+              "score": 285150,
+              "kills": 361,
+              "health": 10,
+              "upgrade": "motor"
+            },
+            {
+              "wave": 15,
+              "time": 314.4999999998783,
+              "score": 334050,
+              "kills": 404,
+              "health": 13,
+              "upgrade": "storm"
+            },
+            {
+              "wave": 16,
+              "time": 341.9999999998533,
+              "score": 369280,
+              "kills": 448,
+              "health": 13,
+              "upgrade": "motor"
+            }
+          ],
+          "counts": {
+            "whip": 507,
+            "trail": 3494,
+            "wreck": 472,
+            "snap": 507,
+            "nut": 900,
+            "box": 383,
+            "boom": 93,
+            "clear": 16,
+            "dash": 9,
+            "hit": 156,
+            "charge": 32,
+            "boss": 5,
+            "blast": 94,
+            "shield": 47,
+            "hurt": 23,
+            "boost": 33,
+            "repair": 18,
+            "nova": 64
+          },
+          "maps": [
+            0,
+            1,
+            2
+          ],
+          "wreckRoles": {
+            "0": 257,
+            "1": 116,
+            "2": 94,
+            "3": 5
+          },
+          "bossMaps": [
+            0,
+            1,
+            2
+          ],
+          "cpuMs": 313.038579
+        },
+        {
+          "seed": 826994621,
+          "kind": "planner",
+          "timeBudget": 360,
+          "ticks": 16400,
+          "terminal": true,
+          "completedTime": 134.9166666667083,
+          "clock": 134.9166666667083,
+          "wave": 8,
+          "wrecks": 145,
+          "score": 103130,
+          "hp": 0,
+          "max": 7,
+          "loot": 731,
+          "peak": 21,
+          "hurt": 12,
+          "whips": 139,
+          "repairs": 5,
+          "boosts": 5,
+          "first": {
+            "wreck": 0.12499999999999999,
+            "hurt": 38.85833333333177,
+            "upgrade": 20.033333333332838,
+            "whip": 0.008333333333333333,
+            "repair": 55.43333333333083
+          },
+          "first30": {
+            "clock": 29.791666666665616,
+            "wave": 3,
+            "wrecks": 22,
+            "score": 10360,
+            "hp": 7,
+            "max": 7,
+            "loot": 98,
+            "peak": 11,
+            "hurt": 0,
+            "whips": 20,
+            "repairs": 0,
+            "boosts": 0
+          },
+          "waveLog": [
+            {
+              "wave": 1,
+              "time": 20.033333333332838,
+              "score": 2320,
+              "kills": 8,
+              "health": 7,
+              "upgrade": "mass"
+            },
+            {
+              "wave": 2,
+              "time": 29.091666666665656,
+              "score": 9760,
+              "kills": 19,
+              "health": 7,
+              "upgrade": "mass"
+            },
+            {
+              "wave": 3,
+              "time": 40.97499999999832,
+              "score": 28490,
+              "kills": 34,
+              "health": 6,
+              "upgrade": "twin"
+            },
+            {
+              "wave": 4,
+              "time": 54.983333333330854,
+              "score": 39000,
+              "kills": 51,
+              "health": 5,
+              "upgrade": "mass"
+            },
+            {
+              "wave": 5,
+              "time": 72.3416666666703,
+              "score": 52410,
+              "kills": 71,
+              "health": 4,
+              "upgrade": "cable"
+            },
+            {
+              "wave": 6,
+              "time": 92.75833333335322,
+              "score": 72140,
+              "kills": 95,
+              "health": 4,
+              "upgrade": "storm"
+            },
+            {
+              "wave": 7,
+              "time": 115.62500000003809,
+              "score": 90310,
+              "kills": 121,
+              "health": 3,
+              "upgrade": "cable"
+            }
+          ],
+          "counts": {
+            "whip": 139,
+            "trail": 1061,
+            "wreck": 145,
+            "snap": 139,
+            "box": 115,
+            "nut": 269,
+            "boom": 28,
+            "shield": 6,
+            "clear": 7,
+            "dash": 4,
+            "boss": 2,
+            "hit": 28,
+            "blast": 25,
+            "charge": 11,
+            "hurt": 12,
+            "repair": 5,
+            "boost": 5,
+            "nova": 46,
+            "finish": 1
+          },
+          "maps": [
+            0,
+            1,
+            2
+          ],
+          "wreckRoles": {
+            "0": 92,
+            "1": 31,
+            "2": 20,
+            "3": 2
+          },
+          "bossMaps": [
+            0,
+            1
+          ],
+          "cpuMs": 93.59737799999857
+        },
+        {
+          "seed": 827099350,
+          "kind": "planner",
+          "timeBudget": 360,
+          "ticks": 43200,
+          "terminal": false,
+          "completedTime": 353.658333333176,
+          "clock": 353.658333333176,
+          "wave": 17,
+          "wrecks": 474,
+          "score": 376130,
+          "hp": 10,
+          "max": 13,
+          "loot": 2450,
+          "peak": 37,
+          "hurt": 32,
+          "whips": 523,
+          "repairs": 24,
+          "boosts": 32,
+          "first": {
+            "wreck": 0.12499999999999999,
+            "hurt": 38.81666666666511,
+            "upgrade": 20.00833333333284,
+            "whip": 0.008333333333333333,
+            "repair": 57.433333333330715
+          },
+          "first30": {
+            "clock": 29.783333333332283,
+            "wave": 3,
+            "wrecks": 22,
+            "score": 11240,
+            "hp": 7,
+            "max": 7,
+            "loot": 84,
+            "peak": 11,
+            "hurt": 0,
+            "whips": 21,
+            "repairs": 0,
+            "boosts": 0
+          },
+          "waveLog": [
+            {
+              "wave": 1,
+              "time": 20.00833333333284,
+              "score": 3220,
+              "kills": 8,
+              "health": 7,
+              "upgrade": "mass"
+            },
+            {
+              "wave": 2,
+              "time": 28.99166666666566,
+              "score": 10640,
+              "kills": 19,
+              "health": 7,
+              "upgrade": "mass"
+            },
+            {
+              "wave": 3,
+              "time": 40.616666666665004,
+              "score": 28060,
+              "kills": 34,
+              "health": 6,
+              "upgrade": "cable"
+            },
+            {
+              "wave": 4,
+              "time": 54.549999999997546,
+              "score": 41320,
+              "kills": 51,
+              "health": 6,
+              "upgrade": "mass"
+            },
+            {
+              "wave": 5,
+              "time": 71.91666666666997,
+              "score": 53040,
+              "kills": 71,
+              "health": 5,
+              "upgrade": "cable"
+            },
+            {
+              "wave": 6,
+              "time": 92.2750000000195,
+              "score": 76270,
+              "kills": 95,
+              "health": 5,
+              "upgrade": "twin"
+            },
+            {
+              "wave": 7,
+              "time": 115.14166666670437,
+              "score": 89920,
+              "kills": 121,
+              "health": 3,
+              "upgrade": "motor"
+            },
+            {
+              "wave": 8,
+              "time": 138.9333333333713,
+              "score": 109840,
+              "kills": 149,
+              "health": 2,
+              "upgrade": "repair"
+            },
+            {
+              "wave": 9,
+              "time": 163.75833333334873,
+              "score": 134170,
+              "kills": 180,
+              "health": 5,
+              "upgrade": "storm"
+            },
+            {
+              "wave": 10,
+              "time": 188.64999999999276,
+              "score": 153660,
+              "kills": 212,
+              "health": 3,
+              "upgrade": "armor"
+            },
+            {
+              "wave": 11,
+              "time": 213.94999999996975,
+              "score": 179330,
+              "kills": 246,
+              "health": 3,
+              "upgrade": "ram"
+            },
+            {
+              "wave": 12,
+              "time": 238.76666666661384,
+              "score": 224370,
+              "kills": 283,
+              "health": 5,
+              "upgrade": "cable"
+            },
+            {
+              "wave": 13,
+              "time": 262.6083333332588,
+              "score": 253480,
+              "kills": 321,
+              "health": 5,
+              "upgrade": "motor"
+            },
+            {
+              "wave": 14,
+              "time": 286.8749999999034,
+              "score": 282140,
+              "kills": 361,
+              "health": 4,
+              "upgrade": "armor"
+            },
+            {
+              "wave": 15,
+              "time": 312.5499999998801,
+              "score": 319870,
+              "kills": 404,
+              "health": 6,
+              "upgrade": "ram"
+            },
+            {
+              "wave": 16,
+              "time": 339.62499999985545,
+              "score": 355260,
+              "kills": 448,
+              "health": 6,
+              "upgrade": "armor"
+            }
+          ],
+          "counts": {
+            "whip": 523,
+            "trail": 3128,
+            "wreck": 474,
+            "snap": 523,
+            "nut": 870,
+            "box": 363,
+            "clear": 16,
+            "hit": 147,
+            "boom": 85,
+            "shield": 26,
+            "boss": 5,
+            "blast": 93,
+            "hurt": 32,
+            "boost": 32,
+            "charge": 32,
+            "dash": 4,
+            "repair": 24,
+            "nova": 276
+          },
+          "maps": [
+            0,
+            1,
+            2
+          ],
+          "wreckRoles": {
+            "0": 282,
+            "1": 96,
+            "2": 91,
+            "3": 5
+          },
+          "bossMaps": [
+            0,
+            1,
+            2
+          ],
+          "cpuMs": 332.2016789999998
+        }
+      ]
+    },
+    "touchPlanner": {
+      "summary": {
+        "count": 8,
+        "survive": 0.75,
+        "wave1Clear": 1,
+        "wave3Reached": 1,
+        "medianWave": 17,
+        "minWave": 8,
+        "maxWave": 17,
+        "mean": {
+          "clock": 305.32395833322,
+          "wave": 15,
+          "wrecks": 396.5,
+          "score": 312503.75,
+          "hp": 6.5,
+          "loot": 2000.125,
+          "peak": 29,
+          "hurt": 25.375,
+          "whips": 429.625,
+          "repairs": 18.5,
+          "boosts": 34.625
+        },
+        "firstWreckRate": 1,
+        "firstWreckWithin10": 1,
+        "firstWreckMedian": 0.16666666666666666,
+        "firstUpgradeRate": 1,
+        "firstUpgradeMedian": 20.091666666666168,
+        "arenaCounts": {
+          "3": 8
+        },
+        "bossMapUnion": [
+          0,
+          1,
+          2
+        ],
+        "wreckRoles": {
+          "0": 1789,
+          "1": 746,
+          "2": 602,
+          "3": 35
+        },
+        "first30": {
+          "clock": 29.782291666665618,
+          "wave": 3,
+          "wrecks": 20.75,
+          "score": 9648.75,
+          "hp": 7,
+          "loot": 84.125,
+          "peak": 11,
+          "hurt": 0,
+          "whips": 18.875,
+          "repairs": 0,
+          "boosts": 0
+        }
+      },
+      "runs": [
+        {
+          "seed": 826366247,
+          "kind": "touchPlanner",
+          "timeBudget": 360,
+          "ticks": 43200,
+          "terminal": false,
+          "completedTime": 353.37499999984294,
+          "clock": 353.37499999984294,
+          "wave": 17,
+          "wrecks": 469,
+          "score": 377150,
+          "hp": 7,
+          "max": 13,
+          "loot": 2337,
+          "peak": 31,
+          "hurt": 31,
+          "whips": 507,
+          "repairs": 25,
+          "boosts": 40,
+          "first": {
+            "wreck": 0.16666666666666666,
+            "hurt": 39.41666666666507,
+            "upgrade": 20.15833333333283,
+            "whip": 0.08333333333333333,
+            "repair": 56.69166666666409
+          },
+          "first30": {
+            "clock": 29.77499999999895,
+            "wave": 3,
+            "wrecks": 22,
+            "score": 9570,
+            "hp": 7,
+            "max": 7,
+            "loot": 87,
+            "peak": 11,
+            "hurt": 0,
+            "whips": 19,
+            "repairs": 0,
+            "boosts": 0
+          },
+          "waveLog": [
+            {
+              "wave": 1,
+              "time": 20.15833333333283,
+              "score": 2140,
+              "kills": 8,
+              "health": 7,
+              "upgrade": "mass"
+            },
+            {
+              "wave": 2,
+              "time": 29.27499999999898,
+              "score": 8770,
+              "kills": 19,
+              "health": 7,
+              "upgrade": "twin"
+            },
+            {
+              "wave": 3,
+              "time": 41.233333333331636,
+              "score": 27100,
+              "kills": 34,
+              "health": 6,
+              "upgrade": "mass"
+            },
+            {
+              "wave": 4,
+              "time": 55.96666666666413,
+              "score": 39120,
+              "kills": 51,
+              "health": 5,
+              "upgrade": "mass"
+            },
+            {
+              "wave": 5,
+              "time": 73.41666666667116,
+              "score": 48300,
+              "kills": 71,
+              "health": 3,
+              "upgrade": "armor"
+            },
+            {
+              "wave": 6,
+              "time": 94.03333333335424,
+              "score": 67840,
+              "kills": 95,
+              "health": 6,
+              "upgrade": "armor"
+            },
+            {
+              "wave": 7,
+              "time": 117.1083333333726,
+              "score": 87980,
+              "kills": 121,
+              "health": 7,
+              "upgrade": "cable"
+            },
+            {
+              "wave": 8,
+              "time": 141.0000000000361,
+              "score": 105940,
+              "kills": 149,
+              "health": 5,
+              "upgrade": "motor"
+            },
+            {
+              "wave": 9,
+              "time": 165.97500000001338,
+              "score": 135690,
+              "kills": 180,
+              "health": 5,
+              "upgrade": "armor"
+            },
+            {
+              "wave": 10,
+              "time": 191.33333333332365,
+              "score": 159400,
+              "kills": 212,
+              "health": 7,
+              "upgrade": "motor"
+            },
+            {
+              "wave": 11,
+              "time": 216.79999999996716,
+              "score": 185410,
+              "kills": 246,
+              "health": 5,
+              "upgrade": "ram"
+            },
+            {
+              "wave": 12,
+              "time": 241.34999999994483,
+              "score": 228590,
+              "kills": 283,
+              "health": 7,
+              "upgrade": "storm"
+            },
+            {
+              "wave": 13,
+              "time": 265.33333333325635,
+              "score": 255720,
+              "kills": 321,
+              "health": 8,
+              "upgrade": "ram"
+            },
+            {
+              "wave": 14,
+              "time": 289.7833333332341,
+              "score": 284390,
+              "kills": 361,
+              "health": 7,
+              "upgrade": "cable"
+            },
+            {
+              "wave": 15,
+              "time": 315.51666666654404,
+              "score": 319470,
+              "kills": 404,
+              "health": 7,
+              "upgrade": "cable"
+            },
+            {
+              "wave": 16,
+              "time": 342.683333333186,
+              "score": 361790,
+              "kills": 448,
+              "health": 8,
+              "upgrade": "motor"
+            }
+          ],
+          "counts": {
+            "whip": 507,
+            "boom": 77,
+            "wreck": 469,
+            "box": 299,
+            "trail": 2500,
+            "snap": 507,
+            "nut": 799,
+            "clear": 16,
+            "dash": 4,
+            "charge": 29,
+            "boss": 5,
+            "hit": 161,
+            "boost": 40,
+            "blast": 91,
+            "hurt": 31,
+            "repair": 25,
+            "shield": 22,
+            "nova": 179
+          },
+          "maps": [
+            0,
+            1,
+            2
+          ],
+          "wreckRoles": {
+            "0": 256,
+            "1": 111,
+            "2": 97,
+            "3": 5
+          },
+          "bossMaps": [
+            0,
+            1,
+            2
+          ],
+          "cpuMs": 398.2574970000005
+        },
+        {
+          "seed": 826470976,
+          "kind": "touchPlanner",
+          "timeBudget": 360,
+          "ticks": 43200,
+          "terminal": false,
+          "completedTime": 353.683333333176,
+          "clock": 353.683333333176,
+          "wave": 17,
+          "wrecks": 471,
+          "score": 400680,
+          "hp": 8,
+          "max": 13,
+          "loot": 2474,
+          "peak": 42,
+          "hurt": 26,
+          "whips": 535,
+          "repairs": 21,
+          "boosts": 46,
+          "first": {
+            "wreck": 0.16666666666666666,
+            "hurt": 50.908333333331086,
+            "upgrade": 20.174999999999496,
+            "whip": 0.08333333333333333,
+            "repair": 58.61666666666398
+          },
+          "first30": {
+            "clock": 29.791666666665616,
+            "wave": 3,
+            "wrecks": 21,
+            "score": 9580,
+            "hp": 7,
+            "max": 7,
+            "loot": 90,
+            "peak": 11,
+            "hurt": 0,
+            "whips": 19,
+            "repairs": 0,
+            "boosts": 0
+          },
+          "waveLog": [
+            {
+              "wave": 1,
+              "time": 20.174999999999496,
+              "score": 1980,
+              "kills": 8,
+              "health": 7,
+              "upgrade": "mass"
+            },
+            {
+              "wave": 2,
+              "time": 29.441666666665636,
+              "score": 9280,
+              "kills": 19,
+              "health": 7,
+              "upgrade": "twin"
+            },
+            {
+              "wave": 3,
+              "time": 41.258333333331635,
+              "score": 28450,
+              "kills": 34,
+              "health": 7,
+              "upgrade": "motor"
+            },
+            {
+              "wave": 4,
+              "time": 55.34166666666417,
+              "score": 43290,
+              "kills": 51,
+              "health": 6,
+              "upgrade": "armor"
+            },
+            {
+              "wave": 5,
+              "time": 72.85833333333738,
+              "score": 58760,
+              "kills": 71,
+              "health": 8,
+              "upgrade": "cable"
+            },
+            {
+              "wave": 6,
+              "time": 93.4000000000204,
+              "score": 77450,
+              "kills": 95,
+              "health": 7,
+              "upgrade": "mass"
+            },
+            {
+              "wave": 7,
+              "time": 116.4000000000387,
+              "score": 95900,
+              "kills": 121,
+              "health": 7,
+              "upgrade": "cable"
+            },
+            {
+              "wave": 8,
+              "time": 140.27500000003675,
+              "score": 118030,
+              "kills": 149,
+              "health": 7,
+              "upgrade": "armor"
+            },
+            {
+              "wave": 9,
+              "time": 164.80833333334778,
+              "score": 150260,
+              "kills": 180,
+              "health": 9,
+              "upgrade": "storm"
+            },
+            {
+              "wave": 10,
+              "time": 190.04166666665816,
+              "score": 178250,
+              "kills": 212,
+              "health": 9,
+              "upgrade": "storm"
+            },
+            {
+              "wave": 11,
+              "time": 215.4583333333017,
+              "score": 200770,
+              "kills": 246,
+              "health": 6,
+              "upgrade": "cable"
+            },
+            {
+              "wave": 12,
+              "time": 240.40833333327902,
+              "score": 241130,
+              "kills": 283,
+              "health": 6,
+              "upgrade": "mass"
+            },
+            {
+              "wave": 13,
+              "time": 264.5166666665904,
+              "score": 272650,
+              "kills": 321,
+              "health": 6,
+              "upgrade": "armor"
+            },
+            {
+              "wave": 14,
+              "time": 288.88333333323493,
+              "score": 306720,
+              "kills": 361,
+              "health": 8,
+              "upgrade": "motor"
+            },
+            {
+              "wave": 15,
+              "time": 314.6333333332115,
+              "score": 349530,
+              "kills": 404,
+              "health": 10,
+              "upgrade": "motor"
+            },
+            {
+              "wave": 16,
+              "time": 341.75833333318684,
+              "score": 385470,
+              "kills": 448,
+              "health": 9,
+              "upgrade": "ram"
+            }
+          ],
+          "counts": {
+            "whip": 535,
+            "boom": 94,
+            "wreck": 471,
+            "box": 338,
+            "trail": 2634,
+            "snap": 535,
+            "nut": 857,
+            "clear": 16,
+            "dash": 10,
+            "shield": 32,
+            "hit": 193,
+            "boss": 5,
+            "blast": 95,
+            "boost": 46,
+            "hurt": 26,
+            "charge": 31,
+            "repair": 21,
+            "nova": 266
+          },
+          "maps": [
+            0,
+            1,
+            2
+          ],
+          "wreckRoles": {
+            "0": 238,
+            "1": 127,
+            "2": 101,
+            "3": 5
+          },
+          "bossMaps": [
+            0,
+            1,
+            2
+          ],
+          "cpuMs": 306.60019900000043
+        },
+        {
+          "seed": 826575705,
+          "kind": "touchPlanner",
+          "timeBudget": 360,
+          "ticks": 43200,
+          "terminal": false,
+          "completedTime": 353.56666666650943,
+          "clock": 353.56666666650943,
+          "wave": 17,
+          "wrecks": 469,
+          "score": 363490,
+          "hp": 6,
+          "max": 13,
+          "loot": 2373,
+          "peak": 33,
+          "hurt": 29,
+          "whips": 514,
+          "repairs": 22,
+          "boosts": 34,
+          "first": {
+            "wreck": 0.16666666666666666,
+            "hurt": 39.34166666666508,
+            "upgrade": 20.091666666666168,
+            "whip": 0.08333333333333333,
+            "repair": 56.36666666666411
+          },
+          "first30": {
+            "clock": 29.79999999999895,
+            "wave": 3,
+            "wrecks": 21,
+            "score": 8870,
+            "hp": 7,
+            "max": 7,
+            "loot": 83,
+            "peak": 11,
+            "hurt": 0,
+            "whips": 18,
+            "repairs": 0,
+            "boosts": 0
+          },
+          "waveLog": [
+            {
+              "wave": 1,
+              "time": 20.091666666666168,
+              "score": 1840,
+              "kills": 8,
+              "health": 7,
+              "upgrade": "mass"
+            },
+            {
+              "wave": 2,
+              "time": 29.341666666665642,
+              "score": 8570,
+              "kills": 19,
+              "health": 7,
+              "upgrade": "twin"
+            },
+            {
+              "wave": 3,
+              "time": 41.09999999999831,
+              "score": 26460,
+              "kills": 34,
+              "health": 6,
+              "upgrade": "armor"
+            },
+            {
+              "wave": 4,
+              "time": 55.3999999999975,
+              "score": 37220,
+              "kills": 51,
+              "health": 7,
+              "upgrade": "mass"
+            },
+            {
+              "wave": 5,
+              "time": 72.8416666666707,
+              "score": 48680,
+              "kills": 71,
+              "health": 6,
+              "upgrade": "cable"
+            },
+            {
+              "wave": 6,
+              "time": 93.32500000002034,
+              "score": 67730,
+              "kills": 95,
+              "health": 7,
+              "upgrade": "storm"
+            },
+            {
+              "wave": 7,
+              "time": 116.79166666670568,
+              "score": 85250,
+              "kills": 121,
+              "health": 5,
+              "upgrade": "motor"
+            },
+            {
+              "wave": 8,
+              "time": 141.17500000003594,
+              "score": 107830,
+              "kills": 149,
+              "health": 5,
+              "upgrade": "armor"
+            },
+            {
+              "wave": 9,
+              "time": 166.29166666667976,
+              "score": 134680,
+              "kills": 180,
+              "health": 9,
+              "upgrade": "mass"
+            },
+            {
+              "wave": 10,
+              "time": 191.87499999998983,
+              "score": 156420,
+              "kills": 212,
+              "health": 8,
+              "upgrade": "cable"
+            },
+            {
+              "wave": 11,
+              "time": 216.89999999996706,
+              "score": 175840,
+              "kills": 246,
+              "health": 5,
+              "upgrade": "cable"
+            },
+            {
+              "wave": 12,
+              "time": 241.36666666661148,
+              "score": 212720,
+              "kills": 283,
+              "health": 7,
+              "upgrade": "motor"
+            },
+            {
+              "wave": 13,
+              "time": 265.68333333325603,
+              "score": 242000,
+              "kills": 321,
+              "health": 6,
+              "upgrade": "armor"
+            },
+            {
+              "wave": 14,
+              "time": 290.4666666665668,
+              "score": 278770,
+              "kills": 361,
+              "health": 9,
+              "upgrade": "motor"
+            },
+            {
+              "wave": 15,
+              "time": 316.2083333332101,
+              "score": 314280,
+              "kills": 404,
+              "health": 7,
+              "upgrade": "ram"
+            },
+            {
+              "wave": 16,
+              "time": 343.34999999985206,
+              "score": 348340,
+              "kills": 448,
+              "health": 7,
+              "upgrade": "storm"
+            }
+          ],
+          "counts": {
+            "whip": 514,
+            "boom": 85,
+            "wreck": 469,
+            "box": 327,
+            "trail": 2348,
+            "snap": 514,
+            "nut": 830,
+            "clear": 16,
+            "dash": 8,
+            "charge": 32,
+            "shield": 31,
+            "hit": 173,
+            "boss": 5,
+            "blast": 93,
+            "hurt": 29,
+            "repair": 22,
+            "boost": 34,
+            "nova": 342
+          },
+          "maps": [
+            0,
+            1,
+            2
+          ],
+          "wreckRoles": {
+            "0": 273,
+            "1": 103,
+            "2": 88,
+            "3": 5
+          },
+          "bossMaps": [
+            0,
+            1,
+            2
+          ],
+          "cpuMs": 305.58701400000064
+        },
+        {
+          "seed": 826680434,
+          "kind": "touchPlanner",
+          "timeBudget": 360,
+          "ticks": 43200,
+          "terminal": false,
+          "completedTime": 353.6916666665093,
+          "clock": 353.6916666665093,
+          "wave": 17,
+          "wrecks": 470,
+          "score": 374400,
+          "hp": 12,
+          "max": 13,
+          "loot": 2389,
+          "peak": 31,
+          "hurt": 26,
+          "whips": 508,
+          "repairs": 25,
+          "boosts": 49,
+          "first": {
+            "wreck": 0.16666666666666666,
+            "hurt": 50.35833333333112,
+            "upgrade": 19.966666666666175,
+            "whip": 0.08333333333333333,
+            "repair": 61.12499999999717
+          },
+          "first30": {
+            "clock": 29.79999999999895,
+            "wave": 3,
+            "wrecks": 21,
+            "score": 9430,
+            "hp": 7,
+            "max": 7,
+            "loot": 81,
+            "peak": 11,
+            "hurt": 0,
+            "whips": 20,
+            "repairs": 0,
+            "boosts": 0
+          },
+          "waveLog": [
+            {
+              "wave": 1,
+              "time": 19.966666666666175,
+              "score": 2820,
+              "kills": 8,
+              "health": 7,
+              "upgrade": "mass"
+            },
+            {
+              "wave": 2,
+              "time": 29.04166666666566,
+              "score": 9130,
+              "kills": 19,
+              "health": 7,
+              "upgrade": "mass"
+            },
+            {
+              "wave": 3,
+              "time": 41.06666666666498,
+              "score": 26600,
+              "kills": 34,
+              "health": 7,
+              "upgrade": "mass"
+            },
+            {
+              "wave": 4,
+              "time": 55.333333333330835,
+              "score": 38280,
+              "kills": 51,
+              "health": 6,
+              "upgrade": "twin"
+            },
+            {
+              "wave": 5,
+              "time": 72.90833333333742,
+              "score": 50740,
+              "kills": 71,
+              "health": 5,
+              "upgrade": "cable"
+            },
+            {
+              "wave": 6,
+              "time": 93.45833333335378,
+              "score": 67530,
+              "kills": 95,
+              "health": 4,
+              "upgrade": "ram"
+            },
+            {
+              "wave": 7,
+              "time": 116.4000000000387,
+              "score": 86600,
+              "kills": 121,
+              "health": 5,
+              "upgrade": "cable"
+            },
+            {
+              "wave": 8,
+              "time": 140.26666666670343,
+              "score": 104600,
+              "kills": 149,
+              "health": 3,
+              "upgrade": "ram"
+            },
+            {
+              "wave": 9,
+              "time": 164.8166666666811,
+              "score": 137790,
+              "kills": 180,
+              "health": 6,
+              "upgrade": "storm"
+            },
+            {
+              "wave": 10,
+              "time": 190.42499999999114,
+              "score": 156200,
+              "kills": 212,
+              "health": 5,
+              "upgrade": "armor"
+            },
+            {
+              "wave": 11,
+              "time": 215.91666666663463,
+              "score": 187940,
+              "kills": 246,
+              "health": 7,
+              "upgrade": "motor"
+            },
+            {
+              "wave": 12,
+              "time": 240.39166666661237,
+              "score": 217740,
+              "kills": 283,
+              "health": 8,
+              "upgrade": "motor"
+            },
+            {
+              "wave": 13,
+              "time": 264.29166666659063,
+              "score": 251480,
+              "kills": 321,
+              "health": 9,
+              "upgrade": "cable"
+            },
+            {
+              "wave": 14,
+              "time": 289.908333333234,
+              "score": 281810,
+              "kills": 361,
+              "health": 6,
+              "upgrade": "motor"
+            },
+            {
+              "wave": 15,
+              "time": 315.64999999987725,
+              "score": 319500,
+              "kills": 404,
+              "health": 7,
+              "upgrade": "armor"
+            },
+            {
+              "wave": 16,
+              "time": 342.79166666651923,
+              "score": 358140,
+              "kills": 448,
+              "health": 9,
+              "upgrade": "armor"
+            }
+          ],
+          "counts": {
+            "whip": 508,
+            "boom": 79,
+            "wreck": 470,
+            "box": 348,
+            "trail": 2488,
+            "snap": 508,
+            "nut": 837,
+            "shield": 25,
+            "clear": 16,
+            "dash": 4,
+            "hit": 152,
+            "boss": 5,
+            "blast": 93,
+            "boost": 49,
+            "hurt": 26,
+            "repair": 25,
+            "charge": 39,
+            "nova": 273
+          },
+          "maps": [
+            0,
+            1,
+            2
+          ],
+          "wreckRoles": {
+            "0": 272,
+            "1": 103,
+            "2": 90,
+            "3": 5
+          },
+          "bossMaps": [
+            0,
+            1,
+            2
+          ],
+          "cpuMs": 335.4552509999994
+        },
+        {
+          "seed": 826785163,
+          "kind": "touchPlanner",
+          "timeBudget": 360,
+          "ticks": 43200,
+          "terminal": false,
+          "completedTime": 353.5833333331761,
+          "clock": 353.5833333331761,
+          "wave": 17,
+          "wrecks": 471,
+          "score": 369340,
+          "hp": 11,
+          "max": 13,
+          "loot": 2400,
+          "peak": 28,
+          "hurt": 27,
+          "whips": 514,
+          "repairs": 25,
+          "boosts": 47,
+          "first": {
+            "wreck": 0.16666666666666666,
+            "hurt": 50.499999999997776,
+            "upgrade": 20.091666666666168,
+            "whip": 0.08333333333333333,
+            "repair": 57.0999999999974
+          },
+          "first30": {
+            "clock": 29.791666666665616,
+            "wave": 3,
+            "wrecks": 19,
+            "score": 9660,
+            "hp": 7,
+            "max": 7,
+            "loot": 82,
+            "peak": 11,
+            "hurt": 0,
+            "whips": 19,
+            "repairs": 0,
+            "boosts": 0
+          },
+          "waveLog": [
+            {
+              "wave": 1,
+              "time": 20.091666666666168,
+              "score": 2000,
+              "kills": 8,
+              "health": 7,
+              "upgrade": "mass"
+            },
+            {
+              "wave": 2,
+              "time": 29.149999999998986,
+              "score": 9660,
+              "kills": 19,
+              "health": 7,
+              "upgrade": "twin"
+            },
+            {
+              "wave": 3,
+              "time": 40.908333333331655,
+              "score": 27740,
+              "kills": 34,
+              "health": 7,
+              "upgrade": "motor"
+            },
+            {
+              "wave": 4,
+              "time": 55.158333333330845,
+              "score": 39110,
+              "kills": 51,
+              "health": 6,
+              "upgrade": "armor"
+            },
+            {
+              "wave": 5,
+              "time": 72.89166666667074,
+              "score": 50410,
+              "kills": 71,
+              "health": 6,
+              "upgrade": "mass"
+            },
+            {
+              "wave": 6,
+              "time": 93.78333333335404,
+              "score": 70380,
+              "kills": 95,
+              "health": 6,
+              "upgrade": "mass"
+            },
+            {
+              "wave": 7,
+              "time": 116.70833333337228,
+              "score": 89270,
+              "kills": 121,
+              "health": 5,
+              "upgrade": "cable"
+            },
+            {
+              "wave": 8,
+              "time": 140.66666666670307,
+              "score": 111860,
+              "kills": 149,
+              "health": 5,
+              "upgrade": "ram"
+            },
+            {
+              "wave": 9,
+              "time": 165.34166666668062,
+              "score": 140430,
+              "kills": 180,
+              "health": 6,
+              "upgrade": "cable"
+            },
+            {
+              "wave": 10,
+              "time": 190.23333333332465,
+              "score": 163480,
+              "kills": 212,
+              "health": 6,
+              "upgrade": "storm"
+            },
+            {
+              "wave": 11,
+              "time": 215.19166666663529,
+              "score": 185220,
+              "kills": 246,
+              "health": 3,
+              "upgrade": "cable"
+            },
+            {
+              "wave": 12,
+              "time": 240.02499999994603,
+              "score": 222990,
+              "kills": 283,
+              "health": 5,
+              "upgrade": "motor"
+            },
+            {
+              "wave": 13,
+              "time": 263.9333333332576,
+              "score": 250850,
+              "kills": 321,
+              "health": 7,
+              "upgrade": "storm"
+            },
+            {
+              "wave": 14,
+              "time": 288.2833333332355,
+              "score": 278880,
+              "kills": 361,
+              "health": 6,
+              "upgrade": "armor"
+            },
+            {
+              "wave": 15,
+              "time": 314.4333333332117,
+              "score": 318550,
+              "kills": 404,
+              "health": 10,
+              "upgrade": "armor"
+            },
+            {
+              "wave": 16,
+              "time": 341.6833333331869,
+              "score": 353630,
+              "kills": 448,
+              "health": 12,
+              "upgrade": "motor"
+            }
+          ],
+          "counts": {
+            "whip": 514,
+            "boom": 83,
+            "wreck": 471,
+            "box": 354,
+            "trail": 2417,
+            "snap": 514,
+            "nut": 844,
+            "clear": 16,
+            "charge": 38,
+            "hit": 150,
+            "shield": 28,
+            "boss": 5,
+            "dash": 4,
+            "blast": 94,
+            "boost": 47,
+            "hurt": 27,
+            "repair": 25,
+            "nova": 240
+          },
+          "maps": [
+            0,
+            1,
+            2
+          ],
+          "wreckRoles": {
+            "0": 271,
+            "1": 111,
+            "2": 84,
+            "3": 5
+          },
+          "bossMaps": [
+            0,
+            1,
+            2
+          ],
+          "cpuMs": 361.92669000000024
+        },
+        {
+          "seed": 826889892,
+          "kind": "touchPlanner",
+          "timeBudget": 360,
+          "ticks": 16927,
+          "terminal": true,
+          "completedTime": 139.20833333337106,
+          "clock": 139.20833333337106,
+          "wave": 8,
+          "wrecks": 148,
+          "score": 109310,
+          "hp": 0,
+          "max": 7,
+          "loot": 759,
+          "peak": 15,
+          "hurt": 12,
+          "whips": 150,
+          "repairs": 5,
+          "boosts": 8,
+          "first": {
+            "wreck": 0.16666666666666666,
+            "hurt": 50.91666666666442,
+            "upgrade": 20.091666666666168,
+            "whip": 0.08333333333333333,
+            "repair": 61.32499999999716
+          },
+          "first30": {
+            "clock": 29.77499999999895,
+            "wave": 3,
+            "wrecks": 20,
+            "score": 8840,
+            "hp": 7,
+            "max": 7,
+            "loot": 82,
+            "peak": 11,
+            "hurt": 0,
+            "whips": 18,
+            "repairs": 0,
+            "boosts": 0
+          },
+          "waveLog": [
+            {
+              "wave": 1,
+              "time": 20.091666666666168,
+              "score": 2100,
+              "kills": 8,
+              "health": 7,
+              "upgrade": "mass"
+            },
+            {
+              "wave": 2,
+              "time": 29.283333333332312,
+              "score": 8680,
+              "kills": 19,
+              "health": 7,
+              "upgrade": "twin"
+            },
+            {
+              "wave": 3,
+              "time": 41.116666666664976,
+              "score": 28580,
+              "kills": 34,
+              "health": 7,
+              "upgrade": "cable"
+            },
+            {
+              "wave": 4,
+              "time": 55.133333333330846,
+              "score": 41770,
+              "kills": 51,
+              "health": 6,
+              "upgrade": "mass"
+            },
+            {
+              "wave": 5,
+              "time": 72.70833333333727,
+              "score": 55900,
+              "kills": 71,
+              "health": 6,
+              "upgrade": "motor"
+            },
+            {
+              "wave": 6,
+              "time": 93.63333333335392,
+              "score": 77510,
+              "kills": 95,
+              "health": 7,
+              "upgrade": "cable"
+            },
+            {
+              "wave": 7,
+              "time": 116.55000000003882,
+              "score": 93800,
+              "kills": 121,
+              "health": 4,
+              "upgrade": "mass"
+            }
+          ],
+          "counts": {
+            "whip": 150,
+            "boom": 29,
+            "wreck": 148,
+            "box": 114,
+            "trail": 849,
+            "snap": 150,
+            "nut": 275,
+            "charge": 8,
+            "clear": 7,
+            "dash": 2,
+            "hit": 42,
+            "shield": 13,
+            "boss": 2,
+            "boost": 8,
+            "blast": 26,
+            "hurt": 12,
+            "repair": 5,
+            "finish": 1
+          },
+          "maps": [
+            0,
+            1,
+            2
+          ],
+          "wreckRoles": {
+            "0": 84,
+            "1": 36,
+            "2": 26,
+            "3": 2
+          },
+          "bossMaps": [
+            0,
+            1
+          ],
+          "cpuMs": 118.11242999999922
+        },
+        {
+          "seed": 826994621,
+          "kind": "touchPlanner",
+          "timeBudget": 360,
+          "ticks": 43200,
+          "terminal": false,
+          "completedTime": 353.3583333331763,
+          "clock": 353.3583333331763,
+          "wave": 17,
+          "wrecks": 469,
+          "score": 364240,
+          "hp": 8,
+          "max": 11,
+          "loot": 2318,
+          "peak": 34,
+          "hurt": 33,
+          "whips": 505,
+          "repairs": 18,
+          "boosts": 41,
+          "first": {
+            "wreck": 0.16666666666666666,
+            "hurt": 50.43333333333111,
+            "upgrade": 20.091666666666168,
+            "whip": 0.08333333333333333,
+            "repair": 57.39166666666405
+          },
+          "first30": {
+            "clock": 29.74166666666562,
+            "wave": 3,
+            "wrecks": 22,
+            "score": 11970,
+            "hp": 7,
+            "max": 7,
+            "loot": 83,
+            "peak": 11,
+            "hurt": 0,
+            "whips": 19,
+            "repairs": 0,
+            "boosts": 0
+          },
+          "waveLog": [
+            {
+              "wave": 1,
+              "time": 20.091666666666168,
+              "score": 3680,
+              "kills": 8,
+              "health": 7,
+              "upgrade": "mass"
+            },
+            {
+              "wave": 2,
+              "time": 29.149999999998986,
+              "score": 11110,
+              "kills": 19,
+              "health": 7,
+              "upgrade": "twin"
+            },
+            {
+              "wave": 3,
+              "time": 40.966666666664985,
+              "score": 29350,
+              "kills": 34,
+              "health": 7,
+              "upgrade": "mass"
+            },
+            {
+              "wave": 4,
+              "time": 56.02499999999746,
+              "score": 42460,
+              "kills": 51,
+              "health": 6,
+              "upgrade": "motor"
+            },
+            {
+              "wave": 5,
+              "time": 73.7583333333381,
+              "score": 54410,
+              "kills": 71,
+              "health": 5,
+              "upgrade": "storm"
+            },
+            {
+              "wave": 6,
+              "time": 94.29166666668777,
+              "score": 73030,
+              "kills": 95,
+              "health": 4,
+              "upgrade": "storm"
+            },
+            {
+              "wave": 7,
+              "time": 117.41666666670618,
+              "score": 89150,
+              "kills": 121,
+              "health": 2,
+              "upgrade": "repair"
+            },
+            {
+              "wave": 8,
+              "time": 141.4500000000357,
+              "score": 109140,
+              "kills": 149,
+              "health": 6,
+              "upgrade": "mass"
+            },
+            {
+              "wave": 9,
+              "time": 166.57500000001284,
+              "score": 138090,
+              "kills": 180,
+              "health": 5,
+              "upgrade": "cable"
+            },
+            {
+              "wave": 10,
+              "time": 191.5749999999901,
+              "score": 161730,
+              "kills": 212,
+              "health": 5,
+              "upgrade": "armor"
+            },
+            {
+              "wave": 11,
+              "time": 216.66666666663394,
+              "score": 189500,
+              "kills": 246,
+              "health": 8,
+              "upgrade": "cable"
+            },
+            {
+              "wave": 12,
+              "time": 241.22499999994494,
+              "score": 226440,
+              "kills": 283,
+              "health": 8,
+              "upgrade": "motor"
+            },
+            {
+              "wave": 13,
+              "time": 265.13333333325653,
+              "score": 250970,
+              "kills": 321,
+              "health": 7,
+              "upgrade": "cable"
+            },
+            {
+              "wave": 14,
+              "time": 289.4833333332344,
+              "score": 275470,
+              "kills": 361,
+              "health": 3,
+              "upgrade": "motor"
+            },
+            {
+              "wave": 15,
+              "time": 315.22499999987764,
+              "score": 317180,
+              "kills": 404,
+              "health": 2,
+              "upgrade": "repair"
+            },
+            {
+              "wave": 16,
+              "time": 342.37499999985295,
+              "score": 349170,
+              "kills": 448,
+              "health": 6,
+              "upgrade": "armor"
+            }
+          ],
+          "counts": {
+            "whip": 505,
+            "boom": 80,
+            "wreck": 469,
+            "box": 298,
+            "trail": 2329,
+            "snap": 504,
+            "nut": 805,
+            "shield": 25,
+            "clear": 16,
+            "hit": 150,
+            "boss": 5,
+            "blast": 94,
+            "dash": 6,
+            "boost": 41,
+            "charge": 26,
+            "hurt": 33,
+            "repair": 18,
+            "nova": 356
+          },
+          "maps": [
+            0,
+            1,
+            2
+          ],
+          "wreckRoles": {
+            "0": 268,
+            "1": 117,
+            "2": 79,
+            "3": 5
+          },
+          "bossMaps": [
+            0,
+            1,
+            2
+          ],
+          "cpuMs": 274.47164800000064
+        },
+        {
+          "seed": 827099350,
+          "kind": "touchPlanner",
+          "timeBudget": 360,
+          "ticks": 22205,
+          "terminal": true,
+          "completedTime": 182.1249999999987,
+          "clock": 182.1249999999987,
+          "wave": 10,
+          "wrecks": 205,
+          "score": 141420,
+          "hp": 0,
+          "max": 7,
+          "loot": 951,
+          "peak": 18,
+          "hurt": 19,
+          "whips": 204,
+          "repairs": 7,
+          "boosts": 12,
+          "first": {
+            "wreck": 0.16666666666666666,
+            "hurt": 39.016666666665095,
+            "upgrade": 19.98333333333284,
+            "whip": 0.08333333333333333,
+            "repair": 55.81666666666414
+          },
+          "first30": {
+            "clock": 29.783333333332283,
+            "wave": 3,
+            "wrecks": 20,
+            "score": 9270,
+            "hp": 7,
+            "max": 7,
+            "loot": 85,
+            "peak": 11,
+            "hurt": 0,
+            "whips": 19,
+            "repairs": 0,
+            "boosts": 0
+          },
+          "waveLog": [
+            {
+              "wave": 1,
+              "time": 19.98333333333284,
+              "score": 1840,
+              "kills": 8,
+              "health": 7,
+              "upgrade": "mass"
+            },
+            {
+              "wave": 2,
+              "time": 29.19166666666565,
+              "score": 9090,
+              "kills": 19,
+              "health": 7,
+              "upgrade": "mass"
+            },
+            {
+              "wave": 3,
+              "time": 41.03333333333165,
+              "score": 27630,
+              "kills": 34,
+              "health": 6,
+              "upgrade": "cable"
+            },
+            {
+              "wave": 4,
+              "time": 55.12499999999751,
+              "score": 40380,
+              "kills": 51,
+              "health": 6,
+              "upgrade": "mass"
+            },
+            {
+              "wave": 5,
+              "time": 72.70833333333727,
+              "score": 50700,
+              "kills": 71,
+              "health": 4,
+              "upgrade": "motor"
+            },
+            {
+              "wave": 6,
+              "time": 93.17500000002022,
+              "score": 67660,
+              "kills": 95,
+              "health": 3,
+              "upgrade": "twin"
+            },
+            {
+              "wave": 7,
+              "time": 116.17500000003852,
+              "score": 86690,
+              "kills": 121,
+              "health": 2,
+              "upgrade": "repair"
+            },
+            {
+              "wave": 8,
+              "time": 140.0333333333703,
+              "score": 105120,
+              "kills": 149,
+              "health": 4,
+              "upgrade": "motor"
+            },
+            {
+              "wave": 9,
+              "time": 164.55000000001468,
+              "score": 128060,
+              "kills": 180,
+              "health": 3,
+              "upgrade": "motor"
+            }
+          ],
+          "counts": {
+            "whip": 204,
+            "boom": 30,
+            "wreck": 205,
+            "box": 117,
+            "trail": 1000,
+            "snap": 204,
+            "nut": 327,
+            "shield": 3,
+            "clear": 9,
+            "hit": 48,
+            "boss": 3,
+            "boost": 12,
+            "blast": 39,
+            "hurt": 19,
+            "dash": 4,
+            "charge": 14,
+            "repair": 7,
+            "finish": 1
+          },
+          "maps": [
+            0,
+            1,
+            2
+          ],
+          "wreckRoles": {
+            "0": 127,
+            "1": 38,
+            "2": 37,
+            "3": 3
+          },
+          "bossMaps": [
+            0,
+            1,
+            2
+          ],
+          "cpuMs": 140.19637200000034
+        }
+      ]
+    }
+  }
+}

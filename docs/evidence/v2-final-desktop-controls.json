@@ -1,0 +1,432 @@
+{
+  "cfg": {
+    "w": 1366,
+    "h": 768,
+    "dpr": 1
+  },
+  "tag": "v2-final",
+  "browser": "158.0.8127.0",
+  "measurements": {
+    "tap": {
+      "initialTarget": {
+        "id": 1,
+        "x": 155,
+        "y": -46,
+        "vx": 0,
+        "vy": 0,
+        "r": 25,
+        "hp": 1
+      },
+      "after": {
+        "state": "run",
+        "mode": "solo",
+        "seed": 1959033367,
+        "clock": 0.275,
+        "rem": 90,
+        "age": 0.275,
+        "wave": 1,
+        "score": 100,
+        "hits": 1,
+        "kills": 1,
+        "loot": 0,
+        "total": 8,
+        "bouted": 1,
+        "win": [
+          0,
+          0
+        ],
+        "offers": [],
+        "save": {
+          "skin": 0,
+          "owned": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "nuts": 0,
+          "best": 0,
+          "wave": 0,
+          "daily": 0,
+          "date": 0,
+          "sound": true,
+          "cs": true,
+          "reduce": false
+        },
+        "viewport": [
+          1366,
+          768
+        ],
+        "Y": 0.84,
+        "cam": {
+          "x": -0.1147169201518413,
+          "y": 0.2386468719691047,
+          "s": 2.169491525423729
+        },
+        "car": {
+          "x": 0,
+          "y": 0,
+          "vx": 0,
+          "vy": 0,
+          "r": 29,
+          "hp": 7,
+          "max": 7,
+          "aim": -0.28712857986423823,
+          "a": -0.36,
+          "cooldown": 0.21333333333333263,
+          "reach": 187,
+          "charge": 1,
+          "boost": 0,
+          "swing": null,
+          "ball": {
+            "x": 161.2252943859677,
+            "y": -76.26973751536559,
+            "r": 28
+          }
+        },
+        "cars": [
+          {
+            "x": 0,
+            "y": 0,
+            "vx": 0,
+            "vy": 0,
+            "r": 29,
+            "hp": 7,
+            "aim": -0.28712857986423823,
+            "charge": 1,
+            "swing": null
+          }
+        ],
+        "foes": [
+          {
+            "id": 2,
+            "x": -208,
+            "y": 89,
+            "vx": 0,
+            "vy": 0,
+            "r": 25,
+            "hp": 1
+          }
+        ],
+        "stuff": 58
+      },
+      "wallMs": 310.8891249999997,
+      "hitIncrease": 1
+    },
+    "reversal": {
+      "right": {
+        "state": "run",
+        "mode": "solo",
+        "seed": 1959033367,
+        "clock": 0.7249999999999999,
+        "rem": 90,
+        "age": 0.7249999999999999,
+        "wave": 1,
+        "score": 100,
+        "hits": 1,
+        "kills": 1,
+        "loot": 0,
+        "total": 8,
+        "bouted": 1,
+        "win": [
+          0,
+          0
+        ],
+        "offers": [],
+        "save": {
+          "skin": 0,
+          "owned": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "nuts": 0,
+          "best": 0,
+          "wave": 0,
+          "daily": 0,
+          "date": 0,
+          "sound": true,
+          "cs": true,
+          "reduce": false
+        },
+        "viewport": [
+          1366,
+          768
+        ],
+        "Y": 0.84,
+        "cam": {
+          "x": 21.320044956480633,
+          "y": -2.6379431986062087,
+          "s": 2.169491525423729
+        },
+        "car": {
+          "x": 19.637179487186327,
+          "y": 0,
+          "vx": 237.99999999170146,
+          "vy": 0,
+          "r": 29,
+          "hp": 7,
+          "max": 7,
+          "aim": 0,
+          "a": -0.015171783663339513,
+          "cooldown": 0.40499999999999975,
+          "reach": 187,
+          "charge": 1,
+          "boost": 0,
+          "swing": {
+            "a": 0,
+            "t": 0.08333333333333333
+          },
+          "ball": {
+            "x": 102.35228341767446,
+            "y": -52.344299942503625,
+            "r": 28
+          }
+        },
+        "cars": [
+          {
+            "x": 19.637179487186327,
+            "y": 0,
+            "vx": 237.99999999170146,
+            "vy": 0,
+            "r": 29,
+            "hp": 7,
+            "aim": 0,
+            "charge": 1,
+            "swing": {
+              "a": 0,
+              "t": 0.08333333333333333
+            }
+          }
+        ],
+        "foes": [
+          {
+            "id": 2,
+            "x": -208,
+            "y": 89,
+            "vx": 0,
+            "vy": 0,
+            "r": 25,
+            "hp": 1
+          }
+        ],
+        "stuff": 58
+      },
+      "left": {
+        "state": "run",
+        "mode": "solo",
+        "seed": 1959033367,
+        "clock": 0.8083333333333329,
+        "rem": 90,
+        "age": 0.8083333333333329,
+        "wave": 1,
+        "score": 100,
+        "hits": 1,
+        "kills": 1,
+        "loot": 0,
+        "total": 8,
+        "bouted": 1,
+        "win": [
+          0,
+          0
+        ],
+        "offers": [],
+        "save": {
+          "skin": 0,
+          "owned": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "nuts": 0,
+          "best": 0,
+          "wave": 0,
+          "daily": 0,
+          "date": 0,
+          "sound": true,
+          "cs": true,
+          "reduce": false
+        },
+        "viewport": [
+          1366,
+          768
+        ],
+        "Y": 0.84,
+        "cam": {
+          "x": -1.1997846094378648,
+          "y": -1.0073126020880645,
+          "s": 2.169491525423729
+        },
+        "car": {
+          "x": 0.1961538461401695,
+          "y": 0,
+          "vx": -237.99999998340292,
+          "vy": 0,
+          "r": 29,
+          "hp": 7,
+          "max": 7,
+          "aim": 3.141592653589793,
+          "a": -3.009833261703477,
+          "cooldown": 0.32166666666666616,
+          "reach": 187,
+          "charge": 1,
+          "boost": 0,
+          "swing": {
+            "a": 0,
+            "t": 0.16666666666666666
+          },
+          "ball": {
+            "x": 187.19615384614016,
+            "y": 0,
+            "r": 28
+          }
+        },
+        "cars": [
+          {
+            "x": 0.1961538461401695,
+            "y": 0,
+            "vx": -237.99999998340292,
+            "vy": 0,
+            "r": 29,
+            "hp": 7,
+            "aim": 3.141592653589793,
+            "charge": 1,
+            "swing": {
+              "a": 0,
+              "t": 0.16666666666666666
+            }
+          }
+        ],
+        "foes": [
+          {
+            "id": 2,
+            "x": -206.79890047139074,
+            "y": 88.33060214157076,
+            "vx": 32.37047512114173,
+            "vy": -19.810188213671978,
+            "r": 25,
+            "hp": 1
+          }
+        ],
+        "stuff": 58
+      }
+    }
+  },
+  "pause": true,
+  "storage": {
+    "before": {
+      "skin": 0,
+      "owned": [
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "nuts": 0,
+      "best": 100,
+      "wave": 1,
+      "daily": 0,
+      "date": 0,
+      "sound": true,
+      "cs": true,
+      "reduce": false
+    },
+    "after": {
+      "skin": 0,
+      "owned": [
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "nuts": 0,
+      "best": 100,
+      "wave": 1,
+      "daily": 0,
+      "date": 0,
+      "sound": true,
+      "cs": true,
+      "reduce": false
+    }
+  },
+  "daily": {
+    "seed": 1297924680,
+    "seedRepeated": 1297924680,
+    "startTime": 90
+  },
+  "duel": {
+    "before": [
+      {
+        "x": -173,
+        "y": 0,
+        "vx": 0,
+        "vy": 0,
+        "r": 29,
+        "hp": 4,
+        "aim": 0,
+        "charge": 1,
+        "swing": null
+      },
+      {
+        "x": 173,
+        "y": 0,
+        "vx": 0,
+        "vy": 0,
+        "r": 29,
+        "hp": 4,
+        "aim": 3.141592653589793,
+        "charge": 1,
+        "swing": null
+      }
+    ],
+    "after": [
+      {
+        "x": -109.53347632948731,
+        "y": 0,
+        "vx": 0,
+        "vy": 0,
+        "r": 29,
+        "hp": 4,
+        "aim": 0,
+        "charge": 1,
+        "swing": null
+      },
+      {
+        "x": 111.51680966282065,
+        "y": 0,
+        "vx": 0,
+        "vy": 0,
+        "r": 29,
+        "hp": 4,
+        "aim": 3.141592653589793,
+        "charge": 1,
+        "swing": null
+      }
+    ],
+    "clock": 0.37500000000000033
+  },
+  "errors": [],
+  "external": []
+}

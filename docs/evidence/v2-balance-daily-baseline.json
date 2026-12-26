@@ -1,0 +1,3217 @@
+{
+  "protocol": "scrapwhip-independent-v2.1",
+  "root": "src/core.js",
+  "sha256": "54b606023a3e1fc1f255096ee176ab88b952666b5a89f59298c3847767af3cc0",
+  "mode": "daily",
+  "seeds": 8,
+  "horizon": 90,
+  "tickRate": 120,
+  "note": "CPU simulation only; policies do not represent measured human skill. Kills from props count as wrecks. First30 is the first 30 simulated tick-seconds or terminal if earlier. Survival means no terminal at budget, not completion.",
+  "elapsedMs": 6615.334997,
+  "results": {
+    "randomTap": {
+      "summary": {
+        "count": 8,
+        "survive": 0,
+        "wave1Clear": 1,
+        "wave3Reached": 1,
+        "medianWave": 6,
+        "minWave": 3,
+        "maxWave": 7,
+        "mean": {
+          "clock": 51.40416666666522,
+          "wave": 5.25,
+          "wrecks": 70.75,
+          "score": 33515,
+          "hp": 0,
+          "loot": 283.25,
+          "peak": 8.125,
+          "hurt": 15.5,
+          "whips": 106.375,
+          "repairs": 4.25,
+          "boosts": 0
+        },
+        "firstWreckRate": 1,
+        "firstWreckWithin10": 1,
+        "firstWreckMedian": 0.10833333333333332,
+        "firstUpgradeRate": 0,
+        "firstUpgradeMedian": null,
+        "arenaCounts": {
+          "1": 8
+        },
+        "bossMapUnion": [
+          2,
+          1,
+          0
+        ],
+        "wreckRoles": {
+          "0": 358,
+          "1": 124,
+          "2": 76,
+          "3": 8
+        },
+        "first30": {
+          "clock": 29.182291666665648,
+          "wave": 3.5,
+          "wrecks": 37.375,
+          "score": 17007.5,
+          "hp": 5.125,
+          "loot": 147.625,
+          "peak": 7.875,
+          "hurt": 8.25,
+          "whips": 60,
+          "repairs": 2.625,
+          "boosts": 0
+        }
+      },
+      "runs": [
+        {
+          "seed": 826366247,
+          "kind": "randomTap",
+          "timeBudget": 90,
+          "ticks": 6090,
+          "terminal": true,
+          "completedTime": 49.31666666666451,
+          "clock": 49.31666666666451,
+          "wave": 5,
+          "wrecks": 66,
+          "score": 35130,
+          "hp": 0,
+          "max": 9,
+          "loot": 280,
+          "peak": 9,
+          "hurt": 15,
+          "whips": 102,
+          "repairs": 4,
+          "boosts": 0,
+          "first": {
+            "wreck": 0.10833333333333332,
+            "hurt": 5.325000000000054,
+            "upgrade": null,
+            "whip": 0.008333333333333333,
+            "repair": 14.091666666666507
+          },
+          "first30": {
+            "clock": 29.21666666666565,
+            "wave": 3,
+            "wrecks": 34,
+            "score": 16500,
+            "hp": 4,
+            "max": 9,
+            "loot": 133,
+            "peak": 9,
+            "hurt": 8,
+            "whips": 60,
+            "repairs": 2,
+            "boosts": 0
+          },
+          "waveLog": [],
+          "counts": {
+            "whip": 102,
+            "wreck": 66,
+            "snap": 101,
+            "box": 29,
+            "boom": 5,
+            "nut": 92,
+            "hurt": 15,
+            "blast": 16,
+            "dash": 5,
+            "repair": 4,
+            "shield": 1,
+            "boss": 1,
+            "hit": 15,
+            "charge": 3,
+            "finish": 1
+          },
+          "maps": [
+            2
+          ],
+          "wreckRoles": {
+            "0": 33,
+            "1": 21,
+            "2": 11,
+            "3": 1
+          },
+          "bossMaps": [
+            2
+          ],
+          "cpuMs": 244.40057700000003
+        },
+        {
+          "seed": 826470976,
+          "kind": "randomTap",
+          "timeBudget": 90,
+          "ticks": 7038,
+          "terminal": true,
+          "completedTime": 56.97499999999741,
+          "clock": 56.97499999999741,
+          "wave": 6,
+          "wrecks": 85,
+          "score": 45240,
+          "hp": 0,
+          "max": 9,
+          "loot": 340,
+          "peak": 8,
+          "hurt": 14,
+          "whips": 118,
+          "repairs": 3,
+          "boosts": 0,
+          "first": {
+            "wreck": 0.11666666666666665,
+            "hurt": 8.21666666666684,
+            "upgrade": null,
+            "whip": 0.008333333333333333,
+            "repair": 16.266666666666385
+          },
+          "first30": {
+            "clock": 29.149999999998986,
+            "wave": 4,
+            "wrecks": 43,
+            "score": 24640,
+            "hp": 8,
+            "max": 9,
+            "loot": 170,
+            "peak": 8,
+            "hurt": 5,
+            "whips": 60,
+            "repairs": 2,
+            "boosts": 0
+          },
+          "waveLog": [],
+          "counts": {
+            "whip": 118,
+            "wreck": 85,
+            "box": 39,
+            "snap": 116,
+            "boom": 7,
+            "nut": 115,
+            "charge": 4,
+            "dash": 10,
+            "hurt": 14,
+            "hit": 76,
+            "blast": 13,
+            "shield": 2,
+            "repair": 3,
+            "boss": 2,
+            "finish": 1
+          },
+          "maps": [
+            2
+          ],
+          "wreckRoles": {
+            "0": 51,
+            "1": 19,
+            "2": 14,
+            "3": 1
+          },
+          "bossMaps": [
+            2
+          ],
+          "cpuMs": 183.62489900000003
+        },
+        {
+          "seed": 826575705,
+          "kind": "randomTap",
+          "timeBudget": 90,
+          "ticks": 5798,
+          "terminal": true,
+          "completedTime": 47.091666666664636,
+          "clock": 47.091666666664636,
+          "wave": 5,
+          "wrecks": 59,
+          "score": 24910,
+          "hp": 0,
+          "max": 9,
+          "loot": 228,
+          "peak": 9,
+          "hurt": 14,
+          "whips": 97,
+          "repairs": 3,
+          "boosts": 0,
+          "first": {
+            "wreck": 0.09999999999999999,
+            "hurt": 4.308333333333337,
+            "upgrade": null,
+            "whip": 0.008333333333333333,
+            "repair": 14.758333333333136
+          },
+          "first30": {
+            "clock": 29.299999999998978,
+            "wave": 4,
+            "wrecks": 34,
+            "score": 15810,
+            "hp": 7,
+            "max": 9,
+            "loot": 152,
+            "peak": 9,
+            "hurt": 7,
+            "whips": 60,
+            "repairs": 3,
+            "boosts": 0
+          },
+          "waveLog": [],
+          "counts": {
+            "whip": 97,
+            "wreck": 59,
+            "snap": 97,
+            "box": 20,
+            "boom": 6,
+            "nut": 75,
+            "hurt": 14,
+            "dash": 7,
+            "hit": 31,
+            "charge": 4,
+            "shield": 1,
+            "repair": 3,
+            "boss": 1,
+            "blast": 8,
+            "finish": 1
+          },
+          "maps": [
+            1
+          ],
+          "wreckRoles": {
+            "0": 40,
+            "1": 14,
+            "2": 4,
+            "3": 1
+          },
+          "bossMaps": [
+            1
+          ],
+          "cpuMs": 120.04734899999994
+        },
+        {
+          "seed": 826680434,
+          "kind": "randomTap",
+          "timeBudget": 90,
+          "ticks": 3669,
+          "terminal": true,
+          "completedTime": 29.758333333332285,
+          "clock": 29.758333333332285,
+          "wave": 3,
+          "wrecks": 33,
+          "score": 11020,
+          "hp": 0,
+          "max": 9,
+          "loot": 146,
+          "peak": 5,
+          "hurt": 13,
+          "whips": 62,
+          "repairs": 2,
+          "boosts": 0,
+          "first": {
+            "wreck": 0.09999999999999999,
+            "hurt": 2.424999999999994,
+            "upgrade": null,
+            "whip": 0.008333333333333333,
+            "repair": 9.87500000000008
+          },
+          "first30": {
+            "clock": 29.183333333332317,
+            "wave": 3,
+            "wrecks": 33,
+            "score": 11020,
+            "hp": 1,
+            "max": 9,
+            "loot": 146,
+            "peak": 5,
+            "hurt": 12,
+            "whips": 60,
+            "repairs": 2,
+            "boosts": 0
+          },
+          "waveLog": [],
+          "counts": {
+            "whip": 62,
+            "wreck": 33,
+            "snap": 61,
+            "box": 25,
+            "boom": 6,
+            "hurt": 13,
+            "nut": 58,
+            "dash": 5,
+            "hit": 22,
+            "repair": 2,
+            "shield": 1,
+            "boss": 1,
+            "blast": 9,
+            "charge": 1,
+            "finish": 1
+          },
+          "maps": [
+            1
+          ],
+          "wreckRoles": {
+            "0": 20,
+            "1": 10,
+            "2": 3
+          },
+          "bossMaps": [
+            1
+          ],
+          "cpuMs": 38.61747300000002
+        },
+        {
+          "seed": 826785163,
+          "kind": "randomTap",
+          "timeBudget": 90,
+          "ticks": 6793,
+          "terminal": true,
+          "completedTime": 55.25833333333084,
+          "clock": 55.25833333333084,
+          "wave": 6,
+          "wrecks": 73,
+          "score": 34600,
+          "hp": 0,
+          "max": 9,
+          "loot": 291,
+          "peak": 9,
+          "hurt": 17,
+          "whips": 114,
+          "repairs": 5,
+          "boosts": 0,
+          "first": {
+            "wreck": 0.11666666666666665,
+            "hurt": 2.391666666666661,
+            "upgrade": null,
+            "whip": 0.008333333333333333,
+            "repair": 12.391666666666604
+          },
+          "first30": {
+            "clock": 29.349999999998975,
+            "wave": 3,
+            "wrecks": 33,
+            "score": 14810,
+            "hp": 3,
+            "max": 9,
+            "loot": 115,
+            "peak": 9,
+            "hurt": 9,
+            "whips": 60,
+            "repairs": 2,
+            "boosts": 0
+          },
+          "waveLog": [],
+          "counts": {
+            "whip": 114,
+            "wreck": 73,
+            "nova": 49,
+            "snap": 112,
+            "box": 26,
+            "boom": 8,
+            "hurt": 17,
+            "nut": 96,
+            "shield": 1,
+            "repair": 5,
+            "charge": 3,
+            "hit": 56,
+            "dash": 11,
+            "boss": 1,
+            "blast": 15,
+            "finish": 1
+          },
+          "maps": [
+            1
+          ],
+          "wreckRoles": {
+            "0": 49,
+            "1": 15,
+            "2": 8,
+            "3": 1
+          },
+          "bossMaps": [
+            1
+          ],
+          "cpuMs": 84.87545799999998
+        },
+        {
+          "seed": 826889892,
+          "kind": "randomTap",
+          "timeBudget": 90,
+          "ticks": 7292,
+          "terminal": true,
+          "completedTime": 58.81666666666397,
+          "clock": 58.81666666666397,
+          "wave": 6,
+          "wrecks": 91,
+          "score": 42900,
+          "hp": 0,
+          "max": 9,
+          "loot": 354,
+          "peak": 8,
+          "hurt": 18,
+          "whips": 122,
+          "repairs": 6,
+          "boosts": 0,
+          "first": {
+            "wreck": 0.10833333333333332,
+            "hurt": 8.283333333333504,
+            "upgrade": null,
+            "whip": 0.008333333333333333,
+            "repair": 20.199999999999495
+          },
+          "first30": {
+            "clock": 29.04166666666566,
+            "wave": 4,
+            "wrecks": 44,
+            "score": 21660,
+            "hp": 8,
+            "max": 9,
+            "loot": 184,
+            "peak": 8,
+            "hurt": 7,
+            "whips": 60,
+            "repairs": 3,
+            "boosts": 0
+          },
+          "waveLog": [],
+          "counts": {
+            "whip": 122,
+            "wreck": 91,
+            "snap": 120,
+            "box": 25,
+            "boom": 9,
+            "nut": 117,
+            "hurt": 18,
+            "boss": 2,
+            "hit": 36,
+            "blast": 14,
+            "dash": 3,
+            "repair": 6,
+            "charge": 1,
+            "shield": 1,
+            "finish": 1
+          },
+          "maps": [
+            1
+          ],
+          "wreckRoles": {
+            "0": 56,
+            "1": 16,
+            "2": 18,
+            "3": 1
+          },
+          "bossMaps": [
+            1
+          ],
+          "cpuMs": 104.32049100000006
+        },
+        {
+          "seed": 826994621,
+          "kind": "randomTap",
+          "timeBudget": 90,
+          "ticks": 8886,
+          "terminal": true,
+          "completedTime": 71.80833333333655,
+          "clock": 71.80833333333655,
+          "wave": 7,
+          "wrecks": 109,
+          "score": 56760,
+          "hp": 0,
+          "max": 9,
+          "loot": 434,
+          "peak": 11,
+          "hurt": 16,
+          "whips": 149,
+          "repairs": 6,
+          "boosts": 0,
+          "first": {
+            "wreck": 0.11666666666666665,
+            "hurt": 8.30000000000017,
+            "upgrade": null,
+            "whip": 0.008333333333333333,
+            "repair": 8.608333333333485
+          },
+          "first30": {
+            "clock": 29.091666666665656,
+            "wave": 4,
+            "wrecks": 45,
+            "score": 21610,
+            "hp": 8,
+            "max": 9,
+            "loot": 158,
+            "peak": 11,
+            "hurt": 5,
+            "whips": 60,
+            "repairs": 3,
+            "boosts": 0
+          },
+          "waveLog": [],
+          "counts": {
+            "whip": 149,
+            "wreck": 109,
+            "snap": 144,
+            "box": 32,
+            "boom": 9,
+            "nut": 142,
+            "hit": 100,
+            "dash": 9,
+            "hurt": 16,
+            "repair": 6,
+            "shield": 1,
+            "boss": 2,
+            "blast": 12,
+            "charge": 4,
+            "finish": 1
+          },
+          "maps": [
+            0
+          ],
+          "wreckRoles": {
+            "0": 73,
+            "1": 20,
+            "2": 14,
+            "3": 2
+          },
+          "bossMaps": [
+            0
+          ],
+          "cpuMs": 182.4364220000001
+        },
+        {
+          "seed": 827099350,
+          "kind": "randomTap",
+          "timeBudget": 90,
+          "ticks": 5220,
+          "terminal": true,
+          "completedTime": 42.20833333333158,
+          "clock": 42.20833333333158,
+          "wave": 4,
+          "wrecks": 50,
+          "score": 17560,
+          "hp": 0,
+          "max": 9,
+          "loot": 193,
+          "peak": 6,
+          "hurt": 17,
+          "whips": 87,
+          "repairs": 5,
+          "boosts": 0,
+          "first": {
+            "wreck": 0.09999999999999999,
+            "hurt": 3.59999999999999,
+            "upgrade": null,
+            "whip": 0.008333333333333333,
+            "repair": 13.466666666666542
+          },
+          "first30": {
+            "clock": 29.124999999998987,
+            "wave": 3,
+            "wrecks": 33,
+            "score": 10010,
+            "hp": 2,
+            "max": 9,
+            "loot": 123,
+            "peak": 4,
+            "hurt": 13,
+            "whips": 60,
+            "repairs": 4,
+            "boosts": 0
+          },
+          "waveLog": [],
+          "counts": {
+            "whip": 87,
+            "wreck": 50,
+            "snap": 86,
+            "box": 20,
+            "boom": 5,
+            "hurt": 17,
+            "nut": 66,
+            "shield": 2,
+            "hit": 21,
+            "dash": 5,
+            "charge": 2,
+            "repair": 5,
+            "boss": 1,
+            "blast": 5,
+            "finish": 1
+          },
+          "maps": [
+            0
+          ],
+          "wreckRoles": {
+            "0": 36,
+            "1": 9,
+            "2": 4,
+            "3": 1
+          },
+          "bossMaps": [
+            0
+          ],
+          "cpuMs": 70.50535799999989
+        }
+      ]
+    },
+    "randomDrive": {
+      "summary": {
+        "count": 8,
+        "survive": 0,
+        "wave1Clear": 1,
+        "wave3Reached": 1,
+        "medianWave": 6,
+        "minWave": 5,
+        "maxWave": 7,
+        "mean": {
+          "clock": 85.78958333334768,
+          "wave": 6.25,
+          "wrecks": 90.125,
+          "score": 49108.75,
+          "hp": 1.625,
+          "loot": 569.875,
+          "peak": 11.375,
+          "hurt": 14.25,
+          "whips": 222.5,
+          "repairs": 5.625,
+          "boosts": 18.125
+        },
+        "firstWreckRate": 1,
+        "firstWreckWithin10": 1,
+        "firstWreckMedian": 0.2583333333333333,
+        "firstUpgradeRate": 0,
+        "firstUpgradeMedian": null,
+        "arenaCounts": {
+          "1": 8
+        },
+        "bossMapUnion": [
+          2,
+          1,
+          0
+        ],
+        "wreckRoles": {
+          "0": 437,
+          "1": 177,
+          "2": 96,
+          "3": 11
+        },
+        "first30": {
+          "clock": 29.99999999999894,
+          "wave": 2.875,
+          "wrecks": 28.125,
+          "score": 13517.5,
+          "hp": 7.625,
+          "loot": 174.75,
+          "peak": 9.125,
+          "hurt": 2.875,
+          "whips": 78.375,
+          "repairs": 1.125,
+          "boosts": 7
+        }
+      },
+      "runs": [
+        {
+          "seed": 826366247,
+          "kind": "randomDrive",
+          "timeBudget": 90,
+          "ticks": 8553,
+          "terminal": true,
+          "completedTime": 71.27500000000279,
+          "clock": 71.27500000000279,
+          "wave": 6,
+          "wrecks": 81,
+          "score": 43310,
+          "hp": 0,
+          "max": 9,
+          "loot": 483,
+          "peak": 11,
+          "hurt": 14,
+          "whips": 184,
+          "repairs": 4,
+          "boosts": 15,
+          "first": {
+            "wreck": 0.37500000000000033,
+            "hurt": 13.433333333333211,
+            "upgrade": null,
+            "whip": 0.008333333333333333,
+            "repair": 19.616666666666195
+          },
+          "first30": {
+            "clock": 29.999999999998938,
+            "wave": 3,
+            "wrecks": 30,
+            "score": 16270,
+            "hp": 9,
+            "max": 9,
+            "loot": 195,
+            "peak": 11,
+            "hurt": 2,
+            "whips": 78,
+            "repairs": 1,
+            "boosts": 7
+          },
+          "waveLog": [],
+          "counts": {
+            "boost": 15,
+            "whip": 184,
+            "trail": 1576,
+            "box": 90,
+            "snap": 183,
+            "boom": 26,
+            "wreck": 81,
+            "nut": 186,
+            "blast": 16,
+            "shield": 1,
+            "dash": 19,
+            "hurt": 14,
+            "repair": 4,
+            "hit": 23,
+            "boss": 1,
+            "charge": 5,
+            "finish": 1
+          },
+          "maps": [
+            2
+          ],
+          "wreckRoles": {
+            "0": 48,
+            "1": 22,
+            "2": 10,
+            "3": 1
+          },
+          "bossMaps": [
+            2
+          ],
+          "cpuMs": 230.22887200000014
+        },
+        {
+          "seed": 826470976,
+          "kind": "randomDrive",
+          "timeBudget": 90,
+          "ticks": 10800,
+          "terminal": true,
+          "completedTime": 89.99166666668435,
+          "clock": 89.99166666668435,
+          "wave": 7,
+          "wrecks": 113,
+          "score": 67390,
+          "hp": 5,
+          "max": 9,
+          "loot": 627,
+          "peak": 13,
+          "hurt": 12,
+          "whips": 233,
+          "repairs": 7,
+          "boosts": 19,
+          "first": {
+            "wreck": 0.09166666666666666,
+            "hurt": 12.05833333333329,
+            "upgrade": null,
+            "whip": 0.008333333333333333,
+            "repair": 15.491666666666427
+          },
+          "first30": {
+            "clock": 29.999999999998938,
+            "wave": 3,
+            "wrecks": 33,
+            "score": 17030,
+            "hp": 6,
+            "max": 9,
+            "loot": 179,
+            "peak": 11,
+            "hurt": 4,
+            "whips": 79,
+            "repairs": 1,
+            "boosts": 7
+          },
+          "waveLog": [],
+          "counts": {
+            "boost": 19,
+            "whip": 233,
+            "trail": 1922,
+            "wreck": 113,
+            "box": 109,
+            "snap": 230,
+            "nut": 231,
+            "boom": 33,
+            "blast": 34,
+            "charge": 14,
+            "shield": 4,
+            "hit": 121,
+            "dash": 22,
+            "hurt": 12,
+            "repair": 7,
+            "boss": 2,
+            "finish": 1
+          },
+          "maps": [
+            2
+          ],
+          "wreckRoles": {
+            "0": 66,
+            "1": 31,
+            "2": 14,
+            "3": 2
+          },
+          "bossMaps": [
+            2
+          ],
+          "cpuMs": 209.9681539999999
+        },
+        {
+          "seed": 826575705,
+          "kind": "randomDrive",
+          "timeBudget": 90,
+          "ticks": 9712,
+          "terminal": true,
+          "completedTime": 80.93333333334381,
+          "clock": 80.93333333334381,
+          "wave": 6,
+          "wrecks": 78,
+          "score": 39010,
+          "hp": 0,
+          "max": 9,
+          "loot": 506,
+          "peak": 9,
+          "hurt": 15,
+          "whips": 212,
+          "repairs": 4,
+          "boosts": 17,
+          "first": {
+            "wreck": 0.2583333333333333,
+            "hurt": 8.933333333333467,
+            "upgrade": null,
+            "whip": 0.008333333333333333,
+            "repair": 18.09166666666628
+          },
+          "first30": {
+            "clock": 29.999999999998938,
+            "wave": 3,
+            "wrecks": 26,
+            "score": 11370,
+            "hp": 9,
+            "max": 9,
+            "loot": 151,
+            "peak": 8,
+            "hurt": 2,
+            "whips": 79,
+            "repairs": 1,
+            "boosts": 7
+          },
+          "waveLog": [],
+          "counts": {
+            "boost": 17,
+            "whip": 212,
+            "trail": 1767,
+            "snap": 212,
+            "box": 115,
+            "boom": 28,
+            "wreck": 78,
+            "nut": 202,
+            "charge": 11,
+            "hurt": 15,
+            "dash": 17,
+            "hit": 55,
+            "repair": 4,
+            "boss": 1,
+            "blast": 10,
+            "finish": 1
+          },
+          "maps": [
+            1
+          ],
+          "wreckRoles": {
+            "0": 53,
+            "1": 16,
+            "2": 8,
+            "3": 1
+          },
+          "bossMaps": [
+            1
+          ],
+          "cpuMs": 215.83127799999988
+        },
+        {
+          "seed": 826680434,
+          "kind": "randomDrive",
+          "timeBudget": 90,
+          "ticks": 10355,
+          "terminal": true,
+          "completedTime": 86.29166666668141,
+          "clock": 86.29166666668141,
+          "wave": 5,
+          "wrecks": 70,
+          "score": 35090,
+          "hp": 0,
+          "max": 9,
+          "loot": 494,
+          "peak": 9,
+          "hurt": 14,
+          "whips": 223,
+          "repairs": 4,
+          "boosts": 18,
+          "first": {
+            "wreck": 2.149999999999995,
+            "hurt": 17.32499999999966,
+            "upgrade": null,
+            "whip": 0.008333333333333333,
+            "repair": 22.89166666666601
+          },
+          "first30": {
+            "clock": 29.999999999998938,
+            "wave": 3,
+            "wrecks": 33,
+            "score": 15570,
+            "hp": 8,
+            "max": 9,
+            "loot": 181,
+            "peak": 9,
+            "hurt": 2,
+            "whips": 78,
+            "repairs": 1,
+            "boosts": 7
+          },
+          "waveLog": [],
+          "counts": {
+            "boost": 18,
+            "whip": 223,
+            "trail": 1927,
+            "box": 109,
+            "snap": 221,
+            "nut": 200,
+            "boom": 31,
+            "wreck": 70,
+            "charge": 6,
+            "dash": 18,
+            "hit": 54,
+            "hurt": 14,
+            "repair": 4,
+            "boss": 1,
+            "blast": 22,
+            "finish": 1
+          },
+          "maps": [
+            1
+          ],
+          "wreckRoles": {
+            "0": 42,
+            "1": 16,
+            "2": 11,
+            "3": 1
+          },
+          "bossMaps": [
+            1
+          ],
+          "cpuMs": 182.8056419999998
+        },
+        {
+          "seed": 826785163,
+          "kind": "randomDrive",
+          "timeBudget": 90,
+          "ticks": 10800,
+          "terminal": true,
+          "completedTime": 89.99166666668435,
+          "clock": 89.99166666668435,
+          "wave": 6,
+          "wrecks": 89,
+          "score": 40950,
+          "hp": 1,
+          "max": 9,
+          "loot": 542,
+          "peak": 8,
+          "hurt": 16,
+          "whips": 232,
+          "repairs": 7,
+          "boosts": 19,
+          "first": {
+            "wreck": 0.09166666666666666,
+            "hurt": 12.716666666666585,
+            "upgrade": null,
+            "whip": 0.008333333333333333,
+            "repair": 21.008333333332782
+          },
+          "first30": {
+            "clock": 29.999999999998938,
+            "wave": 2,
+            "wrecks": 17,
+            "score": 7570,
+            "hp": 8,
+            "max": 9,
+            "loot": 141,
+            "peak": 8,
+            "hurt": 2,
+            "whips": 78,
+            "repairs": 1,
+            "boosts": 7
+          },
+          "waveLog": [],
+          "counts": {
+            "boost": 19,
+            "whip": 232,
+            "trail": 1940,
+            "wreck": 89,
+            "nova": 49,
+            "snap": 231,
+            "nut": 214,
+            "box": 109,
+            "shield": 2,
+            "boom": 31,
+            "hit": 72,
+            "dash": 27,
+            "hurt": 16,
+            "repair": 7,
+            "boss": 2,
+            "blast": 19,
+            "charge": 4,
+            "finish": 1
+          },
+          "maps": [
+            1
+          ],
+          "wreckRoles": {
+            "0": 56,
+            "1": 20,
+            "2": 12,
+            "3": 1
+          },
+          "bossMaps": [
+            1
+          ],
+          "cpuMs": 195.36546399999997
+        },
+        {
+          "seed": 826889892,
+          "kind": "randomDrive",
+          "timeBudget": 90,
+          "ticks": 10542,
+          "terminal": true,
+          "completedTime": 87.85000000001598,
+          "clock": 87.85000000001598,
+          "wave": 7,
+          "wrecks": 100,
+          "score": 54570,
+          "hp": 0,
+          "max": 9,
+          "loot": 627,
+          "peak": 10,
+          "hurt": 17,
+          "whips": 228,
+          "repairs": 6,
+          "boosts": 19,
+          "first": {
+            "wreck": 0.08333333333333333,
+            "hurt": 12.216666666666613,
+            "upgrade": null,
+            "whip": 0.008333333333333333,
+            "repair": 17.933333333332957
+          },
+          "first30": {
+            "clock": 29.999999999998938,
+            "wave": 3,
+            "wrecks": 24,
+            "score": 12260,
+            "hp": 7,
+            "max": 9,
+            "loot": 176,
+            "peak": 9,
+            "hurt": 4,
+            "whips": 78,
+            "repairs": 1,
+            "boosts": 7
+          },
+          "waveLog": [],
+          "counts": {
+            "boost": 19,
+            "whip": 228,
+            "trail": 1995,
+            "wreck": 100,
+            "snap": 224,
+            "nut": 236,
+            "box": 110,
+            "boom": 42,
+            "shield": 4,
+            "dash": 20,
+            "hurt": 17,
+            "repair": 6,
+            "charge": 6,
+            "boss": 2,
+            "hit": 34,
+            "blast": 18,
+            "finish": 1
+          },
+          "maps": [
+            1
+          ],
+          "wreckRoles": {
+            "0": 61,
+            "1": 25,
+            "2": 12,
+            "3": 2
+          },
+          "bossMaps": [
+            1
+          ],
+          "cpuMs": 156.848023
+        },
+        {
+          "seed": 826994621,
+          "kind": "randomDrive",
+          "timeBudget": 90,
+          "ticks": 10800,
+          "terminal": true,
+          "completedTime": 89.99166666668435,
+          "clock": 89.99166666668435,
+          "wave": 7,
+          "wrecks": 109,
+          "score": 69290,
+          "hp": 5,
+          "max": 9,
+          "loot": 705,
+          "peak": 18,
+          "hurt": 13,
+          "whips": 233,
+          "repairs": 8,
+          "boosts": 19,
+          "first": {
+            "wreck": 0.09999999999999999,
+            "hurt": 8.200000000000175,
+            "upgrade": null,
+            "whip": 0.008333333333333333,
+            "repair": 10.183333333333396
+          },
+          "first30": {
+            "clock": 29.999999999998938,
+            "wave": 3,
+            "wrecks": 31,
+            "score": 13900,
+            "hp": 7,
+            "max": 9,
+            "loot": 178,
+            "peak": 9,
+            "hurt": 4,
+            "whips": 78,
+            "repairs": 2,
+            "boosts": 7
+          },
+          "waveLog": [],
+          "counts": {
+            "boost": 19,
+            "whip": 233,
+            "trail": 2029,
+            "box": 147,
+            "boom": 35,
+            "wreck": 109,
+            "snap": 228,
+            "nut": 271,
+            "hurt": 13,
+            "repair": 8,
+            "dash": 18,
+            "charge": 9,
+            "shield": 1,
+            "hit": 121,
+            "boss": 2,
+            "blast": 14,
+            "finish": 1
+          },
+          "maps": [
+            0
+          ],
+          "wreckRoles": {
+            "0": 65,
+            "1": 26,
+            "2": 16,
+            "3": 2
+          },
+          "bossMaps": [
+            0
+          ],
+          "cpuMs": 176.70859400000018
+        },
+        {
+          "seed": 827099350,
+          "kind": "randomDrive",
+          "timeBudget": 90,
+          "ticks": 10800,
+          "terminal": true,
+          "completedTime": 89.99166666668435,
+          "clock": 89.99166666668435,
+          "wave": 6,
+          "wrecks": 81,
+          "score": 43260,
+          "hp": 2,
+          "max": 9,
+          "loot": 575,
+          "peak": 13,
+          "hurt": 13,
+          "whips": 235,
+          "repairs": 5,
+          "boosts": 19,
+          "first": {
+            "wreck": 1.9416666666666622,
+            "hurt": 21.858333333332734,
+            "upgrade": null,
+            "whip": 0.008333333333333333,
+            "repair": 24.96666666666589
+          },
+          "first30": {
+            "clock": 29.999999999998938,
+            "wave": 3,
+            "wrecks": 31,
+            "score": 14170,
+            "hp": 7,
+            "max": 9,
+            "loot": 197,
+            "peak": 8,
+            "hurt": 3,
+            "whips": 79,
+            "repairs": 1,
+            "boosts": 7
+          },
+          "waveLog": [],
+          "counts": {
+            "boost": 19,
+            "whip": 235,
+            "trail": 2100,
+            "box": 129,
+            "snap": 232,
+            "nut": 229,
+            "boom": 34,
+            "charge": 7,
+            "wreck": 81,
+            "shield": 4,
+            "dash": 28,
+            "hit": 67,
+            "hurt": 13,
+            "repair": 5,
+            "boss": 1,
+            "blast": 14,
+            "finish": 1
+          },
+          "maps": [
+            0
+          ],
+          "wreckRoles": {
+            "0": 46,
+            "1": 21,
+            "2": 13,
+            "3": 1
+          },
+          "bossMaps": [
+            0
+          ],
+          "cpuMs": 140.01393400000006
+        }
+      ]
+    },
+    "simple": {
+      "summary": {
+        "count": 8,
+        "survive": 0,
+        "wave1Clear": 1,
+        "wave3Reached": 1,
+        "medianWave": 9,
+        "minWave": 9,
+        "maxWave": 9,
+        "mean": {
+          "clock": 88.25520833334964,
+          "wave": 9,
+          "wrecks": 166,
+          "score": 119603.75,
+          "hp": 5.375,
+          "loot": 735.5,
+          "peak": 19.125,
+          "hurt": 10,
+          "whips": 187.125,
+          "repairs": 6.375,
+          "boosts": 1
+        },
+        "firstWreckRate": 1,
+        "firstWreckWithin10": 1,
+        "firstWreckMedian": 0.09166666666666666,
+        "firstUpgradeRate": 0,
+        "firstUpgradeMedian": null,
+        "arenaCounts": {
+          "1": 8
+        },
+        "bossMapUnion": [
+          2,
+          1,
+          0
+        ],
+        "wreckRoles": {
+          "0": 783,
+          "1": 308,
+          "2": 220,
+          "3": 17
+        },
+        "first30": {
+          "clock": 29.494791666665634,
+          "wave": 4.75,
+          "wrecks": 53.5,
+          "score": 39015,
+          "hp": 8.125,
+          "loot": 247.625,
+          "peak": 14.5,
+          "hurt": 1.5,
+          "whips": 56.625,
+          "repairs": 0.625,
+          "boosts": 0
+        }
+      },
+      "runs": [
+        {
+          "seed": 826366247,
+          "kind": "simple",
+          "timeBudget": 90,
+          "ticks": 10800,
+          "terminal": true,
+          "completedTime": 88.23333333334962,
+          "clock": 88.23333333334962,
+          "wave": 9,
+          "wrecks": 172,
+          "score": 126780,
+          "hp": 5,
+          "max": 9,
+          "loot": 767,
+          "peak": 20,
+          "hurt": 10,
+          "whips": 176,
+          "repairs": 6,
+          "boosts": 1,
+          "first": {
+            "wreck": 0.09166666666666666,
+            "hurt": 15.55833333333309,
+            "upgrade": null,
+            "whip": 0.008333333333333333,
+            "repair": 34.30833333333203
+          },
+          "first30": {
+            "clock": 29.533333333332298,
+            "wave": 5,
+            "wrecks": 52,
+            "score": 40620,
+            "hp": 7,
+            "max": 9,
+            "loot": 274,
+            "peak": 13,
+            "hurt": 2,
+            "whips": 54,
+            "repairs": 0,
+            "boosts": 0
+          },
+          "waveLog": [],
+          "counts": {
+            "whip": 176,
+            "wreck": 172,
+            "snap": 176,
+            "box": 79,
+            "boom": 26,
+            "trail": 677,
+            "nut": 264,
+            "dash": 6,
+            "shield": 1,
+            "blast": 23,
+            "hit": 56,
+            "boss": 3,
+            "hurt": 10,
+            "charge": 6,
+            "repair": 6,
+            "boost": 1,
+            "finish": 1
+          },
+          "maps": [
+            2
+          ],
+          "wreckRoles": {
+            "0": 96,
+            "1": 49,
+            "2": 25,
+            "3": 2
+          },
+          "bossMaps": [
+            2
+          ],
+          "cpuMs": 128.3886749999997
+        },
+        {
+          "seed": 826470976,
+          "kind": "simple",
+          "timeBudget": 90,
+          "ticks": 10800,
+          "terminal": true,
+          "completedTime": 88.22500000001628,
+          "clock": 88.22500000001628,
+          "wave": 9,
+          "wrecks": 167,
+          "score": 119680,
+          "hp": 5,
+          "max": 9,
+          "loot": 740,
+          "peak": 20,
+          "hurt": 10,
+          "whips": 192,
+          "repairs": 6,
+          "boosts": 0,
+          "first": {
+            "wreck": 0.09166666666666666,
+            "hurt": 15.899999999999737,
+            "upgrade": null,
+            "whip": 0.008333333333333333,
+            "repair": 18.73333333333291
+          },
+          "first30": {
+            "clock": 29.499999999998966,
+            "wave": 5,
+            "wrecks": 56,
+            "score": 38080,
+            "hp": 8,
+            "max": 9,
+            "loot": 271,
+            "peak": 11,
+            "hurt": 2,
+            "whips": 56,
+            "repairs": 1,
+            "boosts": 0
+          },
+          "waveLog": [],
+          "counts": {
+            "whip": 192,
+            "wreck": 167,
+            "box": 81,
+            "snap": 192,
+            "boom": 15,
+            "trail": 412,
+            "nut": 251,
+            "hit": 142,
+            "blast": 20,
+            "boss": 3,
+            "dash": 7,
+            "hurt": 10,
+            "repair": 6,
+            "charge": 4,
+            "finish": 1
+          },
+          "maps": [
+            2
+          ],
+          "wreckRoles": {
+            "0": 94,
+            "1": 40,
+            "2": 31,
+            "3": 2
+          },
+          "bossMaps": [
+            2
+          ],
+          "cpuMs": 168.11155400000007
+        },
+        {
+          "seed": 826575705,
+          "kind": "simple",
+          "timeBudget": 90,
+          "ticks": 10800,
+          "terminal": true,
+          "completedTime": 88.4166666666831,
+          "clock": 88.4166666666831,
+          "wave": 9,
+          "wrecks": 160,
+          "score": 108170,
+          "hp": 3,
+          "max": 9,
+          "loot": 698,
+          "peak": 17,
+          "hurt": 12,
+          "whips": 194,
+          "repairs": 6,
+          "boosts": 2,
+          "first": {
+            "wreck": 0.08333333333333333,
+            "hurt": 15.991666666666399,
+            "upgrade": null,
+            "whip": 0.008333333333333333,
+            "repair": 20.441666666666148
+          },
+          "first30": {
+            "clock": 29.533333333332298,
+            "wave": 4,
+            "wrecks": 51,
+            "score": 39020,
+            "hp": 9,
+            "max": 9,
+            "loot": 203,
+            "peak": 17,
+            "hurt": 1,
+            "whips": 61,
+            "repairs": 1,
+            "boosts": 0
+          },
+          "waveLog": [],
+          "counts": {
+            "whip": 194,
+            "wreck": 160,
+            "snap": 194,
+            "box": 71,
+            "boom": 16,
+            "trail": 613,
+            "nut": 237,
+            "charge": 6,
+            "hit": 118,
+            "boss": 2,
+            "hurt": 12,
+            "blast": 21,
+            "dash": 10,
+            "repair": 6,
+            "shield": 1,
+            "boost": 2,
+            "finish": 1
+          },
+          "maps": [
+            1
+          ],
+          "wreckRoles": {
+            "0": 103,
+            "1": 30,
+            "2": 25,
+            "3": 2
+          },
+          "bossMaps": [
+            1
+          ],
+          "cpuMs": 158.97116099999994
+        },
+        {
+          "seed": 826680434,
+          "kind": "simple",
+          "timeBudget": 90,
+          "ticks": 10800,
+          "terminal": true,
+          "completedTime": 87.86666666668266,
+          "clock": 87.86666666668266,
+          "wave": 9,
+          "wrecks": 165,
+          "score": 112860,
+          "hp": 6,
+          "max": 9,
+          "loot": 737,
+          "peak": 17,
+          "hurt": 11,
+          "whips": 195,
+          "repairs": 8,
+          "boosts": 1,
+          "first": {
+            "wreck": 0.08333333333333333,
+            "hurt": 14.899999999999794,
+            "upgrade": null,
+            "whip": 0.008333333333333333,
+            "repair": 16.649999999999697
+          },
+          "first30": {
+            "clock": 29.30833333333231,
+            "wave": 5,
+            "wrecks": 53,
+            "score": 36940,
+            "hp": 9,
+            "max": 9,
+            "loot": 250,
+            "peak": 17,
+            "hurt": 1,
+            "whips": 58,
+            "repairs": 1,
+            "boosts": 0
+          },
+          "waveLog": [],
+          "counts": {
+            "whip": 195,
+            "wreck": 165,
+            "boom": 22,
+            "box": 74,
+            "snap": 195,
+            "trail": 474,
+            "nut": 251,
+            "hit": 119,
+            "boss": 3,
+            "hurt": 11,
+            "blast": 21,
+            "dash": 10,
+            "repair": 8,
+            "charge": 4,
+            "boost": 1,
+            "finish": 1
+          },
+          "maps": [
+            1
+          ],
+          "wreckRoles": {
+            "0": 98,
+            "1": 37,
+            "2": 28,
+            "3": 2
+          },
+          "bossMaps": [
+            1
+          ],
+          "cpuMs": 166.8999249999997
+        },
+        {
+          "seed": 826785163,
+          "kind": "simple",
+          "timeBudget": 90,
+          "ticks": 10800,
+          "terminal": true,
+          "completedTime": 88.52500000001652,
+          "clock": 88.52500000001652,
+          "wave": 9,
+          "wrecks": 161,
+          "score": 122340,
+          "hp": 7,
+          "max": 9,
+          "loot": 718,
+          "peak": 20,
+          "hurt": 9,
+          "whips": 191,
+          "repairs": 7,
+          "boosts": 1,
+          "first": {
+            "wreck": 0.09166666666666666,
+            "hurt": 15.391666666666433,
+            "upgrade": null,
+            "whip": 0.008333333333333333,
+            "repair": 19.59999999999953
+          },
+          "first30": {
+            "clock": 29.59999999999896,
+            "wave": 4,
+            "wrecks": 51,
+            "score": 37630,
+            "hp": 8,
+            "max": 9,
+            "loot": 215,
+            "peak": 13,
+            "hurt": 2,
+            "whips": 57,
+            "repairs": 1,
+            "boosts": 0
+          },
+          "waveLog": [],
+          "counts": {
+            "whip": 191,
+            "wreck": 161,
+            "nova": 138,
+            "snap": 191,
+            "box": 77,
+            "boom": 15,
+            "trail": 623,
+            "nut": 240,
+            "charge": 2,
+            "hit": 151,
+            "boss": 2,
+            "hurt": 9,
+            "blast": 21,
+            "dash": 7,
+            "repair": 7,
+            "boost": 1,
+            "finish": 1
+          },
+          "maps": [
+            1
+          ],
+          "wreckRoles": {
+            "0": 95,
+            "1": 31,
+            "2": 33,
+            "3": 2
+          },
+          "bossMaps": [
+            1
+          ],
+          "cpuMs": 164.5663810000001
+        },
+        {
+          "seed": 826889892,
+          "kind": "simple",
+          "timeBudget": 90,
+          "ticks": 10800,
+          "terminal": true,
+          "completedTime": 88.03333333334946,
+          "clock": 88.03333333334946,
+          "wave": 9,
+          "wrecks": 172,
+          "score": 127970,
+          "hp": 6,
+          "max": 9,
+          "loot": 784,
+          "peak": 17,
+          "hurt": 9,
+          "whips": 171,
+          "repairs": 6,
+          "boosts": 0,
+          "first": {
+            "wreck": 0.09166666666666666,
+            "hurt": 15.233333333333109,
+            "upgrade": null,
+            "whip": 0.008333333333333333,
+            "repair": 33.49166666666541
+          },
+          "first30": {
+            "clock": 29.458333333332302,
+            "wave": 5,
+            "wrecks": 57,
+            "score": 41970,
+            "hp": 8,
+            "max": 9,
+            "loot": 273,
+            "peak": 17,
+            "hurt": 1,
+            "whips": 52,
+            "repairs": 0,
+            "boosts": 0
+          },
+          "waveLog": [],
+          "counts": {
+            "whip": 171,
+            "wreck": 172,
+            "snap": 171,
+            "box": 82,
+            "boom": 26,
+            "trail": 699,
+            "nut": 265,
+            "dash": 8,
+            "charge": 7,
+            "boss": 3,
+            "hit": 50,
+            "hurt": 9,
+            "blast": 22,
+            "repair": 6,
+            "finish": 1
+          },
+          "maps": [
+            1
+          ],
+          "wreckRoles": {
+            "0": 102,
+            "1": 44,
+            "2": 23,
+            "3": 3
+          },
+          "bossMaps": [
+            1
+          ],
+          "cpuMs": 184.10693300000003
+        },
+        {
+          "seed": 826994621,
+          "kind": "simple",
+          "timeBudget": 90,
+          "ticks": 10800,
+          "terminal": true,
+          "completedTime": 88.39166666668308,
+          "clock": 88.39166666668308,
+          "wave": 9,
+          "wrecks": 166,
+          "score": 115470,
+          "hp": 5,
+          "max": 9,
+          "loot": 717,
+          "peak": 26,
+          "hurt": 10,
+          "whips": 181,
+          "repairs": 6,
+          "boosts": 0,
+          "first": {
+            "wreck": 0.09166666666666666,
+            "hurt": 15.574999999999756,
+            "upgrade": null,
+            "whip": 0.008333333333333333,
+            "repair": 19.5416666666662
+          },
+          "first30": {
+            "clock": 29.441666666665636,
+            "wave": 5,
+            "wrecks": 54,
+            "score": 34890,
+            "hp": 8,
+            "max": 9,
+            "loot": 248,
+            "peak": 13,
+            "hurt": 2,
+            "whips": 55,
+            "repairs": 1,
+            "boosts": 0
+          },
+          "waveLog": [],
+          "counts": {
+            "whip": 181,
+            "wreck": 166,
+            "snap": 181,
+            "box": 74,
+            "boom": 21,
+            "trail": 517,
+            "nut": 245,
+            "dash": 8,
+            "hit": 133,
+            "boss": 3,
+            "hurt": 10,
+            "blast": 15,
+            "charge": 7,
+            "repair": 6,
+            "shield": 2,
+            "finish": 1
+          },
+          "maps": [
+            0
+          ],
+          "wreckRoles": {
+            "0": 102,
+            "1": 38,
+            "2": 24,
+            "3": 2
+          },
+          "bossMaps": [
+            0
+          ],
+          "cpuMs": 196.87124499999982
+        },
+        {
+          "seed": 827099350,
+          "kind": "simple",
+          "timeBudget": 90,
+          "ticks": 10800,
+          "terminal": true,
+          "completedTime": 88.35000000001638,
+          "clock": 88.35000000001638,
+          "wave": 9,
+          "wrecks": 165,
+          "score": 123560,
+          "hp": 6,
+          "max": 9,
+          "loot": 723,
+          "peak": 16,
+          "hurt": 9,
+          "whips": 197,
+          "repairs": 6,
+          "boosts": 3,
+          "first": {
+            "wreck": 0.08333333333333333,
+            "hurt": 24.283333333332596,
+            "upgrade": null,
+            "whip": 0.008333333333333333,
+            "repair": 33.48333333333208
+          },
+          "first30": {
+            "clock": 29.583333333332295,
+            "wave": 5,
+            "wrecks": 54,
+            "score": 42970,
+            "hp": 8,
+            "max": 9,
+            "loot": 247,
+            "peak": 15,
+            "hurt": 1,
+            "whips": 60,
+            "repairs": 0,
+            "boosts": 0
+          },
+          "waveLog": [],
+          "counts": {
+            "whip": 197,
+            "wreck": 165,
+            "snap": 197,
+            "box": 75,
+            "boom": 20,
+            "trail": 548,
+            "nut": 240,
+            "charge": 8,
+            "hit": 119,
+            "shield": 3,
+            "boss": 3,
+            "blast": 15,
+            "dash": 14,
+            "hurt": 9,
+            "repair": 6,
+            "boost": 3,
+            "finish": 1
+          },
+          "maps": [
+            0
+          ],
+          "wreckRoles": {
+            "0": 93,
+            "1": 39,
+            "2": 31,
+            "3": 2
+          },
+          "bossMaps": [
+            0
+          ],
+          "cpuMs": 150.61589300000014
+        }
+      ]
+    },
+    "planner": {
+      "summary": {
+        "count": 8,
+        "survive": 0,
+        "wave1Clear": 1,
+        "wave3Reached": 1,
+        "medianWave": 9,
+        "minWave": 9,
+        "maxWave": 9,
+        "mean": {
+          "clock": 89.06666666668363,
+          "wave": 9,
+          "wrecks": 172.75,
+          "score": 152921.25,
+          "hp": 9,
+          "loot": 810.875,
+          "peak": 28.25,
+          "hurt": 0.125,
+          "whips": 203.375,
+          "repairs": 0.125,
+          "boosts": 4.75
+        },
+        "firstWreckRate": 1,
+        "firstWreckWithin10": 1,
+        "firstWreckMedian": 0.09166666666666666,
+        "firstUpgradeRate": 0,
+        "firstUpgradeMedian": null,
+        "arenaCounts": {
+          "1": 8
+        },
+        "bossMapUnion": [
+          2,
+          1,
+          0
+        ],
+        "wreckRoles": {
+          "0": 829,
+          "1": 288,
+          "2": 247,
+          "3": 18
+        },
+        "first30": {
+          "clock": 29.669791666665624,
+          "wave": 5,
+          "wrecks": 59.125,
+          "score": 47686.25,
+          "hp": 8.875,
+          "loot": 281.625,
+          "peak": 16.75,
+          "hurt": 0.125,
+          "whips": 61.5,
+          "repairs": 0,
+          "boosts": 0.5
+        }
+      },
+      "runs": [
+        {
+          "seed": 826366247,
+          "kind": "planner",
+          "timeBudget": 90,
+          "ticks": 10800,
+          "terminal": true,
+          "completedTime": 88.77500000001672,
+          "clock": 88.77500000001672,
+          "wave": 9,
+          "wrecks": 177,
+          "score": 160310,
+          "hp": 9,
+          "max": 9,
+          "loot": 799,
+          "peak": 28,
+          "hurt": 0,
+          "whips": 185,
+          "repairs": 0,
+          "boosts": 7,
+          "first": {
+            "wreck": 0.09166666666666666,
+            "hurt": null,
+            "upgrade": null,
+            "whip": 0.008333333333333333,
+            "repair": null
+          },
+          "first30": {
+            "clock": 29.65833333333229,
+            "wave": 5,
+            "wrecks": 58,
+            "score": 47210,
+            "hp": 9,
+            "max": 9,
+            "loot": 297,
+            "peak": 17,
+            "hurt": 0,
+            "whips": 58,
+            "repairs": 0,
+            "boosts": 2
+          },
+          "waveLog": [],
+          "counts": {
+            "whip": 185,
+            "trail": 1431,
+            "wreck": 177,
+            "snap": 185,
+            "box": 99,
+            "nut": 282,
+            "boom": 23,
+            "boost": 7,
+            "hit": 65,
+            "dash": 2,
+            "boss": 3,
+            "blast": 23,
+            "charge": 9,
+            "finish": 1
+          },
+          "maps": [
+            2
+          ],
+          "wreckRoles": {
+            "0": 112,
+            "1": 29,
+            "2": 33,
+            "3": 3
+          },
+          "bossMaps": [
+            2
+          ],
+          "cpuMs": 182.28415399999994
+        },
+        {
+          "seed": 826470976,
+          "kind": "planner",
+          "timeBudget": 90,
+          "ticks": 10800,
+          "terminal": true,
+          "completedTime": 89.17500000001704,
+          "clock": 89.17500000001704,
+          "wave": 9,
+          "wrecks": 170,
+          "score": 145800,
+          "hp": 9,
+          "max": 9,
+          "loot": 792,
+          "peak": 28,
+          "hurt": 0,
+          "whips": 194,
+          "repairs": 0,
+          "boosts": 4,
+          "first": {
+            "wreck": 0.09166666666666666,
+            "hurt": null,
+            "upgrade": null,
+            "whip": 0.008333333333333333,
+            "repair": null
+          },
+          "first30": {
+            "clock": 29.68333333333229,
+            "wave": 5,
+            "wrecks": 59,
+            "score": 47870,
+            "hp": 9,
+            "max": 9,
+            "loot": 277,
+            "peak": 17,
+            "hurt": 0,
+            "whips": 59,
+            "repairs": 0,
+            "boosts": 1
+          },
+          "waveLog": [],
+          "counts": {
+            "whip": 194,
+            "trail": 1613,
+            "wreck": 170,
+            "box": 94,
+            "snap": 193,
+            "boom": 30,
+            "nut": 280,
+            "charge": 6,
+            "shield": 2,
+            "boost": 4,
+            "boss": 3,
+            "hit": 122,
+            "dash": 13,
+            "blast": 26,
+            "finish": 1
+          },
+          "maps": [
+            2
+          ],
+          "wreckRoles": {
+            "0": 101,
+            "1": 42,
+            "2": 25,
+            "3": 2
+          },
+          "bossMaps": [
+            2
+          ],
+          "cpuMs": 223.5621369999999
+        },
+        {
+          "seed": 826575705,
+          "kind": "planner",
+          "timeBudget": 90,
+          "ticks": 10800,
+          "terminal": true,
+          "completedTime": 89.01666666668358,
+          "clock": 89.01666666668358,
+          "wave": 9,
+          "wrecks": 171,
+          "score": 145970,
+          "hp": 9,
+          "max": 9,
+          "loot": 771,
+          "peak": 28,
+          "hurt": 0,
+          "whips": 233,
+          "repairs": 0,
+          "boosts": 2,
+          "first": {
+            "wreck": 0.08333333333333333,
+            "hurt": null,
+            "upgrade": null,
+            "whip": 0.008333333333333333,
+            "repair": null
+          },
+          "first30": {
+            "clock": 29.68333333333229,
+            "wave": 5,
+            "wrecks": 57,
+            "score": 45670,
+            "hp": 9,
+            "max": 9,
+            "loot": 283,
+            "peak": 17,
+            "hurt": 0,
+            "whips": 69,
+            "repairs": 0,
+            "boosts": 0
+          },
+          "waveLog": [],
+          "counts": {
+            "whip": 233,
+            "trail": 1574,
+            "wreck": 171,
+            "snap": 232,
+            "box": 96,
+            "nut": 272,
+            "boom": 22,
+            "shield": 1,
+            "charge": 8,
+            "hit": 122,
+            "boss": 3,
+            "blast": 22,
+            "boost": 2,
+            "dash": 5,
+            "finish": 1
+          },
+          "maps": [
+            1
+          ],
+          "wreckRoles": {
+            "0": 106,
+            "1": 37,
+            "2": 26,
+            "3": 2
+          },
+          "bossMaps": [
+            1
+          ],
+          "cpuMs": 173.3323879999998
+        },
+        {
+          "seed": 826680434,
+          "kind": "planner",
+          "timeBudget": 90,
+          "ticks": 10800,
+          "terminal": true,
+          "completedTime": 89.2500000000171,
+          "clock": 89.2500000000171,
+          "wave": 9,
+          "wrecks": 171,
+          "score": 154960,
+          "hp": 9,
+          "max": 9,
+          "loot": 868,
+          "peak": 28,
+          "hurt": 0,
+          "whips": 199,
+          "repairs": 0,
+          "boosts": 6,
+          "first": {
+            "wreck": 0.09166666666666666,
+            "hurt": null,
+            "upgrade": null,
+            "whip": 0.008333333333333333,
+            "repair": null
+          },
+          "first30": {
+            "clock": 29.733333333332286,
+            "wave": 5,
+            "wrecks": 62,
+            "score": 49180,
+            "hp": 9,
+            "max": 9,
+            "loot": 304,
+            "peak": 17,
+            "hurt": 0,
+            "whips": 62,
+            "repairs": 0,
+            "boosts": 1
+          },
+          "waveLog": [],
+          "counts": {
+            "whip": 199,
+            "trail": 1632,
+            "wreck": 171,
+            "snap": 198,
+            "boom": 30,
+            "box": 130,
+            "nut": 313,
+            "charge": 10,
+            "boss": 3,
+            "hit": 144,
+            "boost": 6,
+            "blast": 22,
+            "dash": 10,
+            "shield": 1,
+            "finish": 1
+          },
+          "maps": [
+            1
+          ],
+          "wreckRoles": {
+            "0": 102,
+            "1": 30,
+            "2": 37,
+            "3": 2
+          },
+          "bossMaps": [
+            1
+          ],
+          "cpuMs": 152.42861300000004
+        },
+        {
+          "seed": 826785163,
+          "kind": "planner",
+          "timeBudget": 90,
+          "ticks": 10800,
+          "terminal": true,
+          "completedTime": 89.28333333335046,
+          "clock": 89.28333333335046,
+          "wave": 9,
+          "wrecks": 173,
+          "score": 151640,
+          "hp": 9,
+          "max": 9,
+          "loot": 808,
+          "peak": 28,
+          "hurt": 0,
+          "whips": 203,
+          "repairs": 0,
+          "boosts": 6,
+          "first": {
+            "wreck": 0.09166666666666666,
+            "hurt": null,
+            "upgrade": null,
+            "whip": 0.008333333333333333,
+            "repair": null
+          },
+          "first30": {
+            "clock": 29.608333333332293,
+            "wave": 5,
+            "wrecks": 59,
+            "score": 46690,
+            "hp": 9,
+            "max": 9,
+            "loot": 249,
+            "peak": 17,
+            "hurt": 0,
+            "whips": 60,
+            "repairs": 0,
+            "boosts": 0
+          },
+          "waveLog": [],
+          "counts": {
+            "whip": 203,
+            "trail": 1639,
+            "wreck": 173,
+            "nova": 155,
+            "snap": 203,
+            "box": 111,
+            "boom": 19,
+            "nut": 285,
+            "shield": 6,
+            "charge": 6,
+            "hit": 165,
+            "dash": 8,
+            "boss": 3,
+            "blast": 22,
+            "boost": 6,
+            "finish": 1
+          },
+          "maps": [
+            1
+          ],
+          "wreckRoles": {
+            "0": 106,
+            "1": 34,
+            "2": 31,
+            "3": 2
+          },
+          "bossMaps": [
+            1
+          ],
+          "cpuMs": 144.83748399999968
+        },
+        {
+          "seed": 826889892,
+          "kind": "planner",
+          "timeBudget": 90,
+          "ticks": 10800,
+          "terminal": true,
+          "completedTime": 88.76666666668338,
+          "clock": 88.76666666668338,
+          "wave": 9,
+          "wrecks": 179,
+          "score": 161590,
+          "hp": 9,
+          "max": 9,
+          "loot": 839,
+          "peak": 30,
+          "hurt": 0,
+          "whips": 185,
+          "repairs": 0,
+          "boosts": 6,
+          "first": {
+            "wreck": 0.09166666666666666,
+            "hurt": null,
+            "upgrade": null,
+            "whip": 0.008333333333333333,
+            "repair": null
+          },
+          "first30": {
+            "clock": 29.591666666665628,
+            "wave": 5,
+            "wrecks": 59,
+            "score": 48490,
+            "hp": 9,
+            "max": 9,
+            "loot": 269,
+            "peak": 17,
+            "hurt": 0,
+            "whips": 57,
+            "repairs": 0,
+            "boosts": 0
+          },
+          "waveLog": [],
+          "counts": {
+            "whip": 185,
+            "trail": 1500,
+            "wreck": 179,
+            "snap": 185,
+            "box": 110,
+            "nut": 289,
+            "boom": 24,
+            "shield": 4,
+            "charge": 11,
+            "boss": 3,
+            "hit": 60,
+            "dash": 4,
+            "blast": 22,
+            "boost": 6,
+            "finish": 1
+          },
+          "maps": [
+            1
+          ],
+          "wreckRoles": {
+            "0": 106,
+            "1": 42,
+            "2": 28,
+            "3": 3
+          },
+          "bossMaps": [
+            1
+          ],
+          "cpuMs": 141.02118299999984
+        },
+        {
+          "seed": 826994621,
+          "kind": "planner",
+          "timeBudget": 90,
+          "ticks": 10800,
+          "terminal": true,
+          "completedTime": 89.14166666668368,
+          "clock": 89.14166666668368,
+          "wave": 9,
+          "wrecks": 168,
+          "score": 149020,
+          "hp": 9,
+          "max": 9,
+          "loot": 830,
+          "peak": 28,
+          "hurt": 0,
+          "whips": 197,
+          "repairs": 0,
+          "boosts": 5,
+          "first": {
+            "wreck": 0.09166666666666666,
+            "hurt": null,
+            "upgrade": null,
+            "whip": 0.008333333333333333,
+            "repair": null
+          },
+          "first30": {
+            "clock": 29.733333333332286,
+            "wave": 5,
+            "wrecks": 58,
+            "score": 48130,
+            "hp": 9,
+            "max": 9,
+            "loot": 305,
+            "peak": 17,
+            "hurt": 0,
+            "whips": 60,
+            "repairs": 0,
+            "boosts": 0
+          },
+          "waveLog": [],
+          "counts": {
+            "whip": 197,
+            "trail": 1624,
+            "wreck": 168,
+            "box": 120,
+            "snap": 196,
+            "boom": 30,
+            "nut": 295,
+            "shield": 3,
+            "charge": 13,
+            "boss": 3,
+            "hit": 144,
+            "blast": 16,
+            "boost": 5,
+            "dash": 7,
+            "finish": 1
+          },
+          "maps": [
+            0
+          ],
+          "wreckRoles": {
+            "0": 97,
+            "1": 37,
+            "2": 32,
+            "3": 2
+          },
+          "bossMaps": [
+            0
+          ],
+          "cpuMs": 201.65886899999987
+        },
+        {
+          "seed": 827099350,
+          "kind": "planner",
+          "timeBudget": 90,
+          "ticks": 10800,
+          "terminal": true,
+          "completedTime": 89.125000000017,
+          "clock": 89.125000000017,
+          "wave": 9,
+          "wrecks": 173,
+          "score": 154080,
+          "hp": 9,
+          "max": 9,
+          "loot": 780,
+          "peak": 28,
+          "hurt": 1,
+          "whips": 231,
+          "repairs": 1,
+          "boosts": 2,
+          "first": {
+            "wreck": 0.08333333333333333,
+            "hurt": 22.791666666666014,
+            "upgrade": null,
+            "whip": 0.008333333333333333,
+            "repair": 31.499999999998852
+          },
+          "first30": {
+            "clock": 29.666666666665623,
+            "wave": 5,
+            "wrecks": 61,
+            "score": 48250,
+            "hp": 8,
+            "max": 9,
+            "loot": 269,
+            "peak": 15,
+            "hurt": 1,
+            "whips": 67,
+            "repairs": 0,
+            "boosts": 0
+          },
+          "waveLog": [],
+          "counts": {
+            "whip": 231,
+            "trail": 1520,
+            "wreck": 173,
+            "snap": 230,
+            "box": 90,
+            "charge": 9,
+            "nut": 268,
+            "boom": 24,
+            "hit": 131,
+            "boss": 3,
+            "blast": 15,
+            "hurt": 1,
+            "repair": 1,
+            "boost": 2,
+            "dash": 5,
+            "finish": 1
+          },
+          "maps": [
+            0
+          ],
+          "wreckRoles": {
+            "0": 99,
+            "1": 37,
+            "2": 35,
+            "3": 2
+          },
+          "bossMaps": [
+            0
+          ],
+          "cpuMs": 110.67969900000026
+        }
+      ]
+    },
+    "touchPlanner": {
+      "summary": {
+        "count": 8,
+        "survive": 0,
+        "wave1Clear": 1,
+        "wave3Reached": 1,
+        "medianWave": 9,
+        "minWave": 9,
+        "maxWave": 9,
+        "mean": {
+          "clock": 88.84375000001678,
+          "wave": 9,
+          "wrecks": 169.5,
+          "score": 145191.25,
+          "hp": 8.875,
+          "loot": 779.25,
+          "peak": 28.25,
+          "hurt": 1,
+          "whips": 176,
+          "repairs": 0.875,
+          "boosts": 9.875
+        },
+        "firstWreckRate": 1,
+        "firstWreckWithin10": 1,
+        "firstWreckMedian": 0.16666666666666666,
+        "firstUpgradeRate": 0,
+        "firstUpgradeMedian": null,
+        "arenaCounts": {
+          "1": 8
+        },
+        "bossMapUnion": [
+          2,
+          1,
+          0
+        ],
+        "wreckRoles": {
+          "0": 827,
+          "1": 298,
+          "2": 213,
+          "3": 18
+        },
+        "first30": {
+          "clock": 29.60937499999896,
+          "wave": 5,
+          "wrecks": 55.625,
+          "score": 43361.25,
+          "hp": 8.625,
+          "loot": 273.375,
+          "peak": 16.25,
+          "hurt": 0.375,
+          "whips": 53.5,
+          "repairs": 0,
+          "boosts": 1.125
+        }
+      },
+      "runs": [
+        {
+          "seed": 826366247,
+          "kind": "touchPlanner",
+          "timeBudget": 90,
+          "ticks": 10800,
+          "terminal": true,
+          "completedTime": 88.94166666668352,
+          "clock": 88.94166666668352,
+          "wave": 9,
+          "wrecks": 179,
+          "score": 157620,
+          "hp": 9,
+          "max": 9,
+          "loot": 855,
+          "peak": 30,
+          "hurt": 1,
+          "whips": 167,
+          "repairs": 1,
+          "boosts": 12,
+          "first": {
+            "wreck": 0.16666666666666666,
+            "hurt": 44.03333333333148,
+            "upgrade": null,
+            "whip": 0.08333333333333333,
+            "repair": 49.274999999997846
+          },
+          "first30": {
+            "clock": 29.641666666665625,
+            "wave": 5,
+            "wrecks": 60,
+            "score": 47200,
+            "hp": 9,
+            "max": 9,
+            "loot": 286,
+            "peak": 17,
+            "hurt": 0,
+            "whips": 54,
+            "repairs": 0,
+            "boosts": 2
+          },
+          "waveLog": [],
+          "counts": {
+            "whip": 167,
+            "wreck": 179,
+            "snap": 167,
+            "trail": 1103,
+            "box": 106,
+            "nut": 297,
+            "boom": 23,
+            "boost": 12,
+            "shield": 1,
+            "boss": 3,
+            "hit": 65,
+            "dash": 3,
+            "blast": 23,
+            "charge": 4,
+            "hurt": 1,
+            "repair": 1,
+            "finish": 1
+          },
+          "maps": [
+            2
+          ],
+          "wreckRoles": {
+            "0": 105,
+            "1": 41,
+            "2": 30,
+            "3": 3
+          },
+          "bossMaps": [
+            2
+          ],
+          "cpuMs": 321.3796819999998
+        },
+        {
+          "seed": 826470976,
+          "kind": "touchPlanner",
+          "timeBudget": 90,
+          "ticks": 10800,
+          "terminal": true,
+          "completedTime": 89.0416666666836,
+          "clock": 89.0416666666836,
+          "wave": 9,
+          "wrecks": 163,
+          "score": 143810,
+          "hp": 9,
+          "max": 9,
+          "loot": 769,
+          "peak": 28,
+          "hurt": 0,
+          "whips": 170,
+          "repairs": 0,
+          "boosts": 12,
+          "first": {
+            "wreck": 0.008333333333333333,
+            "hurt": null,
+            "upgrade": null,
+            "whip": 0.06666666666666667,
+            "repair": null
+          },
+          "first30": {
+            "clock": 29.699999999998955,
+            "wave": 5,
+            "wrecks": 53,
+            "score": 45510,
+            "hp": 9,
+            "max": 9,
+            "loot": 275,
+            "peak": 17,
+            "hurt": 0,
+            "whips": 51,
+            "repairs": 0,
+            "boosts": 3
+          },
+          "waveLog": [],
+          "counts": {
+            "wreck": 163,
+            "whip": 170,
+            "trail": 1131,
+            "box": 101,
+            "snap": 170,
+            "nut": 266,
+            "boom": 27,
+            "charge": 11,
+            "boost": 12,
+            "boss": 2,
+            "hit": 140,
+            "dash": 8,
+            "blast": 21,
+            "finish": 1
+          },
+          "maps": [
+            2
+          ],
+          "wreckRoles": {
+            "0": 95,
+            "1": 36,
+            "2": 30,
+            "3": 2
+          },
+          "bossMaps": [
+            2
+          ],
+          "cpuMs": 206.47996500000045
+        },
+        {
+          "seed": 826575705,
+          "kind": "touchPlanner",
+          "timeBudget": 90,
+          "ticks": 10800,
+          "terminal": true,
+          "completedTime": 88.51666666668318,
+          "clock": 88.51666666668318,
+          "wave": 9,
+          "wrecks": 169,
+          "score": 144290,
+          "hp": 9,
+          "max": 9,
+          "loot": 745,
+          "peak": 28,
+          "hurt": 0,
+          "whips": 197,
+          "repairs": 0,
+          "boosts": 9,
+          "first": {
+            "wreck": 0.16666666666666666,
+            "hurt": null,
+            "upgrade": null,
+            "whip": 0.08333333333333333,
+            "repair": null
+          },
+          "first30": {
+            "clock": 29.583333333332295,
+            "wave": 5,
+            "wrecks": 54,
+            "score": 41930,
+            "hp": 9,
+            "max": 9,
+            "loot": 263,
+            "peak": 17,
+            "hurt": 0,
+            "whips": 58,
+            "repairs": 0,
+            "boosts": 1
+          },
+          "waveLog": [],
+          "counts": {
+            "whip": 197,
+            "wreck": 169,
+            "snap": 197,
+            "trail": 1060,
+            "box": 82,
+            "boom": 19,
+            "nut": 259,
+            "charge": 4,
+            "boss": 3,
+            "hit": 119,
+            "boost": 9,
+            "blast": 18,
+            "dash": 11,
+            "finish": 1
+          },
+          "maps": [
+            1
+          ],
+          "wreckRoles": {
+            "0": 100,
+            "1": 44,
+            "2": 23,
+            "3": 2
+          },
+          "bossMaps": [
+            1
+          ],
+          "cpuMs": 118.76648099999966
+        },
+        {
+          "seed": 826680434,
+          "kind": "touchPlanner",
+          "timeBudget": 90,
+          "ticks": 10800,
+          "terminal": true,
+          "completedTime": 89.06666666668362,
+          "clock": 89.06666666668362,
+          "wave": 9,
+          "wrecks": 169,
+          "score": 135400,
+          "hp": 8,
+          "max": 9,
+          "loot": 796,
+          "peak": 28,
+          "hurt": 2,
+          "whips": 170,
+          "repairs": 1,
+          "boosts": 13,
+          "first": {
+            "wreck": 0.16666666666666666,
+            "hurt": 23.116666666665996,
+            "upgrade": null,
+            "whip": 0.08333333333333333,
+            "repair": 32.90833333333211
+          },
+          "first30": {
+            "clock": 29.616666666665626,
+            "wave": 5,
+            "wrecks": 56,
+            "score": 39780,
+            "hp": 8,
+            "max": 9,
+            "loot": 272,
+            "peak": 15,
+            "hurt": 1,
+            "whips": 52,
+            "repairs": 0,
+            "boosts": 1
+          },
+          "waveLog": [],
+          "counts": {
+            "whip": 170,
+            "wreck": 169,
+            "trail": 1154,
+            "snap": 170,
+            "boom": 26,
+            "box": 123,
+            "nut": 294,
+            "charge": 14,
+            "dash": 6,
+            "boss": 3,
+            "hit": 108,
+            "boost": 13,
+            "blast": 24,
+            "hurt": 2,
+            "repair": 1,
+            "finish": 1
+          },
+          "maps": [
+            1
+          ],
+          "wreckRoles": {
+            "0": 118,
+            "1": 29,
+            "2": 20,
+            "3": 2
+          },
+          "bossMaps": [
+            1
+          ],
+          "cpuMs": 106.89618399999927
+        },
+        {
+          "seed": 826785163,
+          "kind": "touchPlanner",
+          "timeBudget": 90,
+          "ticks": 10800,
+          "terminal": true,
+          "completedTime": 88.97500000001688,
+          "clock": 88.97500000001688,
+          "wave": 9,
+          "wrecks": 163,
+          "score": 132570,
+          "hp": 9,
+          "max": 9,
+          "loot": 739,
+          "peak": 28,
+          "hurt": 3,
+          "whips": 173,
+          "repairs": 3,
+          "boosts": 8,
+          "first": {
+            "wreck": 0.175,
+            "hurt": 23.808333333332623,
+            "upgrade": null,
+            "whip": 0.08333333333333333,
+            "repair": 34.349999999998694
+          },
+          "first30": {
+            "clock": 29.558333333332296,
+            "wave": 5,
+            "wrecks": 54,
+            "score": 38640,
+            "hp": 8,
+            "max": 9,
+            "loot": 276,
+            "peak": 15,
+            "hurt": 1,
+            "whips": 53,
+            "repairs": 0,
+            "boosts": 1
+          },
+          "waveLog": [],
+          "counts": {
+            "whip": 173,
+            "wreck": 163,
+            "nova": 138,
+            "snap": 172,
+            "trail": 1142,
+            "nut": 259,
+            "box": 85,
+            "boom": 25,
+            "charge": 7,
+            "dash": 8,
+            "hit": 143,
+            "shield": 1,
+            "boss": 2,
+            "boost": 8,
+            "blast": 18,
+            "hurt": 3,
+            "repair": 3,
+            "finish": 1
+          },
+          "maps": [
+            1
+          ],
+          "wreckRoles": {
+            "0": 104,
+            "1": 33,
+            "2": 24,
+            "3": 2
+          },
+          "bossMaps": [
+            1
+          ],
+          "cpuMs": 176.18884500000058
+        },
+        {
+          "seed": 826889892,
+          "kind": "touchPlanner",
+          "timeBudget": 90,
+          "ticks": 10800,
+          "terminal": true,
+          "completedTime": 88.73333333335002,
+          "clock": 88.73333333335002,
+          "wave": 9,
+          "wrecks": 177,
+          "score": 154160,
+          "hp": 9,
+          "max": 9,
+          "loot": 784,
+          "peak": 28,
+          "hurt": 1,
+          "whips": 164,
+          "repairs": 1,
+          "boosts": 10,
+          "first": {
+            "wreck": 0.16666666666666666,
+            "hurt": 23.633333333332633,
+            "upgrade": null,
+            "whip": 0.08333333333333333,
+            "repair": 33.24999999999876
+          },
+          "first30": {
+            "clock": 29.558333333332296,
+            "wave": 5,
+            "wrecks": 57,
+            "score": 44220,
+            "hp": 8,
+            "max": 9,
+            "loot": 272,
+            "peak": 15,
+            "hurt": 1,
+            "whips": 49,
+            "repairs": 0,
+            "boosts": 0
+          },
+          "waveLog": [],
+          "counts": {
+            "whip": 164,
+            "wreck": 177,
+            "trail": 1121,
+            "snap": 164,
+            "box": 81,
+            "nut": 268,
+            "boom": 25,
+            "dash": 5,
+            "hit": 61,
+            "boss": 3,
+            "blast": 22,
+            "charge": 5,
+            "hurt": 1,
+            "shield": 2,
+            "repair": 1,
+            "boost": 10,
+            "finish": 1
+          },
+          "maps": [
+            1
+          ],
+          "wreckRoles": {
+            "0": 113,
+            "1": 34,
+            "2": 27,
+            "3": 3
+          },
+          "bossMaps": [
+            1
+          ],
+          "cpuMs": 165.39009999999962
+        },
+        {
+          "seed": 826994621,
+          "kind": "touchPlanner",
+          "timeBudget": 90,
+          "ticks": 10800,
+          "terminal": true,
+          "completedTime": 89.0000000000169,
+          "clock": 89.0000000000169,
+          "wave": 9,
+          "wrecks": 169,
+          "score": 147450,
+          "hp": 9,
+          "max": 9,
+          "loot": 771,
+          "peak": 28,
+          "hurt": 0,
+          "whips": 169,
+          "repairs": 0,
+          "boosts": 8,
+          "first": {
+            "wreck": 0.008333333333333333,
+            "hurt": null,
+            "upgrade": null,
+            "whip": 0.06666666666666667,
+            "repair": null
+          },
+          "first30": {
+            "clock": 29.641666666665625,
+            "wave": 5,
+            "wrecks": 56,
+            "score": 43940,
+            "hp": 9,
+            "max": 9,
+            "loot": 262,
+            "peak": 17,
+            "hurt": 0,
+            "whips": 50,
+            "repairs": 0,
+            "boosts": 1
+          },
+          "waveLog": [],
+          "counts": {
+            "wreck": 169,
+            "whip": 169,
+            "trail": 1095,
+            "box": 94,
+            "snap": 169,
+            "boom": 32,
+            "nut": 270,
+            "hit": 153,
+            "boss": 3,
+            "boost": 8,
+            "blast": 15,
+            "dash": 8,
+            "charge": 9,
+            "shield": 1,
+            "finish": 1
+          },
+          "maps": [
+            0
+          ],
+          "wreckRoles": {
+            "0": 100,
+            "1": 39,
+            "2": 28,
+            "3": 2
+          },
+          "bossMaps": [
+            0
+          ],
+          "cpuMs": 189.11618799999997
+        },
+        {
+          "seed": 827099350,
+          "kind": "touchPlanner",
+          "timeBudget": 90,
+          "ticks": 10800,
+          "terminal": true,
+          "completedTime": 88.47500000001648,
+          "clock": 88.47500000001648,
+          "wave": 9,
+          "wrecks": 167,
+          "score": 146230,
+          "hp": 9,
+          "max": 9,
+          "loot": 775,
+          "peak": 28,
+          "hurt": 1,
+          "whips": 198,
+          "repairs": 1,
+          "boosts": 7,
+          "first": {
+            "wreck": 0.16666666666666666,
+            "hurt": 56.36666666666411,
+            "upgrade": null,
+            "whip": 0.08333333333333333,
+            "repair": 63.04999999999706
+          },
+          "first30": {
+            "clock": 29.574999999998962,
+            "wave": 5,
+            "wrecks": 55,
+            "score": 45670,
+            "hp": 9,
+            "max": 9,
+            "loot": 281,
+            "peak": 17,
+            "hurt": 0,
+            "whips": 61,
+            "repairs": 0,
+            "boosts": 0
+          },
+          "waveLog": [],
+          "counts": {
+            "whip": 198,
+            "wreck": 167,
+            "snap": 197,
+            "trail": 985,
+            "box": 96,
+            "nut": 265,
+            "boom": 19,
+            "dash": 10,
+            "boss": 3,
+            "hit": 138,
+            "blast": 15,
+            "boost": 7,
+            "charge": 3,
+            "hurt": 1,
+            "shield": 3,
+            "repair": 1,
+            "finish": 1
+          },
+          "maps": [
+            0
+          ],
+          "wreckRoles": {
+            "0": 92,
+            "1": 42,
+            "2": 31,
+            "3": 2
+          },
+          "bossMaps": [
+            0
+          ],
+          "cpuMs": 127.3362160000006
+        }
+      ]
+    }
+  }
+}

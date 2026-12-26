@@ -1,0 +1,161 @@
+{
+  "date": "2026-12-26T06:57:29.415Z",
+  "chromium": "158.0.8127.0",
+  "fixture": "local delivery ZIPs extracted into fresh temporary directory",
+  "tested": {
+    "offline": {
+      "bytes": 976464,
+      "sha256": "4851ea03c08f6ba37cdff333133cc6c49528604a5922fd4af04bb9250955e228"
+    },
+    "html5": {
+      "bytes": 976460,
+      "sha256": "02e53f8b71354f1ece3ce15427e73ec3418d7e1a507237ab79d23c32ba1be2a4"
+    },
+    "crazygames-basic": {
+      "bytes": 976482,
+      "sha256": "06a10dff0ffb6a79e0385f74bd670be73e2dc05f9785f83aebb73bdf864be886"
+    },
+    "poki": {
+      "bytes": 976718,
+      "sha256": "a53ce9c9c8549a1ccda8da8f4160e75c4e7aedb8fdb9fc7a49bc51e68ba609e8"
+    }
+  },
+  "runs": [
+    {
+      "ed": "offline",
+      "w": 907,
+      "h": 510,
+      "canvas": [
+        907,
+        510
+      ],
+      "languageReload": "preserved",
+      "sdkInterceptions": 0,
+      "sdkCalls": [],
+      "focusPolicy": "paused until explicit resume",
+      "visibility": "simulated hidden/visible paused until explicit resume"
+    },
+    {
+      "ed": "html5",
+      "w": 390,
+      "h": 844,
+      "touch": true,
+      "dpr": 2,
+      "canvas": [
+        390,
+        844
+      ],
+      "languageReload": "preserved",
+      "sdkInterceptions": 0,
+      "sdkCalls": [],
+      "focusPolicy": "paused until explicit resume",
+      "visibility": "simulated hidden/visible paused until explicit resume"
+    },
+    {
+      "ed": "crazygames-basic",
+      "w": 800,
+      "h": 450,
+      "canvas": [
+        800,
+        450
+      ],
+      "languageReload": "preserved",
+      "sdkInterceptions": 0,
+      "sdkCalls": [],
+      "focusPolicy": "paused until explicit resume",
+      "visibility": "simulated hidden/visible paused until explicit resume"
+    },
+    {
+      "ed": "poki",
+      "w": 907,
+      "h": 510,
+      "mode": "mock",
+      "canvas": [
+        907,
+        510
+      ],
+      "languageReload": "preserved",
+      "sdkInterceptions": 2,
+      "sdkCalls": [
+        "init",
+        "loaded",
+        "start",
+        "stop",
+        "start",
+        "stop"
+      ],
+      "focusPolicy": "paused until explicit resume",
+      "visibility": "simulated hidden/visible paused until explicit resume"
+    },
+    {
+      "ed": "poki",
+      "w": 430,
+      "h": 932,
+      "mode": "blocked",
+      "touch": true,
+      "dpr": 2,
+      "canvas": [
+        430,
+        932
+      ],
+      "languageReload": "preserved",
+      "sdkInterceptions": 2,
+      "sdkCalls": [],
+      "focusPolicy": "paused until explicit resume",
+      "visibility": "simulated hidden/visible paused until explicit resume"
+    },
+    {
+      "ed": "poki",
+      "w": 907,
+      "h": 510,
+      "mode": "init-failed",
+      "canvas": [
+        907,
+        510
+      ],
+      "languageReload": "preserved",
+      "sdkInterceptions": 2,
+      "sdkCalls": [],
+      "focusPolicy": "paused until explicit resume",
+      "visibility": "simulated hidden/visible paused until explicit resume"
+    },
+    {
+      "ed": "html5",
+      "w": 390,
+      "h": 844,
+      "noStorage": true,
+      "canvas": [
+        390,
+        844
+      ],
+      "languageReload": "intentionally denied / playable",
+      "sdkInterceptions": 0,
+      "sdkCalls": [],
+      "focusPolicy": "paused until explicit resume",
+      "visibility": "simulated hidden/visible paused until explicit resume"
+    },
+    {
+      "ed": "html5",
+      "w": 430,
+      "h": 932,
+      "noStorage": true,
+      "sandbox": true,
+      "touch": true,
+      "dpr": 2,
+      "canvas": [
+        430,
+        932
+      ],
+      "languageReload": "intentionally denied / playable",
+      "sdkInterceptions": 0,
+      "sdkCalls": [],
+      "focusPolicy": "paused until explicit resume",
+      "visibility": "simulated hidden/visible paused until explicit resume"
+    }
+  ],
+  "cold": [],
+  "active": [],
+  "pageErrors": [],
+  "unapprovedRemoteRequests": [],
+  "limitations": "Local Chromium headless, desktop and touch emulation. SDK mocked or blocked. Hidden/visibility events deliberately simulated. Shared Linux and software renderer; CDP network/CPU throttle not physical devices or live portal. FPS refers to real game requestAnimationFrame callbacks, not display hardware; memory is a short snapshot, not leak proof."
+}

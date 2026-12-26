@@ -1,0 +1,212 @@
+{
+  "sha256": "1fd3b3f22f021ee3034b1b0d5ff7b491e1a2f4609575ffdd7d47efcde20f739d",
+  "passiveWrecks": 0,
+  "accurateHitCount": 32,
+  "wrongAngleWrecks": 0,
+  "durableHitDamageRange": [
+    2,
+    2
+  ],
+  "firstTargetSuccess": 32,
+  "firstTargetWreckRange": [
+    0.11666666666666665,
+    0.11666666666666665
+  ],
+  "firstTarget": [
+    {
+      "seed": 37311,
+      "wrecks": 1,
+      "first": 0.11666666666666665
+    },
+    {
+      "seed": 37334,
+      "wrecks": 1,
+      "first": 0.11666666666666665
+    },
+    {
+      "seed": 37357,
+      "wrecks": 1,
+      "first": 0.11666666666666665
+    },
+    {
+      "seed": 37380,
+      "wrecks": 1,
+      "first": 0.11666666666666665
+    },
+    {
+      "seed": 37403,
+      "wrecks": 1,
+      "first": 0.11666666666666665
+    },
+    {
+      "seed": 37426,
+      "wrecks": 1,
+      "first": 0.11666666666666665
+    },
+    {
+      "seed": 37449,
+      "wrecks": 1,
+      "first": 0.11666666666666665
+    },
+    {
+      "seed": 37472,
+      "wrecks": 1,
+      "first": 0.11666666666666665
+    },
+    {
+      "seed": 37495,
+      "wrecks": 1,
+      "first": 0.11666666666666665
+    },
+    {
+      "seed": 37518,
+      "wrecks": 1,
+      "first": 0.11666666666666665
+    },
+    {
+      "seed": 37541,
+      "wrecks": 1,
+      "first": 0.11666666666666665
+    },
+    {
+      "seed": 37564,
+      "wrecks": 1,
+      "first": 0.11666666666666665
+    },
+    {
+      "seed": 37587,
+      "wrecks": 1,
+      "first": 0.11666666666666665
+    },
+    {
+      "seed": 37610,
+      "wrecks": 1,
+      "first": 0.11666666666666665
+    },
+    {
+      "seed": 37633,
+      "wrecks": 1,
+      "first": 0.11666666666666665
+    },
+    {
+      "seed": 37656,
+      "wrecks": 1,
+      "first": 0.11666666666666665
+    },
+    {
+      "seed": 37679,
+      "wrecks": 1,
+      "first": 0.11666666666666665
+    },
+    {
+      "seed": 37702,
+      "wrecks": 1,
+      "first": 0.11666666666666665
+    },
+    {
+      "seed": 37725,
+      "wrecks": 1,
+      "first": 0.11666666666666665
+    },
+    {
+      "seed": 37748,
+      "wrecks": 1,
+      "first": 0.11666666666666665
+    },
+    {
+      "seed": 37771,
+      "wrecks": 1,
+      "first": 0.11666666666666665
+    },
+    {
+      "seed": 37794,
+      "wrecks": 1,
+      "first": 0.11666666666666665
+    },
+    {
+      "seed": 37817,
+      "wrecks": 1,
+      "first": 0.11666666666666665
+    },
+    {
+      "seed": 37840,
+      "wrecks": 1,
+      "first": 0.11666666666666665
+    },
+    {
+      "seed": 37863,
+      "wrecks": 1,
+      "first": 0.11666666666666665
+    },
+    {
+      "seed": 37886,
+      "wrecks": 1,
+      "first": 0.11666666666666665
+    },
+    {
+      "seed": 37909,
+      "wrecks": 1,
+      "first": 0.11666666666666665
+    },
+    {
+      "seed": 37932,
+      "wrecks": 1,
+      "first": 0.11666666666666665
+    },
+    {
+      "seed": 37955,
+      "wrecks": 1,
+      "first": 0.11666666666666665
+    },
+    {
+      "seed": 37978,
+      "wrecks": 1,
+      "first": 0.11666666666666665
+    },
+    {
+      "seed": 38001,
+      "wrecks": 1,
+      "first": 0.11666666666666665
+    },
+    {
+      "seed": 38024,
+      "wrecks": 1,
+      "first": 0.11666666666666665
+    }
+  ],
+  "durableHits": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+  ],
+  "method": "Controlled fixtures with no player movement, stationary foes except actual opening target. Wrong angle is 147.6° from the selected target. First-target test uses unmodified production spawn and a single aimed press."
+}
