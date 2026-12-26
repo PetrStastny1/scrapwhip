@@ -4,33 +4,33 @@
     "offline": {
       "path": "dist/index.html",
       "rootEntry": "index.html",
-      "sha256": "4851ea03c08f6ba37cdff333133cc6c49528604a5922fd4af04bb9250955e228",
-      "bytes": 976464,
-      "gzipBytes": 602336,
+      "sha256": "0088bd37dfeeb134f8022c2db66e93410a4bfd551fc8734c29bd11736659c847",
+      "bytes": 978048,
+      "gzipBytes": 602862,
       "externalSDK": null
     },
     "html5": {
       "path": "out/html5/index.html",
       "rootEntry": "index.html",
-      "sha256": "02e53f8b71354f1ece3ce15427e73ec3418d7e1a507237ab79d23c32ba1be2a4",
-      "bytes": 976460,
-      "gzipBytes": 602332,
+      "sha256": "078a477614a1c20eced1838510bbd295cd06b95377dab22f91217b5d44ac8175",
+      "bytes": 978044,
+      "gzipBytes": 602855,
       "externalSDK": null
     },
     "crazygames-basic": {
       "path": "out/crazygames-basic/index.html",
       "rootEntry": "index.html",
-      "sha256": "06a10dff0ffb6a79e0385f74bd670be73e2dc05f9785f83aebb73bdf864be886",
-      "bytes": 976482,
-      "gzipBytes": 602336,
+      "sha256": "0a690d4c42d0776db062ac47135eabf023ffbb0d92523710d7ff3a85b853a1e9",
+      "bytes": 978066,
+      "gzipBytes": 602870,
       "externalSDK": null
     },
     "poki": {
       "path": "out/poki/index.html",
       "rootEntry": "index.html",
-      "sha256": "a53ce9c9c8549a1ccda8da8f4160e75c4e7aedb8fdb9fc7a49bc51e68ba609e8",
-      "bytes": 976718,
-      "gzipBytes": 602428,
+      "sha256": "132f956a518e569e738c8aa1fea9ea35ab7348c9848306c60bc2956bff6b7214",
+      "bytes": 978302,
+      "gzipBytes": 603023,
       "externalSDK": "https://game-cdn.poki.com/scripts/v2/poki-sdk.js"
     }
   }
