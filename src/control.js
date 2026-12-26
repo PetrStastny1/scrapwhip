@@ -2,6 +2,7 @@ async function act(k){
  if(!k||blocked||state==='ad'||performance.now()<armed)return;
  if(k==='nitro'){openDrive();nitro[0]=true;return}
  motor.unlock();if(k!=='sound')motor.sound('tap');
+ if(typeof actV3==='function'&&actV3(k))return;
  switch(k){
  case 'sound':
    save.sound=!save.sound;soundState();motor.unlock();motor.sound('tap');persist();renderUI();return;
@@ -23,20 +24,20 @@ async function act(k){
  case 'next':
   if(SW.nextBout(game)){scene.set(game,save.reduce);go('ready')}return;
  case 'retry':
-  if(state==='end'&&bridge.canReward()){go('ad');await bridge.request()}
+  if(state==='end'&&bridge.canBreak?.()){go('ad');await bridge.request()}
   if(state==='pause')deposit(true);
-  start(game.mode);return;
+  if(game.contract)start(game.mode,game.seed,game.contract.id);else start(game.mode);return;
  case 'bonus':
-  if(state!=='end'||bonus!==0||!bridge.canReward()||game.duel||game.loot<1)return;
+  if(state!=='end'||bonus!==0||!bridge.canReward()||game.duel||game.contract||banked<1)return;
   go('ad');const awarded=await bridge.request(true);
   bonus=awarded?1:-1;
-  if(awarded){save.nuts+=game.loot;persist();motor.sound('buy')}
+  if(awarded){save.nuts+=banked;persist();motor.sound('buy')}
   state='end';renderUI();return;
  }
  if(k.startsWith('skin')&&state==='garage'){chosen=Number(k.slice(-1));renderUI()}
  if(k.startsWith('perk')&&state==='shop'){
   const key=game.offers[Number(k.slice(-1))];if(!key)return;
-  if(game.boss&&bridge.canReward()){go('ad');await bridge.request()}
+  if(game.boss&&bridge.canBreak?.()){go('ad');await bridge.request()}
   if(SW.upgrade(game,key)){scene.set(game,save.reduce);go('ready')}
  }
 }
@@ -76,7 +77,11 @@ const boostCodes=['ShiftLeft','ShiftRight','Space','Enter','NumpadEnter'];
 addEventListener('keydown',e=>{
  if(e.ctrlKey||e.altKey||e.metaKey||blocked)return;
  const code=e.code,driving=state==='ready'||state==='run';
+ if(state==='celebrate'&&['Enter','Escape','Space'].includes(code)){e.preventDefault();if(!e.repeat)go('end');return;}
  if(!driving&&e.target.closest?.('button')&&(code==='Space'||code==='Enter'))return;
+ if(driving&&(code==='KeyX'||code==='Slash')){
+  e.preventDefault();if(!e.repeat){openDrive();const id=game.duel&&code==='Slash'?1:0;requestThrow(id,game.cars[id].a,true)}return;
+ }
  if(driving&&(moves.includes(code)||boostCodes.includes(code))){
   e.preventDefault();if(e.repeat)return;openDrive();if(moves.includes(code)){mouse=null;keyChanged(code,true)}
   if(boostCodes.includes(code))nitro[keyPilot(code)]=true;
@@ -88,7 +93,7 @@ addEventListener('keydown',e=>{
    e.preventDefault()
  }else if(code==='Enter'||code==='Space'){
   e.preventDefault();
-  if(state==='home')act('solo');else if(state==='end')act('retry');else if(state==='bout')act('next');else if(state==='pause')act('resume');else if(state==='garage')act('equip')
+  if(state==='home')act('contract-next');else if(state==='end')act('retry');else if(state==='bout')act('next');else if(state==='pause')act('resume');else if(state==='garage')act('equip')
  }else if(state==='shop'&&/^Digit[123]$/.test(code)){act('perk'+(Number(code.slice(-1))-1))}
  else if(state==='garage'&&code.startsWith('Arrow')){act(code==='ArrowLeft'?'left':'right')}
  else if(code==='KeyM'&&state!=='ad')act('sound')
@@ -101,13 +106,8 @@ function keyAxis(id){
  y:(useWASD?key('KeyS')-key('KeyW'):0)+(useArrows?key('ArrowDown')-key('ArrowUp'):0)}
 }
 function keyChanged(code,down){
- const id=keyPilot(code);
- const prev=keyAxis(id);
+ // Direction keys only steer: heading changes no longer trigger attacks.
  if(down)keys.add(code);else keys.delete(code);
- const v=keyAxis(id);
- if(down&&(v.x||v.y)&&(v.x!==prev.x||v.y!==prev.y)){
-  requestThrow(id,Math.atan2(v.y,v.x),true);
- }
 }
 function requestThrow(id,angle,keyboard=false,target=null){
  if(!Number.isFinite(angle))return;
@@ -132,7 +132,7 @@ function atPoint(id,tx,ty,last){
 function updateStick(s,final=false){
  if(s.absolute){
   const moved=Math.hypot(s.tx-s.startX,s.ty-s.startY)>4.5;
-  s.moved||=moved;const held=performance.now()-s.downAt>=70;
+  s.moved||=moved;const held=performance.now()-s.downAt>=49;
   // Before an absolute hold receives pointer motion, drive toward the visible
   // world point. Once the pointer is actively steered, reproject the latest
   // position and let the car chase the user's current cursor direction.
@@ -192,7 +192,7 @@ for(const evt of ['pointercancel','lostpointercapture'])screenCanvas.addEventLis
 function sample(){
  const inputs=game.cars.map((p,id)=>{
    const v=keyAxis(id),has=v.x||v.y,a=pending[id],hover=id===0&&mouse&&!has;
-   const obj={...v,boost:nitro[id],repeat:!!has,fire:!!a,target:a?.target,aim:a?a.angle:has?Math.atan2(v.y,v.x):hover?atPoint(id,mouse.x,mouse.y,p.aim).angle:undefined};
+   const obj={...v,boost:nitro[id],repeat:false,fire:!!a,target:a?.target,aim:a?a.angle:has?Math.atan2(v.y,v.x):hover?atPoint(id,mouse.x,mouse.y,p.aim).angle:undefined};
    if(a&&!a.keyboard)obj.repeat=false;
    return obj
  });
@@ -229,18 +229,20 @@ function showroom(){
  q.save();q.scale(1,.48);
  for(let i=0;i<38;i++){q.rotate(SW.TAU/38);A.line(q,257,22,274,16,i%3===0?col:'#697b90',7)}q.restore();
  A.dot(q,0,15,168,'#081225cc',null,0,91);
- A.car(q,chosen,0,0,Math.PI-.42+Math.sin(t)*.32,5.3,true);q.restore()
+ A.car(q,chosen,0,0,Math.PI-.42+Math.sin(t)*.32,5.3,true,Progression.loadout(save).visualGrade);q.restore()
 }
 function draw(dt,now){
  if(state==='home'){
   if(!dirty&&(save.reduce||now-lastPaint<42))return;
   title.splash(ctx,W,H,pic.complete&&pic.naturalWidth?pic:null,W/H<1.08,false,save.reduce?0:menuTime)
+ }else if(['map','bosses','achievements'].includes(state)){
+  if(!dirty)return;title.field(ctx,W,H)
  }else if(state==='garage'){
   if(!dirty&&(save.reduce||now-lastPaint<38))return;
   if(dirty)title.field(ctx,W,H);showroom()
  }else if(game){
-  if(!dirty&&state!=='run')return;
-  scene.draw(ctx,W,H,L('en','cs'),{ready:state==='ready',touch:coarse,sticks:[...sticks.values()].filter(s=>!s.absolute),touchPoint:[...sticks.values()].find(s=>s.absolute&&!s.isMouse)?[...sticks.values()].find(s=>s.absolute&&!s.isMouse):null,clean:!['run','ready'].includes(state),htmlHUD:true},dt)
+  if(!dirty&&state!=='run'&&state!=='celebrate')return;
+  scene.draw(ctx,W,H,L('en','cs'),{ready:state==='ready',touch:coarse,sticks:[...sticks.values()].filter(s=>!s.absolute),touchPoint:[...sticks.values()].find(s=>s.absolute&&!s.isMouse)?[...sticks.values()].find(s=>s.absolute&&!s.isMouse):null,clean:!['run','ready','celebrate'].includes(state),htmlHUD:true},dt)
  }
  dirty=false;lastPaint=now
 }
@@ -250,21 +252,26 @@ function loop(ms){
   remainder+=dt;
   while(remainder>=1/120){
    SW.tick(game,sample());remainder-=1/120;scene.update(1/120);
-   if(game.state!=='run'){go(game.state);break}
+   if(game.state!=='run'){go(game.contract?.result?.won?'celebrate':game.state);break}
   }
   if(state==='run'){
    const p=game.cars[0];motor.drive(Math.hypot(p.vx,p.vy),p.boost>0,true)
   }
+ }
+ if(!document.hidden&&state==='celebrate'){
+  // Animate only presentation. Physics, objectives and time records are frozen.
+  scene.update(dt);dirty=true;
+  if(performance.now()>=celebrateUntil)go('end');
  }
  if(typeof updateHud==='function')updateHud();
  if(!document.hidden)draw(dt,ms);
  requestAnimationFrame(loop)
 }
 async function boot(){
- soundState();persist();
+ soundState();
  const sdk=bridge.init();
  resize();
  try{await Promise.all([document.fonts.load('italic 700 20px Racing'),document.fonts.load('700 20px Racing'),pic.decode()])}catch(e){}
- await sdk;go('home');requestAnimationFrame(loop)
+ await sdk;if(typeof hydratePortal==='function')await hydratePortal();else persist();go('home');requestAnimationFrame(loop)
 }
 boot();

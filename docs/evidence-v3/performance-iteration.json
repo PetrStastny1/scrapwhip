@@ -1,0 +1,173 @@
+{
+  "initial": {
+    "hash": "af3b56d15a79a9b636cc0f8d650d6ad3c3df73d96522326c27986d645877d496",
+    "cold": [
+      {
+        "interactiveMs": 1992,
+        "transferBytes": 873635
+      },
+      {
+        "interactiveMs": 1925,
+        "transferBytes": 873635
+      },
+      {
+        "interactiveMs": 1942,
+        "transferBytes": 873635
+      }
+    ],
+    "stress": [
+      {
+        "w": 907,
+        "h": 510,
+        "dpr": 1,
+        "cpu": 1,
+        "frames": 157,
+        "avgRafHz": 33.55,
+        "p95GapMs": 66.6,
+        "worstGapMs": 83.3,
+        "p95GameLoopMs": 36.9,
+        "p95InputToNextCallbackMs": 32.6,
+        "inputSamples": 16,
+        "heapStart": 3122352,
+        "heapEnd": 3576584,
+        "foesRange": [
+          9,
+          14
+        ],
+        "ballCount": 2,
+        "runSamples": 16,
+        "errors": []
+      },
+      {
+        "w": 390,
+        "h": 844,
+        "dpr": 2,
+        "cpu": 1,
+        "frames": 118,
+        "avgRafHz": 24.29,
+        "p95GapMs": 66.7,
+        "worstGapMs": 100,
+        "p95GameLoopMs": 32.8,
+        "p95InputToNextCallbackMs": 45.6,
+        "inputSamples": 16,
+        "heapStart": 3208700,
+        "heapEnd": 3646676,
+        "foesRange": [
+          4,
+          14
+        ],
+        "ballCount": 2,
+        "runSamples": 16,
+        "errors": []
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "dpr": 1,
+        "cpu": 4,
+        "frames": 75,
+        "avgRafHz": 11.1,
+        "p95GapMs": 183.4,
+        "worstGapMs": 233.4,
+        "p95GameLoopMs": 128.6,
+        "p95InputToNextCallbackMs": 171.5,
+        "inputSamples": 16,
+        "heapStart": 3514448,
+        "heapEnd": 3563032,
+        "foesRange": [
+          4,
+          14
+        ],
+        "ballCount": 2,
+        "runSamples": 16,
+        "errors": []
+      }
+    ]
+  },
+  "after_art_optimization": {
+    "hash": "a96627e0e8359675af2bec792b3ded1ec8bdebbb1ece1aacbe37559abe5c09b4",
+    "cold": [
+      {
+        "interactiveMs": 1943,
+        "transferBytes": 885811
+      },
+      {
+        "interactiveMs": 1967,
+        "transferBytes": 885811
+      },
+      {
+        "interactiveMs": 2004,
+        "transferBytes": 885811
+      }
+    ],
+    "stress": [
+      {
+        "w": 907,
+        "h": 510,
+        "dpr": 1,
+        "cpu": 1,
+        "frames": 214,
+        "avgRafHz": 55.33,
+        "p95GapMs": 33.4,
+        "worstGapMs": 50,
+        "p95GameLoopMs": 7.4,
+        "p95InputToNextCallbackMs": 7.7,
+        "inputSamples": 16,
+        "heapStart": 3135376,
+        "heapEnd": 3508484,
+        "foesRange": [
+          8,
+          14
+        ],
+        "ballCount": 2,
+        "runSamples": 16,
+        "errors": []
+      },
+      {
+        "w": 390,
+        "h": 844,
+        "dpr": 2,
+        "cpu": 1,
+        "frames": 173,
+        "avgRafHz": 39.39,
+        "p95GapMs": 33.4,
+        "worstGapMs": 50,
+        "p95GameLoopMs": 9.1,
+        "p95InputToNextCallbackMs": 9.8,
+        "inputSamples": 16,
+        "heapStart": 3205824,
+        "heapEnd": 3546088,
+        "foesRange": [
+          9,
+          14
+        ],
+        "ballCount": 2,
+        "runSamples": 16,
+        "errors": []
+      },
+      {
+        "w": 800,
+        "h": 450,
+        "dpr": 1,
+        "cpu": 4,
+        "frames": 78,
+        "avgRafHz": 12.52,
+        "p95GapMs": 150.1,
+        "worstGapMs": 183.2,
+        "p95GameLoopMs": 90.9,
+        "p95InputToNextCallbackMs": 93.4,
+        "inputSamples": 16,
+        "heapStart": 3234488,
+        "heapEnd": 3724940,
+        "foesRange": [
+          8,
+          14
+        ],
+        "ballCount": 2,
+        "runSamples": 16,
+        "errors": []
+      }
+    ]
+  },
+  "limits": "Pre-freeze builds, headless Linux with Chromium 159, not physical hardware; concurrent host workload variable. See performance-v3.cjs. Purpose: engineering iteration; final freeze measurement is separate."
+}

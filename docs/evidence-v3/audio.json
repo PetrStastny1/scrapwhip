@@ -1,0 +1,21 @@
+{
+  "version": "159.0.8154.112",
+  "sourceSha256": "f51c76ed1061166910f2c759d18e914edbab5da838731c833431086ec0fc037a",
+  "method": "Actual locally synthesized Web Audio graph to analyser in headless Chromium; not human listening or physical device speakers.",
+  "musicOnly": {
+    "rms": 0.0063256557967696315,
+    "peak": 0.05353455990552902
+  },
+  "fxOnly": {
+    "rms": 0.09060212643875559,
+    "peak": 0.4035656452178955
+  },
+  "hostMute": {
+    "rms": 0,
+    "peak": 0
+  },
+  "neither": {
+    "rms": 0,
+    "peak": 0
+  }
+}

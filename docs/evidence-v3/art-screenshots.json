@@ -1,0 +1,106 @@
+{
+  "artifact": "a96627e0e8359675af2bec792b3ded1ec8bdebbb1ece1aacbe37559abe5c09b4",
+  "browser": "159.0.8154.112",
+  "notes": "Actual client and controls. Local unlocked test save used only to select worlds. Emulation, not physical hardware.",
+  "errors": [],
+  "samples": [
+    {
+      "world": 1,
+      "id": "W01-03",
+      "mode": "desktop",
+      "name": "play-desktop-01.jpg",
+      "state": "run"
+    },
+    {
+      "world": 2,
+      "id": "W02-03",
+      "mode": "desktop",
+      "name": "play-desktop-02.jpg",
+      "state": "run"
+    },
+    {
+      "world": 3,
+      "id": "W03-03",
+      "mode": "desktop",
+      "name": "play-desktop-03.jpg",
+      "state": "run"
+    },
+    {
+      "world": 4,
+      "id": "W04-03",
+      "mode": "desktop",
+      "name": "play-desktop-04.jpg",
+      "state": "run"
+    },
+    {
+      "world": 5,
+      "id": "W05-03",
+      "mode": "desktop",
+      "name": "play-desktop-05.jpg",
+      "state": "run"
+    },
+    {
+      "world": 6,
+      "id": "W06-03",
+      "mode": "desktop",
+      "name": "play-desktop-06.jpg",
+      "state": "run"
+    },
+    {
+      "world": 7,
+      "id": "W07-03",
+      "mode": "desktop",
+      "name": "play-desktop-07.jpg",
+      "state": "run"
+    },
+    {
+      "world": 8,
+      "id": "W08-03",
+      "mode": "desktop",
+      "name": "play-desktop-08.jpg",
+      "state": "run"
+    },
+    {
+      "world": 9,
+      "id": "W09-03",
+      "mode": "desktop",
+      "name": "play-desktop-09.jpg",
+      "state": "run"
+    },
+    {
+      "world": 10,
+      "id": "W10-03",
+      "mode": "desktop",
+      "name": "play-desktop-10.jpg",
+      "state": "run"
+    },
+    {
+      "world": 1,
+      "id": "W01-03",
+      "mode": "portrait",
+      "name": "play-portrait-01.jpg",
+      "state": "run"
+    },
+    {
+      "world": 6,
+      "id": "W06-03",
+      "mode": "portrait",
+      "name": "play-portrait-06.jpg",
+      "state": "run"
+    },
+    {
+      "world": 9,
+      "id": "W09-03",
+      "mode": "portrait",
+      "name": "play-portrait-09.jpg",
+      "state": "run"
+    },
+    {
+      "world": 10,
+      "id": "W10-03",
+      "mode": "portrait",
+      "name": "play-portrait-10.jpg",
+      "state": "run"
+    }
+  ]
+}

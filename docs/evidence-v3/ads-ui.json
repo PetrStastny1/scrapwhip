@@ -1,0 +1,41 @@
+{
+  "browser": "159.0.8154.112",
+  "methods": "Real natural loss and player-triggered replay in extracted packages. Locally mocked vendor event; wait for its callback; no live inventory or upload.",
+  "results": [
+    {
+      "ed": "poki",
+      "sha": "4fd561c6952493457ba5187defafa0916ff0f65fc448e2f93f97ff1a6f9d57e5",
+      "status": "PASS",
+      "log": [
+        "start",
+        "stop",
+        "mid"
+      ],
+      "errors": [],
+      "unexpected": []
+    },
+    {
+      "ed": "crazygames-full",
+      "sha": "ffb442f9770e6049d18b7c30a1236eb860cf9d1af7c0c5360a0df4011a8f3ec1",
+      "status": "PASS",
+      "log": [
+        "start",
+        "stop",
+        "midgame"
+      ],
+      "errors": [],
+      "unexpected": []
+    },
+    {
+      "ed": "crazygames-basic",
+      "sha": "df080708cedad40ed86cd40d466f5958f57740d8c500118eb6a3c3ad82927eb2",
+      "status": "PASS",
+      "log": [
+        "start",
+        "stop"
+      ],
+      "errors": [],
+      "unexpected": []
+    }
+  ]
+}

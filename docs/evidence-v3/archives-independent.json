@@ -1,0 +1,86 @@
+[
+  {
+    "file": "Scrapwhip-3.0-Web.zip",
+    "bytes": 578110,
+    "zipSHA256": "bf6f45d9c9b4ab405afa2b7a578dd2d9730b09fb1bd11a71aef6e045bfa549e0",
+    "contents": [
+      "index.html"
+    ],
+    "htmlSHA256": "251fda0ab1316b9ffbb76aac2cb7fa9ca543e49786ee2b7db957da299c137a7a",
+    "edition": "html5",
+    "networkSDKOnly": [],
+    "CRC32": "17d04cda"
+  },
+  {
+    "file": "Scrapwhip-3.0-Itch.zip",
+    "bytes": 578106,
+    "zipSHA256": "ffcbec9dbd167ab72d817e5f68e192cfc362f21ba1d8be24fa821f31cabe9297",
+    "contents": [
+      "index.html"
+    ],
+    "htmlSHA256": "17cf08dc36ab73dfe8b38748583bdb442dd43fc94d8934d5304754107452cf90",
+    "edition": "itch",
+    "networkSDKOnly": [],
+    "CRC32": "7db5ebbf"
+  },
+  {
+    "file": "Scrapwhip-3.0-Poki.zip",
+    "bytes": 578451,
+    "zipSHA256": "dcc9ac3f0cc7767fbe2ad6c18aa874ea4d948427da5e90a3a7d337d690372024",
+    "contents": [
+      "index.html"
+    ],
+    "htmlSHA256": "4fd561c6952493457ba5187defafa0916ff0f65fc448e2f93f97ff1a6f9d57e5",
+    "edition": "poki",
+    "networkSDKOnly": [
+      "Poki"
+    ],
+    "CRC32": "29008db9"
+  },
+  {
+    "file": "Scrapwhip-3.0-CrazyGames-Basic.zip",
+    "bytes": 578538,
+    "zipSHA256": "961dbbba51e6f666e177e080fadcb2afcd1496860bdc07e62636574fdf868fc7",
+    "contents": [
+      "index.html"
+    ],
+    "htmlSHA256": "df080708cedad40ed86cd40d466f5958f57740d8c500118eb6a3c3ad82927eb2",
+    "edition": "crazygames-basic",
+    "networkSDKOnly": [
+      "CG"
+    ],
+    "CRC32": "854e1978"
+  },
+  {
+    "file": "Scrapwhip-3.0-CrazyGames-Full.zip",
+    "bytes": 578750,
+    "zipSHA256": "6fd08144ef5016bb738bcaa52d1349830a3a5d6afffd6cbdc3f866fa82a124be",
+    "contents": [
+      "index.html"
+    ],
+    "htmlSHA256": "ffb442f9770e6049d18b7c30a1236eb860cf9d1af7c0c5360a0df4011a8f3ec1",
+    "edition": "crazygames-full",
+    "networkSDKOnly": [
+      "CG"
+    ],
+    "CRC32": "0243b10d"
+  },
+  {
+    "file": "Scrapwhip-3.0-GameDistribution-TEST-ONLY.zip",
+    "bytes": 578989,
+    "zipSHA256": "fcf49f0da27f279797dceeef86c4cb23b31708048b909314e019bb6304878dcd",
+    "contents": [
+      "index.html"
+    ],
+    "htmlSHA256": "7859dd3671a1ef64fbdbd3a3cd290d405c4f4da984986878c3f89ccae1af4280",
+    "edition": "gamedistribution-test-only",
+    "networkSDKOnly": [],
+    "CRC32": "43c0b5b8"
+  },
+  {
+    "file": "Scrapwhip-3.0.html",
+    "bytes": 885816,
+    "htmlSHA256": "55f2894269302ed392c0bbe50908e7a7c6a6250dcc0250a79805b0b08975d06e",
+    "edition": "offline"
+  }
+]

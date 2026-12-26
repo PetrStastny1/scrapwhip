@@ -1,0 +1,476 @@
+[
+  {
+    "engine": "chromium",
+    "version": "159.0.8154.112",
+    "fixture": false,
+    "errors": [],
+    "externalRequests": [],
+    "checks": {
+      "home": true,
+      "pauseActuallyFreezes": true,
+      "arrowDrive": true,
+      "liveTouchSurvivesVisibleBlur": true,
+      "touchDrives": true,
+      "pagehideRequiresDeliberateResume": true,
+      "orientationKeepsRun": true,
+      "pauseButtonsInBounds": true,
+      "daily": true,
+      "duel": true
+    },
+    "exceptions": [],
+    "home": [
+      "lang",
+      "sound",
+      "music",
+      "contract-next",
+      "map",
+      "solo",
+      "daily",
+      "duel",
+      "training",
+      "bosses",
+      "achievements",
+      "garage"
+    ],
+    "touchDistance": 89.97,
+    "final": {
+      "state": "pause",
+      "mode": "solo",
+      "clock": 3.0666666666666584,
+      "wave": 1,
+      "hits": 0,
+      "hp": 6,
+      "energy": 0.015505373483733919,
+      "tension": 0.8064121971276608,
+      "x": -51.07894409078507,
+      "y": 132.90345331542298,
+      "ball": {
+        "x": -170.62726992041868,
+        "y": 173.7232228995973,
+        "vx": -17.121762488672076,
+        "vy": 35.289742606102976
+      },
+      "save": 0,
+      "stopped": false,
+      "ins": 0,
+      "keyboard": 0,
+      "hidden": false,
+      "map": 0,
+      "foes": 3,
+      "detached": false
+    },
+    "visibleButtons": [
+      {
+        "k": "lang",
+        "x": 693,
+        "y": 7,
+        "w": 44,
+        "h": 44,
+        "off": false
+      },
+      {
+        "k": "sound",
+        "x": 743,
+        "y": 7,
+        "w": 44,
+        "h": 44,
+        "off": false
+      },
+      {
+        "k": "music",
+        "x": 793,
+        "y": 7,
+        "w": 44,
+        "h": 44,
+        "off": false
+      },
+      {
+        "k": "resume",
+        "x": 215.5,
+        "y": 188.5625,
+        "w": 413,
+        "h": 48,
+        "off": false
+      },
+      {
+        "k": "retry",
+        "x": 215.5,
+        "y": 242.5625,
+        "w": 202.5,
+        "h": 46,
+        "off": false
+      },
+      {
+        "k": "home",
+        "x": 426,
+        "y": 242.5625,
+        "w": 202.5,
+        "h": 46,
+        "off": false
+      },
+      {
+        "k": "shake",
+        "x": 361,
+        "y": 294.5625,
+        "w": 122,
+        "h": 44,
+        "off": false
+      }
+    ],
+    "pass": true
+  },
+  {
+    "engine": "chromium",
+    "version": "159.0.8154.112",
+    "fixture": true,
+    "errors": [],
+    "externalRequests": [],
+    "checks": {
+      "home": true,
+      "visibleBlurDidNotPause": true,
+      "pauseActuallyFreezes": true,
+      "arrowDrive": true,
+      "liveTouchSurvivesVisibleBlur": true,
+      "touchDrives": true,
+      "pagehideRequiresDeliberateResume": true,
+      "orientationKeepsRun": true,
+      "pauseButtonsInBounds": true,
+      "daily": true
+    },
+    "exceptions": [],
+    "home": [
+      "lang",
+      "sound",
+      "music",
+      "contract-next",
+      "map",
+      "solo",
+      "daily",
+      "duel",
+      "training",
+      "bosses",
+      "achievements",
+      "garage"
+    ],
+    "touchDistance": 86,
+    "final": {
+      "state": "pause",
+      "mode": "solo",
+      "clock": 3.6666666666666563,
+      "wave": 1,
+      "hits": 1,
+      "hp": 7,
+      "energy": 0.01684578055720763,
+      "tension": 0.4186107889613,
+      "x": -55.99075936945256,
+      "y": 120.48603396956155,
+      "ball": {
+        "x": -164.40429352940927,
+        "y": 155.44981094748331,
+        "vx": -18.99173476998403,
+        "vy": 36.205477295783666
+      },
+      "save": 0,
+      "stopped": false,
+      "ins": 0,
+      "keyboard": 0,
+      "hidden": false,
+      "map": 0,
+      "foes": 2,
+      "detached": false
+    },
+    "visibleButtons": [
+      {
+        "k": "lang",
+        "x": 693,
+        "y": 7,
+        "w": 44,
+        "h": 44,
+        "off": false
+      },
+      {
+        "k": "sound",
+        "x": 743,
+        "y": 7,
+        "w": 44,
+        "h": 44,
+        "off": false
+      },
+      {
+        "k": "music",
+        "x": 793,
+        "y": 7,
+        "w": 44,
+        "h": 44,
+        "off": false
+      },
+      {
+        "k": "resume",
+        "x": 215.5,
+        "y": 166.5625,
+        "w": 413,
+        "h": 48,
+        "off": false
+      },
+      {
+        "k": "retry",
+        "x": 215.5,
+        "y": 220.5625,
+        "w": 202.5,
+        "h": 46,
+        "off": false
+      },
+      {
+        "k": "home",
+        "x": 426,
+        "y": 220.5625,
+        "w": 202.5,
+        "h": 46,
+        "off": false
+      },
+      {
+        "k": "shake",
+        "x": 361,
+        "y": 272.5625,
+        "w": 122,
+        "h": 44,
+        "off": false
+      }
+    ],
+    "pass": true
+  },
+  {
+    "engine": "firefox",
+    "version": "153.0",
+    "fixture": false,
+    "errors": [],
+    "externalRequests": [],
+    "checks": {
+      "home": true,
+      "pauseActuallyFreezes": true,
+      "arrowDrive": true,
+      "pagehideRequiresDeliberateResume": true,
+      "orientationKeepsRun": true,
+      "pauseButtonsInBounds": true,
+      "daily": true,
+      "duel": true
+    },
+    "exceptions": [],
+    "home": [
+      "lang",
+      "sound",
+      "music",
+      "contract-next",
+      "map",
+      "solo",
+      "daily",
+      "duel",
+      "training",
+      "bosses",
+      "achievements",
+      "garage"
+    ],
+    "final": {
+      "state": "pause",
+      "mode": "solo",
+      "clock": 2.116666666666662,
+      "wave": 1,
+      "hits": 1,
+      "hp": 7,
+      "energy": 0.0761093974719214,
+      "tension": 0.9647899413459449,
+      "x": -116.59433301646627,
+      "y": 2.336853756282117,
+      "ball": {
+        "x": -159.54708677989584,
+        "y": 121.9795767248038,
+        "vx": -48.7353156362602,
+        "vy": 71.95014922837542
+      },
+      "save": 0,
+      "stopped": false,
+      "ins": 0,
+      "keyboard": 0,
+      "hidden": false,
+      "map": 0,
+      "foes": 1,
+      "detached": false
+    },
+    "visibleButtons": [
+      {
+        "k": "lang",
+        "x": 648.7999877929688,
+        "y": 7.1999969482421875,
+        "w": 44,
+        "h": 44,
+        "off": false
+      },
+      {
+        "k": "sound",
+        "x": 698.7999877929688,
+        "y": 6.1999969482421875,
+        "w": 44,
+        "h": 44,
+        "off": false
+      },
+      {
+        "k": "music",
+        "x": 748.7999877929688,
+        "y": 7.1999969482421875,
+        "w": 44,
+        "h": 44,
+        "off": false
+      },
+      {
+        "k": "resume",
+        "x": 193.5,
+        "y": 218.56666564941406,
+        "w": 413,
+        "h": 48,
+        "off": false
+      },
+      {
+        "k": "retry",
+        "x": 193.5,
+        "y": 272.566650390625,
+        "w": 202.5,
+        "h": 46,
+        "off": false
+      },
+      {
+        "k": "home",
+        "x": 404,
+        "y": 272.566650390625,
+        "w": 202.5,
+        "h": 46,
+        "off": false
+      },
+      {
+        "k": "shake",
+        "x": 339.98333740234375,
+        "y": 324.566650390625,
+        "w": 120.01666259765625,
+        "h": 44,
+        "off": false
+      }
+    ],
+    "pass": true
+  },
+  {
+    "engine": "webkit",
+    "version": "26.5",
+    "fixture": false,
+    "errors": [],
+    "externalRequests": [],
+    "checks": {
+      "home": true,
+      "pauseActuallyFreezes": true,
+      "arrowDrive": true,
+      "pagehideRequiresDeliberateResume": true,
+      "orientationKeepsRun": true,
+      "pauseButtonsInBounds": true,
+      "daily": true,
+      "duel": true
+    },
+    "exceptions": [],
+    "home": [
+      "lang",
+      "sound",
+      "music",
+      "contract-next",
+      "map",
+      "solo",
+      "daily",
+      "duel",
+      "training",
+      "bosses",
+      "achievements",
+      "garage"
+    ],
+    "final": {
+      "state": "pause",
+      "mode": "solo",
+      "clock": 1.8416666666666626,
+      "wave": 1,
+      "hits": 0,
+      "hp": 7,
+      "energy": 0,
+      "tension": 0,
+      "x": -65.33738694022853,
+      "y": 0,
+      "ball": {
+        "x": -103.24813758814977,
+        "y": 38.86289341490793,
+        "vx": 0,
+        "vy": 0
+      },
+      "save": 0,
+      "stopped": false,
+      "ins": 0,
+      "keyboard": 0,
+      "hidden": false,
+      "map": 0,
+      "foes": 2,
+      "detached": false
+    },
+    "visibleButtons": [
+      {
+        "k": "lang",
+        "x": 693,
+        "y": 7,
+        "w": 44,
+        "h": 44,
+        "off": false
+      },
+      {
+        "k": "sound",
+        "x": 743,
+        "y": 7,
+        "w": 44,
+        "h": 44,
+        "off": false
+      },
+      {
+        "k": "music",
+        "x": 793,
+        "y": 7,
+        "w": 44,
+        "h": 44,
+        "off": false
+      },
+      {
+        "k": "resume",
+        "x": 215.5,
+        "y": 188.5625,
+        "w": 413,
+        "h": 48,
+        "off": false
+      },
+      {
+        "k": "retry",
+        "x": 215.5,
+        "y": 242.5625,
+        "w": 202.5,
+        "h": 46,
+        "off": false
+      },
+      {
+        "k": "home",
+        "x": 426,
+        "y": 242.5625,
+        "w": 202.5,
+        "h": 46,
+        "off": false
+      },
+      {
+        "k": "shake",
+        "x": 361.96875,
+        "y": 294.5625,
+        "w": 120.046875,
+        "h": 44,
+        "off": false
+      }
+    ],
+    "pass": true
+  }
+]

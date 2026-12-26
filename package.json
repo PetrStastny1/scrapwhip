@@ -1,1 +1,25 @@
-{"name":"scrapwhip","version":"2.0.1","private":true,"description":"Original local HTML5 arcade arena game","scripts":{"build":"node tools/build.cjs","verify:build":"node tools/verify-build.cjs","test:platform":"node --test tests/platform.test.cjs","test:core":"node tests/aim.cjs && node tests/input.cjs && node tests/smoke.cjs && node tests/balance.cjs && node tests/pause-lifecycle.cjs","test":"npm run test:platform && npm run test:core","package:games":"python3 tools/package.py games","package:source":"python3 tools/package.py source","package:all":"python3 tools/package.py all","qa:platform":"node tests/browser-platform.cjs"},"engines":{"node":">=20"}}
+{
+  "name": "scrapwhip",
+  "version": "3.0.0",
+  "private": true,
+  "description": "Scrapwhip 3 | mechanical chain-driving arcade",
+  "scripts": {
+    "build": "node tools/build.cjs",
+    "verify:build": "node tools/verify-build.cjs",
+    "test:platform": "node --test tests/platform.test.cjs tests/platform-v3.test.cjs",
+    "test:core": "node tests/physics-v3.cjs && node tests/progression-v3.cjs && node tests/campaign-playthrough.cjs && node tests/pause-lifecycle.cjs",
+    "test": "npm run test:platform && npm run test:core",
+    "package:games": "python3 tools/package.py games",
+    "package:source": "python3 tools/package.py source",
+    "package:all": "python3 tools/package.py all",
+    "qa:platform": "node tests/portals-v3-browser.cjs",
+    "build:gd": "node tools/build.cjs --gd-production",
+    "qa:audio": "node tests/audio-v3-browser.cjs",
+    "qa:perf": "node tests/performance-v3.cjs",
+    "test:legacy": "node tools/legacy-test.cjs",
+    "qa:soak": "node tests/stability-v3.cjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

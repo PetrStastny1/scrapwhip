@@ -134,3 +134,110 @@ function makeArena(A,zone,duel){
  }
  return surface;
 }
+
+// Commissioned circuits. The original salvage yard, glacial quarry and
+// container quay retain their detailed terrain; these seven are authored
+// independently around different ground construction AND peripheral machinery.
+// All static scenery is baked once per zone, never per animation frame.
+function contractArena(A,world,duel=false){
+ const legacy={0:0,3:1,4:2};
+ if(Object.hasOwn(legacy,world))return makeArena(A,legacy[world],duel);
+ const {make,box,path,dot,line,cuboid,Y,star,text}=A,{cos,sin,PI}=Math,tau=PI*2;
+ const layouts={
+  1:['#b97d51','#e8bf84','#81543c','#edcd8a','#f7e7b6','#b06848','#594b48'],
+  2:['#41545b','#738388','#293a46','#d78c59','#c1ccbb','#ad7754','#23313c'],
+  5:['#928b75','#cfc4a2','#606554','#dfaa46','#eee1ad','#9f8561','#424d49'],
+  6:['#64535c','#998278','#433c4b','#f4ac62','#ecc39a','#68505b','#322d3d'],
+  7:['#39405d','#65748b','#282b48','#ed91be','#a4e5e6','#565579','#201f38'],
+  8:['#737d68','#a4ab91','#4b5c53','#e7c889','#d4ddbf','#697568','#35463e'],
+  9:['#535879','#8994b0','#3a3b5a','#8cf0dc','#d0d5ed','#727793','#292c49']
+ };
+ const [base,hi,lo,accent,metal,wall,back]=layouts[world]||layouts[2],R=SW.rng(world*287+116);
+ const art=make(2032,1512),c=art.getContext('2d',{alpha:false}),X=duel?347:627,V=(duel?250:485)*Y;
+ c.translate(art.width/2,art.height/2);c.lineJoin='round';c.lineCap='round';
+ const poly=(x,y,n,rx,ry,fill,edge,l=1,phase=0)=>{let pts=[];for(let i=0;i<n;i++){let a=phase+i*tau/n;pts.push(x+cos(a)*rx,y+sin(a)*ry)}path(c,pts,fill,edge,l)};
+ const arc=(x,y,rx,ry,a,b,col,l)=>{c.beginPath();c.ellipse(x,y,rx,ry,0,a,b);c.strokeStyle=col;c.lineWidth=l;c.stroke()};
+ const triple=(x,y,u,v,col,w=4)=>{line(c,x+2,y+2,u+2,v+2,lo,w+3);line(c,x,y,u,v,col,w);line(c,x,y-.8,u,v-.8,metal+'b0',Math.max(.7,w*.3))};
+ const smear=(x,y,r,fill)=>{dot(c,x,y,r,fill,null,0,r*.47)};
+ const plates=(x,y,w,h,top=wall,height=12)=>{cuboid(c,x,y,w,h,height,top,lo,back,1.9);line(c,x-w/2+3,y-h/2-height+3,x+w/2-3,y-h/2-height+3,metal+'8d',1.25)};
+ function spot(x,y,r,col,light=.20){const g=c.createRadialGradient(x,y,0,x,y,r);g.addColorStop(0,col+Math.round(255*light).toString(16).padStart(2,'0'));g.addColorStop(1,col+'00');box(c,x-r,y-r,r*2,r*2,g)}
+ function stanchion(x,y){smear(x+3,y+1,19,lo+'70');plates(x,y,18,16,wall,5);triple(x,y-3,x,y-46,wall,5);box(c,x-11,y-56,22,10,lo,back,1.2,2);for(let n=0;n<3;n++)box(c,x-9+n*6.5,y-54,5,5,accent);if(world===7||world===9)spot(x,y-52,36,accent,.22)}
+ function rock(x,y,s,lit){c.save();c.translate(x,y);c.scale(s,s);
+  const pts=[-27,6,-29,-6,-16,-23,2,-29,21,-17,30,-1,22,12,-2,18,-16,13];path(c,pts,lo,back,1.7);
+  path(c,[-29,-6,-16,-23,2,-29,21,-17,6,-11,-5,-3,-16,-3],lit||hi);
+  path(c,[21,-17,30,-1,22,12,8,14,6,-11],wall);path(c,[-5,-3,6,-11,8,14,-2,18,-16,13],base);line(c,-15,-22,2,-28,metal+'88',1);c.restore()}
+ function tower(x,y,s=1){// power gantry / crane compressed to miniature perspective
+   c.save();c.translate(x,y);c.scale(s,s);smear(8,4,43,back+'80');plates(0,0,48,31,wall,7);
+   for(const k of [-1,1]){triple(k*17,-8,k*6,-94,wall,6);triple(k*15,-22,-k*11,-42,wall,3);triple(k*10,-46,-k*8,-66,metal,2)}
+   plates(0,-90,36,17,wall,5);triple(-38,-94,40,-94,accent,6);for(const q of [-36,0,36]){triple(q,-93,q,-109,wall,2);dot(c,q,-112,4,metal,lo,1,3)}c.restore()}
+ function stack(x,y,s,heat=false){c.save();c.translate(x,y);c.scale(s,s);smear(8,3,44,back+'78');plates(0,0,48,40,lo,8);
+  path(c,[-19,-10,-12,-81,12,-81,20,-10],wall,back,2);for(let j=0;j<5;j++){const h=-19-j*12;line(c,-17+j,h,17-j,h,lo,2);line(c,-16+j,h-.9,16-j,h-.9,metal+'85',1)}dot(c,0,-80,14,hi,back,2,7);dot(c,0,-81,10,heat?'#ffc271':lo,null,0,4);if(heat)spot(0,-81,28,'#ffb770',.25);c.restore()}
+ function derrick(x,y,s){c.save();c.translate(x,y);c.scale(s,s);smear(0,3,46,back+'80');plates(0,0,63,36,wall,8);for(let k of [-1,1])triple(k*22,-8,k*7,-66,accent,5);triple(-42,-69,45,-89,wall,8);for(let k=0;k<4;k++)triple(-31+k*16,-74-k*4,-18+k*16,-79-k*4,metal,1.3);triple(43,-90,43,-46,lo,1.7);c.restore()}
+ function billboard(x,y,s){c.save();c.translate(x,y);c.scale(s,s);for(let k of [-1,1])triple(k*24,0,k*24,-55,wall,5);plates(0,-47,75,27,lo,6);box(c,-34,-63,68,24,back,accent,1.7,3);for(let j=0;j<5;j++)path(c,[-27+j*12,-58,-19+j*12,-51,-27+j*12,-44,-21+j*12,-44,-13+j*12,-51,-21+j*12,-58],j%2?metal:accent);spot(0,-50,60,accent,.15);c.restore()}
+ function dome(x,y,s){c.save();c.translate(x,y);c.scale(s,s);smear(4,4,37,back+'80');plates(0,0,44,33,wall,9);dot(c,0,-20,26,hi,back,1.8,20);for(let j=-1;j<=1;j++){arc(0,-20,8+Math.abs(j)*8,19,-PI,0,lo,1.1);line(c,-24,-17+j*6,24,-17+j*6,wall,1.1)}triple(0,-36,0,-59,wall,2);lamp(0,-60);c.restore()}
+ function lamp(x,y){dot(c,x,y,4.0,lo,back,1,3);dot(c,x,y-1.6,2.4,accent)}
+ function pylon(x,y,s){c.save();c.translate(x,y);c.scale(s,s);smear(8,0,37,back+'90');for(let j=0;j<4;j++){const v=-7-j*13;poly(0,v,6,27-j*3,14-j,wall,back,1.4);poly(0,v-6,6,27-j*3,14-j,hi,back,1.3);arc(0,v-5,20-j*2,9-j*.6,0,PI,accent,1.9)}poly(0,-65,4,11,21,accent,back,1.6,PI/2);spot(0,-62,36,accent,.27);c.restore()}
+ // Every object placed here sits OUTSIDE the physical deck. Objectives and
+ // destructible items are drawn by the game inside the boundary.
+ box(c,-1020,-770,2040,1540,back);
+ for(let i=0;i<190;i++){const x=(R()-.5)*2040,y=(R()-.5)*1540,r=12+R()*85;smear(x,y,r,R()<.5?lo+'ab':hi+'19')}
+ for(let sid of [-1,1])for(let n=0;n<13;n++){
+  const x=-X+18+n*X*2/12,y=sid*(V+72+(n%3)*20),sc=.83+(n%4)*.13;
+  if(world===1){if(n%3===0)derrick(x,y,sc);else rock(x,y,sc*1.1)}
+  if(world===2){if(n%3===0)stack(x,y,sc,true);else if(n%3===1)tower(x,y,sc);else {plates(x,y,57,38,lo,19);for(let m=0;m<3;m++)triple(x-20,y-29+m*9,x+19,y-29+m*9,metal,2)}}
+  if(world===5){if(n%4===0)derrick(x,y,sc*1.15);else if(n%2===0){for(let j=0;j<3;j++)plates(x+j*5,y-j*4,61,13,wall,5)}else tower(x,y,sc*.68)}
+  if(world===6){rock(x,y,sc*1.4,n%3===0?'#dca571':hi);if(n%2===0){const u=x+17,v=y+12;spot(u,v,33,'#f8a35d',.5);line(c,u-12,v+3,u+10,v-3,'#f6b77c',3)}}
+  if(world===7){if(n%2===0)billboard(x,y,sc);else{plates(x,y,62,47,wall,21);for(let j=0;j<5;j++)box(c,x-22+j*11,y-12,5,10,j%2?metal:accent)}}
+  if(world===8){if(n%3===0)dome(x,y,sc);else if(n%3===1)tower(x,y,sc);else plates(x,y,58,27,wall,16)}
+  if(world===9){if(n%2)pylon(x,y,sc);else {plates(x,y,63,36,lo,12);for(let j=0;j<4;j++)triple(x-20+j*13,y-25,x-22+j*13,y-4,accent,2)}}
+ }
+ const gr=c.createLinearGradient(-X,-V,X,V);gr.addColorStop(0,hi);gr.addColorStop(.59,base);gr.addColorStop(1,lo);
+ c.save();c.beginPath();c.rect(-X,-V,2*X,2*V);c.clip();box(c,-X,-V,2*X,2*V,gr);
+ for(let n=0;n<1850;n++){const x=(R()-.5)*X*2,y=(R()-.5)*V*2,r=.55+R()**3*6;dot(c,x,y,r,n%3===0?metal+'2b':lo+'27',null,0,.4+r*.35)}
+ if(world===1){ // Wind-carved ripples, older tire trail crossing the dune.
+  for(let f=0;f<120;f++){const x=(R()-.5)*X*2,y=(R()-.5)*V*2,l=12+R()*78;arc(x,y,l,l*.22,-2.8,-1.15,lo+'5c',2.4);arc(x,y-1.6,l,l*.22,-2.8,-1.15,metal+'81',1.3)}
+  for(let i=-1;i<=1;i++)arc(-130,79,300+i*21,205+i*16,-2.8,1.23,lo+'48',5);
+ }else if(world===2){ // Cast steel press beds, recessed rollers and coal dust.
+  for(let i=-5;i<=5;i++){const x=i*149;line(c,x,-V,x,V,lo+'99',2.1);for(let j=-3;j<=3;j++){line(c,x,j*130,x+149,j*130,lo+'8c',2);dot(c,x+6,j*130+5,2.7,metal+'70',lo,1)}}
+  for(const s of [-1,1]){let y=s*V*.55;box(c,-X,y-13,X*2,26,lo+'70',lo+'a0',1.8);for(let i=-X;i<X;i+=29){box(c,i,y-10,15,20,hi+'70',lo+'90',1,2);line(c,i+4,y-8,i+4,y+8,metal+'73',1.2)}}
+ }else if(world===5){ // Incomplete slab outline, survey dimensions, chalk hatches.
+  for(let j=-4;j<=4;j++){let y=j*110;line(c,-X,y,X,y,lo+'78',2);for(let i=0;i<6;i++)line(c,-X+i*220+(j%2)*89,y,-X+i*220+(j%2)*89,y+110,lo+'76',2)}
+  c.setLineDash([12,6]);for(let m=-2;m<=2;m++)box(c,m*163-115,-V*.65,78,V*1.3,null,'#fff0c480',1.7);c.setLineDash([]);
+  for(let n=0;n<28;n++){let x=(R()-.5)*X*1.7,y=(R()-.5)*V*1.7;line(c,x-5,y,x+5,y,metal+'aa',1.8);line(c,x,y-5,x,y+5,metal+'aa',1.8)}
+ }else if(world===6){ // Basalt flows: shattered tessellations, warm fissures.
+  for(let y=-V-50,j=0;y<V+80;y+=78,j++)for(let x=-X-60;x<X+100;x+=104){const u=x+(j%2)*52;poly(u,y,6,59,46,null,lo+'8a',2,PI/6);if(R()<.12)line(c,u+47,y+24,u+3,y+45,'#e5a678a0',2.2)}
+  for(let f=0;f<18;f++){let x=(R()-.5)*X*2,y=(R()-.5)*V*2;for(let z=0;z<4;z++){let u=x+14+R()*33,v=y+R()*16-8;line(c,x,y,u,v,lo+'b0',4);line(c,x,y-.5,u,v-.5,'#f1ae778f',1.6);x=u;y=v}}
+ }else if(world===7){ // Crosswalk paint, lane arrows and manhole grooves.
+  for(const s of [-1,1]){const x=s*X*.64;box(c,x-6,-V,12,V*2,lo+'50');for(let n=-V;n<V;n+=72)box(c,x-2,n,4,34,metal+'a0');const y=s*V*.53;for(let m=-3;m<=3;m++)box(c,m*29-10,y-22,17,44,metal+'78')}
+  for(let k=0;k<21;k++){const x=(R()-.5)*X*1.85,y=(R()-.5)*V*1.85;dot(c,x,y,11,lo+'75',metal+'65',1,8);for(let r=-1;r<=1;r++)line(c,x-7,y+3*r,x+7,y+3*r,hi,1.2)}
+ }else if(world===8){ // Field airstrip with runway numbers and compass headings.
+  box(c,-128,-V,256,2*V,lo+'3b');for(let x of [-131,131])line(c,x,-V,x,V,metal+'ad',2.3);
+  for(let i=-V;i<V;i+=76)box(c,-2.5,i,5,30,metal+'a0');for(let f of [-1,1]){for(let n=-3;n<=3;n++)box(c,n*23-5,f*V*.7,10,37,metal+'85');text(c,f>0?'18':'36',0,f*V*.53,36,metal+'92')}
+ }else if(world===9){ // Ion tracks: offset hexagonal graphite inserts with busbars.
+  for(let j=-5;j<=5;j++)for(let i=-6;i<=6;i++){let x=i*112+(j%2)*56,y=j*73;poly(x,y,6,62,49,null,lo+'88',2,PI/6);if((i+j)%3===0)line(c,x-34,y-39,x+31,y-39,accent+'89',1.5)}
+  for(let s of [-1,1]){let y=s*V*.53;line(c,-X,y,X,y,lo+'99',7);line(c,-X,y,X,y,accent+'82',2);for(let q=-X;q<X;q+=59)box(c,q,y-4,7,8,metal+'b0',lo,1,1)}
+ }
+ // Each circuit gets its own flush manufacturer stamp, readable in grayscale.
+ c.save();c.scale(1,Y);const r=duel?89:119,n={1:3,2:4,5:4,6:6,7:8,8:12,9:6}[world]||7;
+ poly(0,0,n,r,r,lo+'25',metal+'8b',3,world%2?PI*.5:PI*.25);
+ poly(0,0,n,r*.87,r*.87,null,lo+'86',1.6,world%2?PI*.5:PI*.25);
+ let ink=metal+'85',edge=lo+'bb';
+ if(world===1){for(let k=-1;k<=1;k++){let x=k*25;path(c,[x-21,23,x,-28,x+21,23,x,8],ink,edge,1.3)}}
+ if(world===2){for(let s of [-1,1]){box(c,-36,s*22-5,72,10,ink);for(let j=0;j<5;j++)path(c,[-29+j*13,s*19,-24+j*13,s*8,-19+j*13,s*19],ink)}}
+ if(world===5){for(let s of [-1,1]){line(c,-44,s*23,44,-s*23,ink,7);line(c,-44,s*29,44,-s*17,edge,1.2)}}
+ if(world===6){path(c,[-45,28,-10,-28,6,-12,16,-24,42,28,21,18,5,22,-9,12],ink,edge,1.5)}
+ if(world===7){for(let j=-1;j<=1;j++)path(c,[-29+j*17,-24,-8+j*17,-24,21+j*17,0,-8+j*17,24,-29+j*17,24,0+j*17,0],ink,edge,1.1)}
+ if(world===8){star(c,0,0,48,4,ink,.23,PI/2,edge,1.3);dot(c,0,0,29,null,ink,2)}
+ if(world===9){for(let j=0;j<3;j++){c.save();c.rotate(j*tau/3);arc(0,0,48,16,0,tau,ink,3);c.restore()}dot(c,0,0,9,ink,edge,1.2)}
+ c.restore();
+ c.restore();
+ for(const sg of [-1,1]){
+  const y=sg*(V+11);for(let x=-X+28,i=0;x<X+30;x+=59,i++){
+   let col=i%4===0?accent:wall;plates(x,y,57,18,col,8);if(world===7||world===9)box(c,x-22,y-11,44,2.5,i%2?accent:metal);
+   else for(let j=0;j<3;j++)line(c,x-19+j*12,y-11,x-13+j*12,y-4,lo+'a9',2.6)
+  }
+  for(let j=-V+24;j<V+21;j+=50){plates(sg*(X+12),j,20,49,wall,7);lamp(sg*(X+13),j-7)}
+  for(let i of [-1,1])stanchion(sg*(X+42),i*(V+29));
+ }
+ return art
+}

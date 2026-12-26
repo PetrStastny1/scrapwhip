@@ -1,0 +1,197 @@
+{
+  "protocol": "paired-scrapwhip-v3-1",
+  "coreSHA256": "e812c74a33b2b1b526a6e7accb05f78090c4d19ceaa5fca2ea970beab952b9b5",
+  "legacyKeyboard": false,
+  "policySHA256": "f0428407a0bafa293c6b44244f13a21744b65d7493962f82dc6f62793cfb7ad9",
+  "mode": "solo",
+  "step": 0.008333333333333333,
+  "horizon": 900,
+  "n": 4,
+  "offset": 0,
+  "policies": {
+    "circle": {
+      "kind": "circle",
+      "runs": [
+        {
+          "seed": 826366247,
+          "completed": 0,
+          "wrecks": 7,
+          "survivedSeconds": 33.55,
+          "damage": 7,
+          "score": 1760,
+          "aliveAtCap": false,
+          "firstWreck": 0.933,
+          "hasNaN": false
+        },
+        {
+          "seed": 826470976,
+          "completed": 1,
+          "wrecks": 18,
+          "survivedSeconds": 68.125,
+          "damage": 9,
+          "score": 7540,
+          "aliveAtCap": false,
+          "firstWreck": 0.917,
+          "hasNaN": false
+        },
+        {
+          "seed": 826575705,
+          "completed": 2,
+          "wrecks": 28,
+          "survivedSeconds": 79.575,
+          "damage": 15,
+          "score": 8570,
+          "aliveAtCap": false,
+          "firstWreck": 0.808,
+          "hasNaN": false
+        },
+        {
+          "seed": 826680434,
+          "completed": 1,
+          "wrecks": 15,
+          "survivedSeconds": 76.2,
+          "damage": 13,
+          "score": 4480,
+          "aliveAtCap": false,
+          "firstWreck": 0.925,
+          "hasNaN": false
+        }
+      ],
+      "summary": {
+        "completed": 1,
+        "wrecks": 17,
+        "survivedSeconds": 64.362,
+        "damage": 11,
+        "score": 5587.5,
+        "aliveAtCap": 0,
+        "medianWaves": 1,
+        "maxWaves": 2,
+        "firstIn20": 4,
+        "firstWreckMedian": 0.925
+      }
+    },
+    "randomKeys": {
+      "kind": "randomKeys",
+      "runs": [
+        {
+          "seed": 826366247,
+          "completed": 2,
+          "wrecks": 31,
+          "survivedSeconds": 58.083,
+          "damage": 17,
+          "score": 8920,
+          "aliveAtCap": false,
+          "firstWreck": 7.025,
+          "hasNaN": false
+        },
+        {
+          "seed": 826470976,
+          "completed": 2,
+          "wrecks": 32,
+          "survivedSeconds": 62.875,
+          "damage": 19,
+          "score": 12240,
+          "aliveAtCap": false,
+          "firstWreck": 7.942,
+          "hasNaN": false
+        },
+        {
+          "seed": 826575705,
+          "completed": 0,
+          "wrecks": 6,
+          "survivedSeconds": 24.908,
+          "damage": 7,
+          "score": 1220,
+          "aliveAtCap": false,
+          "firstWreck": 2.183,
+          "hasNaN": false
+        },
+        {
+          "seed": 826680434,
+          "completed": 2,
+          "wrecks": 30,
+          "survivedSeconds": 51.15,
+          "damage": 13,
+          "score": 9530,
+          "aliveAtCap": false,
+          "firstWreck": 1.142,
+          "hasNaN": false
+        }
+      ],
+      "summary": {
+        "completed": 1.5,
+        "wrecks": 24.75,
+        "survivedSeconds": 49.254,
+        "damage": 14,
+        "score": 7977.5,
+        "aliveAtCap": 0,
+        "medianWaves": 2,
+        "maxWaves": 2,
+        "firstIn20": 4,
+        "firstWreckMedian": 7.025
+      }
+    },
+    "drift": {
+      "kind": "drift",
+      "runs": [
+        {
+          "seed": 826366247,
+          "completed": 14,
+          "wrecks": 394,
+          "survivedSeconds": 424.375,
+          "damage": 42,
+          "score": 267790,
+          "aliveAtCap": false,
+          "firstWreck": 0.492,
+          "hasNaN": false
+        },
+        {
+          "seed": 826470976,
+          "completed": 14,
+          "wrecks": 396,
+          "survivedSeconds": 420.142,
+          "damage": 46,
+          "score": 243730,
+          "aliveAtCap": false,
+          "firstWreck": 0.5,
+          "hasNaN": false
+        },
+        {
+          "seed": 826575705,
+          "completed": 15,
+          "wrecks": 430,
+          "survivedSeconds": 396.692,
+          "damage": 42,
+          "score": 298310,
+          "aliveAtCap": false,
+          "firstWreck": 0.492,
+          "hasNaN": false
+        },
+        {
+          "seed": 826680434,
+          "completed": 12,
+          "wrecks": 310,
+          "survivedSeconds": 315.108,
+          "damage": 44,
+          "score": 193390,
+          "aliveAtCap": false,
+          "firstWreck": 0.5,
+          "hasNaN": false
+        }
+      ],
+      "summary": {
+        "completed": 13.75,
+        "wrecks": 382.5,
+        "survivedSeconds": 389.079,
+        "damage": 43.5,
+        "score": 250805,
+        "aliveAtCap": 0,
+        "medianWaves": 14,
+        "maxWaves": 15,
+        "firstIn20": 4,
+        "firstWreckMedian": 0.5
+      }
+    }
+  },
+  "elapsedSeconds": 3.653
+}

@@ -1,37 +1,61 @@
 {
-  "revision": 2,
+  "revision": 3,
   "files": {
     "offline": {
       "path": "dist/index.html",
       "rootEntry": "index.html",
-      "sha256": "0088bd37dfeeb134f8022c2db66e93410a4bfd551fc8734c29bd11736659c847",
-      "bytes": 978048,
-      "gzipBytes": 602862,
+      "sha256": "55f2894269302ed392c0bbe50908e7a7c6a6250dcc0250a79805b0b08975d06e",
+      "bytes": 885816,
+      "gzipBytes": 576261,
       "externalSDK": null
     },
     "html5": {
       "path": "out/html5/index.html",
       "rootEntry": "index.html",
-      "sha256": "078a477614a1c20eced1838510bbd295cd06b95377dab22f91217b5d44ac8175",
-      "bytes": 978044,
-      "gzipBytes": 602855,
+      "sha256": "251fda0ab1316b9ffbb76aac2cb7fa9ca543e49786ee2b7db957da299c137a7a",
+      "bytes": 885812,
+      "gzipBytes": 576258,
+      "externalSDK": null
+    },
+    "itch": {
+      "path": "out/itch/index.html",
+      "rootEntry": "index.html",
+      "sha256": "17cf08dc36ab73dfe8b38748583bdb442dd43fc94d8934d5304754107452cf90",
+      "bytes": 885810,
+      "gzipBytes": 576255,
       "externalSDK": null
     },
     "crazygames-basic": {
       "path": "out/crazygames-basic/index.html",
       "rootEntry": "index.html",
-      "sha256": "0a690d4c42d0776db062ac47135eabf023ffbb0d92523710d7ff3a85b853a1e9",
-      "bytes": 978066,
-      "gzipBytes": 602870,
-      "externalSDK": null
+      "sha256": "df080708cedad40ed86cd40d466f5958f57740d8c500118eb6a3c3ad82927eb2",
+      "bytes": 886699,
+      "gzipBytes": 576655,
+      "externalSDK": "https://sdk.crazygames.com/crazygames-sdk-v3.js"
+    },
+    "crazygames-full": {
+      "path": "out/crazygames-full/index.html",
+      "rootEntry": "index.html",
+      "sha256": "ffb442f9770e6049d18b7c30a1236eb860cf9d1af7c0c5360a0df4011a8f3ec1",
+      "bytes": 887325,
+      "gzipBytes": 576879,
+      "externalSDK": "https://sdk.crazygames.com/crazygames-sdk-v3.js"
     },
     "poki": {
       "path": "out/poki/index.html",
       "rootEntry": "index.html",
-      "sha256": "132f956a518e569e738c8aa1fea9ea35ab7348c9848306c60bc2956bff6b7214",
-      "bytes": 978302,
-      "gzipBytes": 603023,
+      "sha256": "4fd561c6952493457ba5187defafa0916ff0f65fc448e2f93f97ff1a6f9d57e5",
+      "bytes": 886524,
+      "gzipBytes": 576578,
       "externalSDK": "https://game-cdn.poki.com/scripts/v2/poki-sdk.js"
+    },
+    "gamedistribution-test-only": {
+      "path": "out/gamedistribution-test-only/index.html",
+      "rootEntry": "index.html",
+      "sha256": "7859dd3671a1ef64fbdbd3a3cd290d405c4f4da984986878c3f89ccae1af4280",
+      "bytes": 888072,
+      "gzipBytes": 577107,
+      "externalSDK": null
     }
   }
 }

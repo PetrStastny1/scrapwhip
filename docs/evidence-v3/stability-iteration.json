@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-26T08:07:11.565Z",
+  "browser": "159.0.8154.112",
+  "sha256": "50426bf08e494c3ec8c265101eba2100b73ba7a5540bd55605151a9c948bb68d",
+  "wallSeconds": 121,
+  "inputs": 309,
+  "manualCycles": 14,
+  "restarts": 2,
+  "errors": [],
+  "unexpectedNetwork": [],
+  "samples": [
+    {
+      "wallSec": 0,
+      "state": "run",
+      "heapGCBytes": 2698428,
+      "backingStorageBytes": 434181,
+      "allRendererRSSBytes": 193277952
+    },
+    {
+      "wallSec": 10,
+      "state": "run",
+      "heapGCBytes": 3159156,
+      "backingStorageBytes": 434346,
+      "allRendererRSSBytes": 247296000
+    },
+    {
+      "wallSec": 20,
+      "state": "run",
+      "heapGCBytes": 3188124,
+      "backingStorageBytes": 434360,
+      "allRendererRSSBytes": 251961344
+    },
+    {
+      "wallSec": 30,
+      "state": "run",
+      "heapGCBytes": 3371840,
+      "backingStorageBytes": 434567,
+      "allRendererRSSBytes": 257716224
+    },
+    {
+      "wallSec": 40,
+      "state": "run",
+      "heapGCBytes": 3459372,
+      "backingStorageBytes": 434494,
+      "allRendererRSSBytes": 255762432
+    },
+    {
+      "wallSec": 50,
+      "state": "run",
+      "heapGCBytes": 3320940,
+      "backingStorageBytes": 434645,
+      "allRendererRSSBytes": 258195456
+    },
+    {
+      "wallSec": 60,
+      "state": "run",
+      "heapGCBytes": 3336084,
+      "backingStorageBytes": 434612,
+      "allRendererRSSBytes": 256958464
+    },
+    {
+      "wallSec": 70,
+      "state": "run",
+      "heapGCBytes": 3283476,
+      "backingStorageBytes": 434599,
+      "allRendererRSSBytes": 254443520
+    },
+    {
+      "wallSec": 80,
+      "state": "run",
+      "heapGCBytes": 3498676,
+      "backingStorageBytes": 434599,
+      "allRendererRSSBytes": 254828544
+    },
+    {
+      "wallSec": 90,
+      "state": "run",
+      "heapGCBytes": 3542516,
+      "backingStorageBytes": 434623,
+      "allRendererRSSBytes": 260374528
+    },
+    {
+      "wallSec": 100,
+      "state": "run",
+      "heapGCBytes": 3479428,
+      "backingStorageBytes": 434698,
+      "allRendererRSSBytes": 256692224
+    },
+    {
+      "wallSec": 110,
+      "state": "run",
+      "heapGCBytes": 3536020,
+      "backingStorageBytes": 434649,
+      "allRendererRSSBytes": 262025216
+    },
+    {
+      "wallSec": 121,
+      "state": "run",
+      "heapGCBytes": 3560612,
+      "backingStorageBytes": 434650,
+      "allRendererRSSBytes": 256991232
+    }
+  ],
+  "method": "Exact file, real-time desktop Chromium/Linux 800x450 DPR1, ordinary key/DOM inputs, forced-GC JS heap plus CDP renderer process RSS under Linux. No game-state override. A finite sample is not a leak proof, physical hardware test or multi-hour soak."
+}

@@ -1,0 +1,170 @@
+{
+  "date": "2026-12-26T08:07:32.107Z",
+  "browser": "159.0.8154.112",
+  "methods": "Offline file or extracted ZIP entry in nested local iframe; synthetic hidden events; desktop Linux Chromium mobile emulation. SDKs locally mocked or blocked, no external traffic, no physical iPhone.",
+  "results": [
+    {
+      "edition": "offline",
+      "mode": "normal",
+      "sha256": "55f2894269302ed392c0bbe50908e7a7c6a6250dcc0250a79805b0b08975d06e",
+      "bytes": 885816,
+      "requests": [],
+      "log": [],
+      "account": null,
+      "uncaughtErrors": [],
+      "consoleErrors": [],
+      "status": "PASS"
+    },
+    {
+      "edition": "html5",
+      "mode": "normal",
+      "sha256": "251fda0ab1316b9ffbb76aac2cb7fa9ca543e49786ee2b7db957da299c137a7a",
+      "bytes": 885812,
+      "requests": [],
+      "log": [],
+      "account": null,
+      "uncaughtErrors": [],
+      "consoleErrors": [],
+      "status": "PASS"
+    },
+    {
+      "edition": "itch",
+      "mode": "normal",
+      "sha256": "17cf08dc36ab73dfe8b38748583bdb442dd43fc94d8934d5304754107452cf90",
+      "bytes": 885810,
+      "requests": [],
+      "log": [],
+      "account": null,
+      "uncaughtErrors": [],
+      "consoleErrors": [],
+      "status": "PASS"
+    },
+    {
+      "edition": "crazygames-basic",
+      "mode": "normal",
+      "sha256": "df080708cedad40ed86cd40d466f5958f57740d8c500118eb6a3c3ad82927eb2",
+      "bytes": 886699,
+      "requests": [
+        "https://sdk.crazygames.com/crazygames-sdk-v3.js"
+      ],
+      "log": [
+        "init",
+        "load",
+        "loaded",
+        "start",
+        "stop",
+        "start",
+        "stop"
+      ],
+      "account": "guest/account switch and guest preference retained",
+      "uncaughtErrors": [],
+      "consoleErrors": [],
+      "status": "PASS"
+    },
+    {
+      "edition": "crazygames-full",
+      "mode": "normal",
+      "sha256": "ffb442f9770e6049d18b7c30a1236eb860cf9d1af7c0c5360a0df4011a8f3ec1",
+      "bytes": 887325,
+      "requests": [
+        "https://sdk.crazygames.com/crazygames-sdk-v3.js"
+      ],
+      "log": [
+        "init",
+        "load",
+        "loaded",
+        "start",
+        "stop",
+        "start",
+        "stop"
+      ],
+      "account": "guest/account switch and guest preference retained",
+      "uncaughtErrors": [],
+      "consoleErrors": [],
+      "status": "PASS"
+    },
+    {
+      "edition": "poki",
+      "mode": "normal",
+      "sha256": "4fd561c6952493457ba5187defafa0916ff0f65fc448e2f93f97ff1a6f9d57e5",
+      "bytes": 886524,
+      "requests": [
+        "https://game-cdn.poki.com/scripts/v2/poki-sdk.js"
+      ],
+      "log": [
+        "init",
+        "loaded",
+        "start",
+        "stop",
+        "start",
+        "stop"
+      ],
+      "account": null,
+      "uncaughtErrors": [],
+      "consoleErrors": [],
+      "status": "PASS"
+    },
+    {
+      "edition": "gamedistribution-test-only",
+      "mode": "normal",
+      "sha256": "7859dd3671a1ef64fbdbd3a3cd290d405c4f4da984986878c3f89ccae1af4280",
+      "bytes": 888072,
+      "requests": [],
+      "log": [],
+      "account": null,
+      "uncaughtErrors": [],
+      "consoleErrors": [],
+      "status": "PASS"
+    },
+    {
+      "edition": "poki",
+      "mode": "blocked",
+      "sha256": "4fd561c6952493457ba5187defafa0916ff0f65fc448e2f93f97ff1a6f9d57e5",
+      "bytes": 886524,
+      "requests": [
+        "https://game-cdn.poki.com/scripts/v2/poki-sdk.js"
+      ],
+      "log": [],
+      "account": null,
+      "uncaughtErrors": [],
+      "consoleErrors": [
+        {
+          "text": "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector",
+          "url": "https://game-cdn.poki.com/scripts/v2/poki-sdk.js"
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "edition": "crazygames-full",
+      "mode": "blocked",
+      "sha256": "ffb442f9770e6049d18b7c30a1236eb860cf9d1af7c0c5360a0df4011a8f3ec1",
+      "bytes": 887325,
+      "requests": [
+        "https://sdk.crazygames.com/crazygames-sdk-v3.js"
+      ],
+      "log": [],
+      "account": null,
+      "uncaughtErrors": [],
+      "consoleErrors": [
+        {
+          "text": "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector",
+          "url": "https://sdk.crazygames.com/crazygames-sdk-v3.js"
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "edition": "html5",
+      "mode": "storage-denied",
+      "sha256": "251fda0ab1316b9ffbb76aac2cb7fa9ca543e49786ee2b7db957da299c137a7a",
+      "bytes": 885812,
+      "requests": [],
+      "log": [],
+      "account": null,
+      "uncaughtErrors": [],
+      "consoleErrors": [],
+      "status": "PASS"
+    }
+  ]
+}

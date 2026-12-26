@@ -18,18 +18,25 @@ const cars=[
  ['Hauler','#558395','#304562','#ff7149'],
  ['Mad Axle','#ff422f','#a51034','#151933'],
  ['Icebreaker','#087adf','#163fa1','#adffff'],
- ['Nightfall','#2d254d','#09112b','#ff339f']
+ ['Nightfall','#2d254d','#09112b','#ff339f'],
+ ['Rivet King','#e6a14a','#92502b','#f4e3ba'],
+ ['Kiln Hauler','#e87f65','#9c413a','#f7dda4'],
+ ['Switchback','#9bfae5','#15978f','#193944'],
+ ['Event Horizon','#c7a6ff','#6942ad','#e3ffff']
 ];
 const perks=[
- ['mass',3,'HEAVY METAL','HEAVY METAL','Ball size +25%; active strikes +1 damage','Koule o 25 % větší; aktivní švihy +1 k zásahu','ball'],
- ['cable',3,'LONG REACH','DELŠÍ DOSAH','Chain reach +20%','Dosah řetězu +20 %','chain'],
- ['motor',3,'OVERDRIVE','VYŠŠÍ OTÁČKY','Throw rate +24%','Frekvence švihů +24 %','bolt'],
+ ['mass',3,'HEAVY METAL','HEAVY METAL','Ball mass +17%; size +11%','Hmotnost +17 %, velikost +11 %','ball'],
+ ['cable',3,'LONG REACH','DELŠÍ DOSAH','Chain reach +15%','Dosah řetězu +15 %','chain'],
+ ['motor',3,'OVERDRIVE','VYŠŠÍ OTÁČKY','Corner torque +13%','Síla švihu v zatáčce +13 %','bolt'],
  ['armor',3,'ROLL CAGE','PANCÍŘ','Max health +2 and repair 2','Max. zdraví +2 a oprava 2','shield'],
  ['turbo',3,'FAST REFILL','TURBO','Boost recharges 22% faster','Nitro se dobíjí o 22 % rychleji','boost'],
  ['twin',1,'DOUBLE TROUBLE','DVOJITÁ RÁNA','Add a second wrecking ball','Přidá druhou demoliční kouli','twin'],
  ['repair',9,'PIT STOP','OPRAVA','Repair all damage now','Okamžitě obnoví celé zdraví','heart'],
  ['storm',2,'SHOCKWAVE','RÁZOVÁ VLNA','Wrecks damage nearby cars','Vraky poškodí okolní auta','burst'],
  ['ram',2,'BULL BAR','BERANIDLO','Nitro ram deals +3 damage','Náraz s nitrem má sílu +3','car'],
+ ['ratchet',2,'SLIP CLUTCH','VOLNOBĚŽKA','Slack cable loses 22% less speed','Povolené lano ztrácí o 22 % méně rychlosti','chain'],
+ ['servo',2,'FLICK SERVO','SERVO ŠVIHU','An aimed release guides momentum for longer','Puštění déle usměrňuje roztočenou kouli','bolt'],
+ ['dynamo',2,'IMPACT DYNAMO','RÁZOVÉ DYNAMO','A critical chain hit recharges nitro','Kritický zásah koulí dobije nitro','boost'],
  ['loot',2,'SALVAGE','MAGNET','Bigger magnet and 50% more nuts','Větší magnet a o 50 % víc matic','nut']
 ];
 const weather=[['DUST PIT','PÍSEČNÁ JÁMA'],['ICE QUARRY','LEDOVÝ LOM'],['NIGHT DOCKS','NOČNÍ DOKY']];
@@ -42,10 +49,14 @@ function pilot(x,y,dir,skin,id){
  return {x,y,id,a:dir,skin,r:29,vx:0,vy:0,dx:0,dy:0,hp:7,max:7,immune:0,boost:0,charge:1,skid:0,
  perks:Object.fromEntries(perks.map(e=>[e[0],0])),orbit:dir+Math.PI,speed:3.85,reach:112,br:22,balls:[],spin:0,spike:0};
 }
-function create(mode='solo',seed=234,skin=0,emit=()=>{}){
+function create(mode='solo',seed=234,skin=0,emit=()=>{},loadout=null){
  let g={mode,seed,random:rng(seed),emit,clock:0,age:0,wave:1,map:0,score:0,loot:0,hits:0,chain:0,peak:0,multi:1,streak:0,
  state:'run',cars:[pilot(0,0,-.36,skin,0)],shots:[],foes:[],stuff:[],debris:[],drops:[],mines:[],flash:0,pace:1,rem:90,
  offers:[],kills:0,shake:0,freeze:0,rings:[],serial:1,duel:mode==='duel',daily:mode==='daily',win:[0,0],bout:1,winner:-1};
+ if(loadout&&!g.duel&&!g.daily){
+  const p=g.cars[0];p.spec={...loadout};p.ballType=loadout.ball||'iron';p.chainType=loadout.chain||'stock';
+  p.max=p.hp=clip(Math.round(Number(loadout.hp)||7),3,18);
+ }
  if(g.daily){g.map=(seed>>>5)%3;g.cars[0].perks[['motor','twin','mass','storm','cable'][seed%5]]=1;g.cars[0].hp=g.cars[0].max=9}
  if(g.duel)g.cars.push(pilot(0,0,Math.PI,skin===1?2:1,1));
  arena(g);return g;
@@ -57,7 +68,7 @@ function arena(g){
  if(!g.daily)g.map=d?(g.bout-1)%3:Math.floor((g.wave-1)/3)%3;
  for(let k of g.cars){
    k.x=d?(k.id?173:-173):0;k.y=0;k.px=k.x;k.py=k.y;k.a=d?k.id*Math.PI:-.36;k.orbit=k.a+Math.PI;k.vx=k.vy=k.dx=k.dy=k.boost=k.skid=0;
-   if(d){k.hp=k.max=4}k.immune=d?.75:1.55;k.charge=1;k.speed=3.85;k.spin=0;k.balls=[];chain(g,k,0);
+   if(d){k.hp=k.max=4}k.immune=d?.75:1.55;k.charge=1;k.speed=3.85;k.spin=0;k.slip=0;k.balls=[];chain(g,k,0);
  }
  function item(x,y,type){g.stuff.push({x,y,type,r:type==='barrel'?16:20})}
  if(d){for(let i of [-1,1]){item(i*241,i*149,'box');item(-i*81,i*158,'box')}return}
@@ -108,85 +119,110 @@ function edge(g,k){
  if(hyp(x-p.x,y-p.y)<210){x=p.x>=0?-405:405;y=p.y>=0?-243:243}
  spawn(g,k,x,y)
 }
-function reachFor(g,p){
- return (g.duel?151:187)*(1+.20*p.perks.cable)*(p.boost>0?1.12:1)
-}
-const ease=t=>t*t*(3-2*t);
+// A point mass in world space with a unilateral (slack/taut) constraint.
+// The hitch transfers velocity only when the cable is taut. Slack stores no
+// magic attack charge. Reversing past the ball preserves its actual momentum.
+// No input or timer can launch a stationary ball. All units are arcade pixels.
+const spec=(p,k,l=.30,h=3)=>clip(Number(p.spec?.[k])||1,l,h);
+function reachFor(g,p){return (g.duel?116:132)*(1+.15*p.perks.cable)*spec(p,'chainLength')}
 function chain(g,p,dt){
- // Steering drags a weighted cable, while a deliberate attack draws the mass
- // into a short wind-up and takes it through a visible, curved strike arc.
- // Only the outward portion is armed. The endpoint remains the selected ray
- // even if the body turns or reverses while the mass follows through.
- const q=p.perks;
- p.ax=p.x;p.ay=p.y;
- p.reach=reachFor(g,p);p.br=(g.duel?23:28)*(1+.25*q.mass);
- if(!dt){
-  p.power=false;p.swing=null;p.cooldown=0;p.buffer=null;p.held=0;
-  p.orbit=p.a+Math.PI;p.omega=0;p.length=p.reach*.68;p.sweep=1;p.aim=p.a;p.sight=0;p.lastInput=null;p.hitDuringSwing=new Set();p.passiveHits=new Set();
- }
- const s=p.swing;
- let u=cos(p.orbit)*p.length,v=sin(p.orbit)*p.length;
- p.power=false;p.strikeForce=0;
- if(s){
-   if(s.target&&!s.impact){const dx=s.target.x-p.x,dy=s.target.y-p.y;if(hyp(dx,dy)>34){const a=ang(dy,dx);if(Math.abs(turn(s.a,a))<.8)s.a=a;p.aim=s.a;}}
-   s.t+=dt*(1+.13*q.motor);
-   const t=s.t,pull=.050,snap=.111;
-   if(t<pull){
-    const f=ease(clip(t/pull,0,1));
-    p.orbit=s.from+turn(s.from,s.a+s.side*.72)*f;
-    p.length=s.length+(Math.min(32,p.reach*.27)-s.length)*f;
-   }else{
-    const f=clip((t-pull)/snap,0,1),e=1-(1-f)**1.55;
-    p.orbit=s.a+s.side*.72*(1-ease(f));
-    p.length=Math.min(32,p.reach*.27)+(p.reach-Math.min(32,p.reach*.27))*e;
-    p.power=true;p.strikeForce=1;
-    if(f>=1&&!s.impact){s.impact=true;g.emit('snap',{x:clip(p.x+cos(p.orbit)*p.length,-g.limitX+p.br,g.limitX-p.br),y:clip(p.y+sin(p.orbit)*p.length,-g.limitY+p.br,g.limitY-p.br),a:s.a})}
-    if(t>=.234){p.swing=null;p.omega=-s.side*3.35;p.sweep=-s.side}
+ const q=p.perks,kind=p.ballType||'iron',chainKind=p.chainType||'stock';
+ const reach=reachFor(g,p)*(kind==='yo-yo'?(p.flick>0?.66:.97):1),r=(g.duel?21:23)*spec(p,'ballRadius')*(1+.11*q.mass);
+ p.ax=p.x-cos(p.a)*10;p.ay=p.y-sin(p.a)*10;p.reach=reach;p.br=r;
+ if(!dt){p.cooldown=0;p.sight=0;p.flick=0;p.aim=p.a;p.held=0;p.crit=0;p.tension=0;p.energy=0;p.drift=0;p.contacts=new Map();p.swing=p.buffer=null;}
+ p.power=false;p.strikeForce=0;p.energy=0;p.tension=0;
+ const count=Math.min(3,1+(kind==='twin'?1:0)+(q.twin?1:0));
+ for(let i=0;i<count;i++){
+  const heading=p.a+Math.PI+(i?i*2*Math.PI/count:0);
+  let b=p.balls[i];
+  if(!b){const l=reach*(i?.90:.76);b=p.balls[i]={x:p.ax+cos(heading)*l,y:p.ay+sin(heading)*l,vx:0,vy:0,trail:[],cool:0};}
+  b.px=b.x;b.py=b.y;b.r=r*(i?.88:1);b.kind=kind;
+  const mass=spec(p,'ballMass')*(1+.17*q.mass)*(i?.88:1);
+  // A finite rear axle and drivetrain impart torque through angular change
+  // as the driver carves a corner. No prescribed ball position or strike arc.
+  const relx=b.x-p.ax,rely=b.y-p.ay,d0=hyp(relx,rely)||1;
+  const nx=relx/d0,ny=rely/d0,taut=clip((d0/reach-.62)/.30,0,1);
+  const speed=hyp(p.vx,p.vy),drag=.62*spec(p,'chainDamping')*(1-.22*q.ratchet*(1-taut))/Math.sqrt(mass);
+  if(dt){
+   const damp=Math.exp(-dt*drag);b.vx*=damp;b.vy*=damp;
+   const carve=(p.turnRate||0)*speed*taut;
+   const torque=clip(carve,-1250,1250)*.60*spec(p,'spin')*(1+.13*q.motor)/Math.sqrt(mass);
+   b.vx+=-ny*torque*dt;b.vy+=nx*torque*dt;
+   // A skilled guide pulse turns EXISTING velocity, never increases its magnitude.
+   if(p.flick>0&&hyp(b.vx,b.vy)>96){
+    const target=p.flickTarget;const f=target?ang(target.y-b.y,target.x-b.x):p.guide;
+    const a=ang(b.vy,b.vx),d=clip(turn(a,f),-dt*5.2,dt*5.2),v=hyp(b.vx,b.vy);
+    b.vx=cos(a+d)*v;b.vy=sin(a+d)*v;
    }
-   u=cos(p.orbit)*p.length;v=sin(p.orbit)*p.length;
- }else if(dt){
-   const speed=hyp(p.vx,p.vy),ahead=speed>10?ang(p.vy,p.vx):p.a;
-   let da=turn(p.orbit,ahead+Math.PI);
-   if(Math.abs(da)>2.94&&Math.abs(p.omega)>1)da=Math.sign(p.omega)*Math.abs(da);
-   p.omega+=dt*(da*29-p.omega*7.7);
-   p.orbit+=p.omega*dt;
-   const rest=p.reach*(.70+.08*Math.min(1,speed/240)+.12*Math.min(1,Math.abs(p.omega)*.14));
-   p.length+=(rest-p.length)*clip(dt*6.8,0,1);
-   u=cos(p.orbit)*p.length;v=sin(p.orbit)*p.length;
-   // A passive cable is neither a static weapon nor an automatic damage aura.
-   // Only forceful drift arcs contact enemies; tow-speed alone doesn't arm it.
-   if(speed>150&&Math.abs(p.omega)>3.65)p.strikeForce=clip((Math.abs(p.omega)-1.4)/4.3,0,.8);
+   const speedCap=705,sp=hyp(b.vx,b.vy);
+   if(sp>speedCap){b.vx*=speedCap/sp;b.vy*=speedCap/sp}
+   b.x+=b.vx*dt;b.y+=b.vy*dt;
+   let dx=b.x-p.ax,dy=b.y-p.ay,dist=hyp(dx,dy)||1,ux=dx/dist,uy=dy/dist;
+   const stretch=chainKind==='elastic'?.07:0;
+   // A short compliant band absorbs impulses; all variants have a hard
+   // maximum length. Only outward relative velocity is removed at the limit.
+   if(stretch&&dist>reach){
+    const dv=(dist-reach)*110*dt;b.vx-=ux*dv;b.vy-=uy*dv;
+   }
+   const lim=reach*(1+stretch);
+   if(dist>lim){b.x=p.ax+ux*lim;b.y=p.ay+uy*lim;
+    const outward=(b.vx-p.vx)*ux+(b.vy-p.vy)*uy;
+    if(outward>0){b.vx-=outward*ux;b.vy-=outward*uy;
+     const recoil=outward*clip(mass*.035/spec(p,'mass'),.012,.11);
+     p.dx+=ux*recoil;p.dy+=uy*recoil;
+    }
+   }
+   // The car body deflects the ball instead of letting it tunnel through its hood.
+   const cx=b.x-p.x,cy=b.y-p.y,dc=hyp(cx,cy)||1,min=p.r+b.r*.68;
+   if(dc<min){const ex=cx/dc,ey=cy/dc;b.x=p.x+ex*min;b.y=p.y+ey*min;
+    const inward=(b.vx-p.vx)*ex+(b.vy-p.vy)*ey;
+    if(inward<0){b.vx-=1.1*inward*ex;b.vy-=1.1*inward*ey;}
+   }
+   const lx=g.limitX-b.r,ly=g.limitY-b.r;
+   if(Math.abs(b.x)>lx){const n=Math.sign(b.x);b.x=n*lx;if(b.vx*n>0)b.vx*=-.39}
+   if(Math.abs(b.y)>ly){const n=Math.sign(b.y);b.y=n*ly;if(b.vy*n>0)b.vy*=-.39}
+  }
+  const v=hyp(b.vx,b.vy),radius=hyp(b.x-p.ax,b.y-p.ay);
+  const cross=Math.abs((b.vy-p.vy)*nx-(b.vx-p.vx)*ny);
+  b.tension=clip((radius/reach-.75)/.25,0,1);
+  b.kinetic=.5*mass*v*v;b.speed=v;
+  // HUD energy is normalized kinetic energy (not a rechargeable mana meter).
+  b.energy=clip(b.kinetic/(.5*315*315),0,1.7);
+  b.force=clip((v*Math.sqrt(mass)-94)/238,0,1.8);
+  b.active=b.energy>.82&&v>195;b.a=ang(b.y-p.ay,b.x-p.ax);
+  if(!dt||(g.ticks||0)%2===0){b.trail.push([b.x,b.y]);if(b.trail.length>9)b.trail.shift()}
+  p.energy=Math.max(p.energy,b.energy);p.tension=Math.max(p.tension,b.tension);
+  p.strikeForce=Math.max(p.strikeForce,b.force);p.power||=b.active;
+  if(!i){p.orbit=b.a;p.length=radius;p.omega=((b.vy-p.vy)*nx-(b.vx-p.vx)*ny)/Math.max(28,radius);p.spin=cross}
  }
- for(let i=0;i<1+q.twin;i++){
-  const sign=i?-1:1,r=p.br;
-  const x=clip(p.ax+u*sign,-g.limitX+r,g.limitX-r),y=clip(p.ay+v*sign,-g.limitY+r,g.limitY-r);
-  let b=p.balls[i];if(!b)b=p.balls[i]={x,y,trail:[],cool:0};
-  b.px=b.x;b.py=b.y;b.vx=(x-b.x)/(dt||1);b.vy=(y-b.y)/(dt||1);b.x=x;b.y=y;b.r=r;b.a=p.orbit+i*Math.PI;b.force=p.strikeForce;b.active=p.power;
-  if((g.ticks||0)%2===0){b.trail.push([x,y]);if(b.trail.length>8)b.trail.shift()}
- }
- if(!p.swing&&!p.power&&!p.strikeForce)p.passiveHits.clear();
+ p.balls.length=count;
+ p.flick=Math.max(0,p.flick-dt);p.crit=Math.max(0,p.crit-dt);
+ if((g.ticks||0)%120===0)for(const [id,t] of p.contacts)if(t<g.clock-2)p.contacts.delete(id);
+ p.physicsClock=g.clock;
 }
-function lash(g,p,a,target=null){
- if(target&&hyp(target.x-p.x,target.y-p.y)>18)a=ang(target.y-p.y,target.x-p.x);
- const side=Math.sign(sin(p.orbit-a))||p.sweep;
- p.swing={a,x:cos(p.orbit)*p.length,y:sin(p.orbit)*p.length,from:p.orbit,length:p.length,t:0,side,target};
- p.hitDuringSwing.clear();p.passiveHits.clear();
- p.cooldown=.48/(1+.24*p.perks.motor);p.reload=p.cooldown;p.buffer=null;p.sight=.27;
- p.aim=a;p.held=1.03/(1+.24*p.perks.motor);
- g.emit('whip',p)
-}
-// Swept tip against the opponent's swept center; no frame-dependent tunneling.
+// Closest approach of two swept disks, including fast crossing targets.
 function ballTouches(b,e){
  const x=b.px-(e.px??e.x),y=b.py-(e.py??e.y),vx=(b.x-e.x)-x,vy=(b.y-e.y)-y,d=vx*vx+vy*vy;
  const t=d>1e-10?clip(-(x*vx+y*vy)/d,0,1):0;
  return (x+t*vx)**2+(y+t*vy)**2<=(b.r+e.r)**2;
 }
 function cableContact(p,e,id){
- const touching=p.balls.some(b=>ballTouches(b,e));
- if(!touching){p.passiveHits.delete(id);return 0;}
- if(p.power){if(p.hitDuringSwing.has(id))return 0;p.hitDuringSwing.add(id);p.passiveHits.add(id);return 2+p.perks.mass+(p.boost>0?1:0);}
- if(p.strikeForce>.31&&!p.passiveHits.has(id)){p.passiveHits.add(id);return 1;}
- return 0;
+ const time=p.physicsClock||0;
+ if((p.contacts.get(id)??-10)>time)return 0;
+ let best=0,win=null;
+ for(const b of p.balls){
+  if(b.speed<93||!ballTouches(b,e))continue;
+  const rel=hyp(b.vx-(e.vx||0),b.vy-(e.vy||0));
+  const energy=Math.sqrt(2*b.kinetic)*clip(rel/Math.max(1,b.speed),.48,1.26);
+  if(energy>best){best=energy;win=b;}
+ }
+ if(best<119)return 0;
+ p.contacts.set(id,time+(p.ballType==='spike'?.28:.49));p.lastHitSpeed=best;
+ p.lastImpactCritical=best>306;if(p.lastImpactCritical){p.crit=.35;p.charge=Math.min(1,p.charge+.085*p.perks.dynamo);}
+ // Transfer momentum on impact. Armored foes and heavy bodies absorb more.
+ const retain=e.k===3?.79:e.k===2?.84:.915;win.vx*=retain;win.vy*=retain;
+ const dmg=1+Math.floor(Math.max(0,best-145)/85);
+ return Math.max(1,Math.min(11,Math.round((dmg+(p.ballType==='spike'&&e.k===2?2:0))*spec(p,'damage'))));
 }
 function walls(g,p){
  const x=g.limitX-p.r,y=g.limitY-p.r;
@@ -194,7 +230,7 @@ function walls(g,p){
  if(Math.abs(p.y)>y){p.y=clip(p.y,-y,y);p.dy=-Math.sign(p.y)*Math.max(33,Math.abs(p.vy)*.43);p.vy=0}
 }
 function drive(g,p,input,dt){
- const rawX=Number.isFinite(input.x)?input.x:0,rawY=Number.isFinite(input.y)?input.y:0,div=Math.max(1,hyp(rawX,rawY)),x=rawX/div,y=rawY/div,len=hyp(x,y),ice=g.map===1;
+ const rawX=Number.isFinite(input.x)?input.x:0,rawY=Number.isFinite(input.y)?input.y:0,div=Math.max(1,hyp(rawX,rawY)),x=rawX/div,y=rawY/div,len=hyp(x,y),ice=g.contract?g.contract.level?.world===3&&g.contract.hazards.some(h=>hyp(h.x-p.x,h.y-p.y)<73):g.map===1;
  p.px=p.x;p.py=p.y;
  p.immune=Math.max(0,p.immune-dt);p.boost=Math.max(0,p.boost-dt);p.cooldown=Math.max(0,p.cooldown-dt);
  p.sight=Math.max(0,p.sight-dt);p.held=Math.max(0,p.held-dt);
@@ -202,36 +238,34 @@ function drive(g,p,input,dt){
  const facing=len>.035?ang(y,x):p.a;
  const diff=turn(p.a,facing);
  // Travel follows input from the very first step. Only the body artwork eases into a skid.
- const t=diff*(1-Math.exp(-dt*38));
+ const t=diff*(1-Math.exp(-dt*25*spec(p,'handling')));
  p.a+=t;p.skid+=(t/dt-p.skid)*dt*9;
  if(input.boost&&p.charge>=1){p.boost=.42;p.charge=0;p.immune=Math.max(p.immune,.53);g.emit('boost',p)}
- const v=p.boost>0?427:len>.035?Math.min(1,len)*238:0;
- const grip=ice?.64:.91;
- const amount=1-Math.pow(1-grip,dt*120);
- p.vx+=(v*cos(facing)-p.vx)*amount;p.vy+=(v*sin(facing)-p.vy)*amount;
+ const v=p.boost>0?415:len>.035?Math.min(1,len)*265:0;
+ const speedMul=spec(p,'speed'),grip=spec(p,'grip'),mass=spec(p,'mass'),acc=spec(p,'accel');
+ const targetV=v*speedMul*(p.boost>0?spec(p,'boost'):1);
+ const prevA=hyp(p.vx,p.vy)>17?ang(p.vy,p.vx):facing;
+ const rate=(len>.035||p.boost>0?(ice?6.8:10.8)*acc*grip:8.6*grip)/Math.sqrt(mass);
+ const smooth=1-Math.exp(-dt*(p.slip>0?2.4:rate));p.slip=Math.max(0,(p.slip||0)-dt);
+ p.vx+=(targetV*cos(facing)-p.vx)*smooth;p.vy+=(targetV*sin(facing)-p.vy)*smooth;
  if(Math.abs(p.vx)<.05)p.vx=0;if(Math.abs(p.vy)<.05)p.vy=0;
+ const nowA=hyp(p.vx,p.vy)>18?ang(p.vy,p.vx):prevA;
+ p.turnRate=clip(turn(prevA,nowA)/dt,-12,12);
+ p.drift=clip(Math.abs(sin(turn(nowA,facing)))*hyp(p.vx,p.vy)/160,0,1);
  p.x+=(p.vx+p.dx)*dt;p.y+=(p.vy+p.dy)*dt;p.dx*=1-dt*9;p.dy*=1-dt*9;walls(g,p);
  const aimed=Number.isFinite(input.aim),a=aimed?input.aim:facing;
  if(aimed||len>.035){p.aim=a;p.sight=.075}
- const next=input.fire||(input.repeat&&p.held<=0&&len>.035);
- if(next){
-  // The second arrow in a diagonal chord may arrive one frame after the first.
-  if(p.swing&&p.swing.t<.055&&input.repeat){p.swing.a=a;p.aim=a}
-  else p.buffer={a,target:Number.isFinite(input.target?.x)&&Number.isFinite(input.target?.y)?{x:input.target.x,y:input.target.y}:null,ttl:.5}
- }
- if(p.buffer){
-  if(p.buffer.target){const dx=p.buffer.target.x-p.x,dy=p.buffer.target.y-p.y;if(hyp(dx,dy)>20)p.buffer.a=ang(dy,dx);}
-  p.buffer.ttl-=dt;
-  if(p.cooldown<=.00001)lash(g,p,p.buffer.a,p.buffer.target);
-  else if(p.buffer.ttl<=0)p.buffer=null
+ if(input.fire&&p.cooldown<=0&&p.balls.some(b=>b.speed>96)){
+  p.flick=.135+.04*p.perks.servo;p.guide=a;p.flickTarget=Number.isFinite(input.target?.x)&&Number.isFinite(input.target?.y)?{x:input.target.x,y:input.target.y}:null;
+  p.cooldown=.38;p.sight=.18;g.emit('whip',p);
  }
  chain(g,p,dt);
  if(hyp(p.vx,p.vy)>60&&(g.ticks%5===0))g.emit('trail',p)
 }
 function hurt(g,p,source,force=215){
- if(g.daily||g.duel||g.mode==='solo'){
+ if(g.state==='run'){
   if(p.immune>0||p.hp<=0)return;
-  p.hp--;p.immune=g.duel?1.24:1.56;
+  p.hp--;g.damageTaken=(g.damageTaken||0)+1;p.immune=g.duel?1.24:1.56;
   g.comboTime=0;g.chain=0;g.multi=1;g.flash=.29;g.shake=Math.max(g.shake,8);g.freeze=.018;
   const a=ang(p.y-source.y,p.x-source.x);p.dx=cos(a)*force;p.dy=sin(a)*force;
   g.emit('hurt',p)
@@ -328,16 +362,39 @@ function bots(g,dt){
   walls(g,f);
   if(f.entry>.27)continue;
   if(f.cool<=0){const force=cableContact(p,f,f.id);if(force){const hit=ang(f.y-p.y,f.x-p.x);
-   if(f.k===2&&!p.power){f.blink=.16;f.cool=.18;f.dx=cos(hit)*62;f.dy=sin(hit)*62;g.emit('shield',f);}
-   else strike(g,f,force,hit,!p.power);
+   if(f.k===2&&p.lastHitSpeed<175&&p.ballType!=='spike'){f.blink=.16;f.cool=.18;f.dx=cos(hit)*62;f.dy=sin(hit)*62;g.emit('shield',f);}
+   else {
+    strike(g,f,force,hit);
+    if(p.lastImpactCritical){g.emit('critical',{x:f.x,y:f.y,id:f.id,speed:p.lastHitSpeed});if((g.lastImpactSlow??-3)<g.clock-.40){g.impactSlow=.09;g.lastImpactSlow=g.clock}}
+    if(p.ballType==='arc'||p.ballType==='blast'&&p.lastImpactCritical){
+     const rr=p.ballType==='arc'?115:145;let left=p.ballType==='arc'?2:5;
+     g.emit('nova',{x:f.x,y:f.y,r:rr});
+     for(const neb of g.foes)if(left&&neb!==f&&!neb.dead&&hyp(neb.x-f.x,neb.y-f.y)<rr){strike(g,neb,p.ballType==='arc'?1:2,ang(neb.y-f.y,neb.x-f.x),true);left--}
+    }
+   }
   }}
   if(f.dead)continue;
   if(collide(p,f)){
    const a=ang(f.y-p.y,f.x-p.x);
    if(p.boost>0)strike(g,f,2+3*p.perks.ram,a);
-   else if(f.stun<=0&&p.immune<=0)hurt(g,p,f);
+   else if(f.stun<=0){
+    // Crumple a LIGHT scout's nose only with a square, high-relative-speed
+    // impact. Side hits and armored targets require a properly moving ball.
+    const facing=cos(p.a-a),closing=p.vx*cos(a)+p.vy*sin(a);
+    const relative=closing-f.vx*cos(a)-f.vy*sin(a);
+    if(f.k===0&&!f.ram&&closing>196&&relative>234&&facing>.91){
+     strike(g,f,1,a,true);p.slip=.20;p.vx*=.37;p.vy*=.37;
+    }else if(p.immune<=0)hurt(g,p,f)
+   }
    if(!f.dead){
-    punch(g,f,f.k===3?154:296,a);
+    // A body-to-body collision no longer shoves the rival dead ahead
+    // indefinitely. The car glances off and its trailing mass continues
+    // through the original line: novice steering can earn a cable hit.
+    const impact=hyp(p.vx,p.vy),side=f.side||1;
+    if(impact>105){const glance=a+side*Math.PI/2,travel=Math.min(500,impact*1.65);
+     p.vx=cos(glance)*travel;p.vy=sin(glance)*travel;p.dx=p.dy=0;p.slip=.51;
+     punch(g,f,f.k===3?40:100,a-side*.65);f.stun=.16;
+    }else punch(g,f,f.k===3?154:296,a);
     const sep=p.r+f.r+2-hyp(f.x-p.x,f.y-p.y);
     f.x+=cos(a)*sep;f.y+=sin(a)*sep;walls(g,f)
    }
@@ -346,7 +403,7 @@ function bots(g,dt){
  g.foes=g.foes.filter(f=>!f.dead);
 }
 function upgradeOptions(g){
- const p=g.cars[0];let list=perks.filter(([k,max])=>p.perks[k]<max&&(k!=='repair'||p.hp<=3||(g.wave%2===0&&p.max-p.hp>=2))&&(k!=='twin'||g.wave>=2));
+ const p=g.cars[0];let list=perks.filter(([k,max])=>p.perks[k]<max&&(!['ratchet','servo','dynamo'].includes(k)||g.wave>=3)&&(k!=='repair'||p.hp<=3||(g.wave%2===0&&p.max-p.hp>=2))&&(k!=='twin'||g.wave>=2));
  let opts=[];
  function add(k){if(list.some(v=>v[0]===k)){opts.push(k);list=list.filter(v=>v[0]!==k)}}
  if(p.hp<=3)add('repair');
@@ -372,6 +429,7 @@ function collect(g,drop){
 }
 function tick(g,inputs,dt=1/120){
  if(g.state!=='run')return;
+ if(g.impactSlow>0){g.impactSlow=Math.max(0,g.impactSlow-dt);dt*=.54}
  if(g.daily){g.rem=Math.max(0,g.rem-dt);if(g.rem<.00001){g.rem=0;g.state='end';g.emit('finish',g);return}}
  if(g.freeze>0){g.freeze-=dt; if(!inputs.some(v=>v&&(v.fire||v.boost||v.x||v.y)))return;g.freeze=0}
  g.clock+=dt;g.age+=dt;g.quiet+=dt;g.ticks=(g.ticks||0)+1;
@@ -385,6 +443,7 @@ function tick(g,inputs,dt=1/120){
    else if(body){const a=ang(car.y-o.y,car.x-o.x),q=Math.max(0,car.r+o.r-hyp(car.x-o.x,car.y-o.y));car.x+=cos(a)*q*.4;car.y+=sin(a)*q*.4;walls(g,car);}
  }
  g.stuff=g.stuff.filter(o=>!o.dead);
+ if(g.contract&&typeof Campaign!=='undefined'){Campaign.step(g,dt);return}
  if(g.duel){
    const b=g.cars[1];
    if(g.age>16){g.limitX=Math.max(144,347-(g.age-16)*9);g.limitY=Math.max(103,250-(g.age-16)*6.5)}
@@ -438,7 +497,7 @@ function tick(g,inputs,dt=1/120){
   const dis=hyp(p.x-d.x,p.y-d.y);
   if(dis<30){
     collect(g,d);d.dead=true
-  }else if(dis<134+82*p.perks.loot||d.t>5){
+  }else if(dis<134+82*p.perks.loot+(p.ballType==='magnet'?140:0)||d.t>5){
     const t=Math.min(1,dt*480/dis);d.x+=(p.x-d.x)*t;d.y+=(p.y-d.y)*t
   }
  }
@@ -449,5 +508,5 @@ function tick(g,inputs,dt=1/120){
  }
 }
 function nextBout(g){if(g.state!=='bout')return false;g.bout++;arena(g);return true}
-return {create,perks,cars,weather,upgrade,tick,rng,nextBout,clip,TAU};
+return {create,perks,cars,weather,upgrade,tick,rng,nextBout,clip,TAU,contact:cableContact,spawn,smash,ballTouches};
 })();

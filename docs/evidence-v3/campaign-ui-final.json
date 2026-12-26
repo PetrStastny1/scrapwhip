@@ -1,0 +1,1810 @@
+{
+  "input": "synthetic DOM pointer steering, actual interface; speed-scaled accumulator and original 120Hz steps",
+  "sourceSHA256": "251fda0ab1316b9ffbb76aac2cb7fa9ca543e49786ee2b7db957da299c137a7a",
+  "mult": 46,
+  "runs": [
+    {
+      "i": 0,
+      "attempt": 0,
+      "state": "end",
+      "clock": 1.0083333333333322,
+      "id": "W01-01",
+      "done": 1,
+      "result": {
+        "won": true,
+        "stars": 3,
+        "seconds": 1.01,
+        "score": 588,
+        "reason": "clear"
+      },
+      "saveRecords": 1,
+      "stars": 3
+    },
+    {
+      "i": 1,
+      "attempt": 0,
+      "state": "end",
+      "clock": 2.866666666666659,
+      "id": "W01-02",
+      "done": 3,
+      "result": {
+        "won": true,
+        "stars": 3,
+        "seconds": 2.87,
+        "score": 930,
+        "reason": "clear"
+      },
+      "saveRecords": 2,
+      "stars": 6
+    },
+    {
+      "i": 2,
+      "attempt": 0,
+      "state": "end",
+      "clock": 6.900000000000133,
+      "id": "W01-03",
+      "done": 3,
+      "result": {
+        "won": true,
+        "stars": 3,
+        "seconds": 6.9,
+        "score": 955,
+        "reason": "clear"
+      },
+      "saveRecords": 3,
+      "stars": 9
+    },
+    {
+      "i": 3,
+      "attempt": 0,
+      "state": "end",
+      "clock": 3.408333333333324,
+      "id": "W01-04",
+      "done": 2,
+      "result": {
+        "won": true,
+        "stars": 3,
+        "seconds": 3.41,
+        "score": 977,
+        "reason": "clear"
+      },
+      "saveRecords": 4,
+      "stars": 12
+    },
+    {
+      "i": 4,
+      "attempt": 0,
+      "state": "end",
+      "clock": 7.416666666666825,
+      "id": "W01-05",
+      "done": 3,
+      "result": {
+        "won": true,
+        "stars": 2,
+        "seconds": 7.42,
+        "score": 983,
+        "reason": "clear"
+      },
+      "saveRecords": 5,
+      "stars": 14
+    },
+    {
+      "i": 5,
+      "attempt": 0,
+      "state": "end",
+      "clock": 6.066666666666758,
+      "id": "W01-06",
+      "done": 3,
+      "result": {
+        "won": true,
+        "stars": 3,
+        "seconds": 6.07,
+        "score": 1333,
+        "reason": "clear"
+      },
+      "saveRecords": 6,
+      "stars": 17
+    },
+    {
+      "i": 6,
+      "attempt": 0,
+      "state": "end",
+      "clock": 5.316666666666721,
+      "id": "W01-07",
+      "done": 3,
+      "result": {
+        "won": true,
+        "stars": 3,
+        "seconds": 5.32,
+        "score": 992,
+        "reason": "clear"
+      },
+      "saveRecords": 7,
+      "stars": 20
+    },
+    {
+      "i": 7,
+      "attempt": 0,
+      "state": "end",
+      "clock": 10.391666666666717,
+      "id": "W01-08",
+      "done": 4,
+      "result": {
+        "won": true,
+        "stars": 2,
+        "seconds": 10.39,
+        "score": 1296,
+        "reason": "clear"
+      },
+      "saveRecords": 8,
+      "stars": 22
+    },
+    {
+      "i": 8,
+      "attempt": 0,
+      "state": "end",
+      "clock": 9.00000000000013,
+      "id": "W01-09",
+      "done": 4,
+      "result": {
+        "won": true,
+        "stars": 3,
+        "seconds": 9,
+        "score": 1329,
+        "reason": "clear"
+      },
+      "saveRecords": 9,
+      "stars": 25
+    },
+    {
+      "i": 9,
+      "attempt": 0,
+      "state": "end",
+      "clock": 10.466666666666713,
+      "id": "W01-10",
+      "done": 2,
+      "result": {
+        "won": true,
+        "stars": 2,
+        "seconds": 10.47,
+        "score": 1906,
+        "reason": "clear"
+      },
+      "saveRecords": 10,
+      "stars": 27
+    },
+    {
+      "i": 10,
+      "attempt": 0,
+      "state": "end",
+      "clock": 3.1749999999999914,
+      "id": "W02-01",
+      "done": 3,
+      "result": {
+        "won": true,
+        "stars": 3,
+        "seconds": 3.17,
+        "score": 916,
+        "reason": "clear"
+      },
+      "saveRecords": 11,
+      "stars": 30
+    },
+    {
+      "i": 11,
+      "attempt": 0,
+      "state": "end",
+      "clock": 8.12500000000018,
+      "id": "W02-02",
+      "done": 3,
+      "result": {
+        "won": true,
+        "stars": 3,
+        "seconds": 8.13,
+        "score": 1126,
+        "reason": "clear"
+      },
+      "saveRecords": 12,
+      "stars": 33
+    },
+    {
+      "i": 12,
+      "attempt": 0,
+      "state": "end",
+      "clock": 4.8916666666666995,
+      "id": "W02-03",
+      "done": 5,
+      "result": {
+        "won": true,
+        "stars": 3,
+        "seconds": 4.89,
+        "score": 1372,
+        "reason": "clear"
+      },
+      "saveRecords": 13,
+      "stars": 36
+    },
+    {
+      "i": 13,
+      "attempt": 0,
+      "state": "end",
+      "clock": 6.6083333333334515,
+      "id": "W02-04",
+      "done": 3,
+      "result": {
+        "won": true,
+        "stars": 3,
+        "seconds": 6.61,
+        "score": 1003,
+        "reason": "clear"
+      },
+      "saveRecords": 14,
+      "stars": 39
+    },
+    {
+      "i": 14,
+      "attempt": 0,
+      "state": "end",
+      "clock": 3.249999999999991,
+      "id": "W02-05",
+      "done": 3,
+      "result": {
+        "won": true,
+        "stars": 3,
+        "seconds": 3.25,
+        "score": 1141,
+        "reason": "clear"
+      },
+      "saveRecords": 15,
+      "stars": 42
+    },
+    {
+      "i": 15,
+      "attempt": 0,
+      "state": "end",
+      "clock": 16.466666666666374,
+      "id": "W02-06",
+      "done": 4,
+      "result": {
+        "won": true,
+        "stars": 3,
+        "seconds": 16.47,
+        "score": 1329,
+        "reason": "clear"
+      },
+      "saveRecords": 16,
+      "stars": 45
+    },
+    {
+      "i": 16,
+      "attempt": 0,
+      "state": "end",
+      "clock": 6.9166666666668,
+      "id": "W02-07",
+      "done": 2,
+      "result": {
+        "won": true,
+        "stars": 3,
+        "seconds": 6.92,
+        "score": 1114,
+        "reason": "clear"
+      },
+      "saveRecords": 17,
+      "stars": 48
+    },
+    {
+      "i": 17,
+      "attempt": 0,
+      "state": "end",
+      "clock": 8.791666666666808,
+      "id": "W02-08",
+      "done": 4,
+      "result": {
+        "won": true,
+        "stars": 3,
+        "seconds": 8.79,
+        "score": 1350,
+        "reason": "clear"
+      },
+      "saveRecords": 18,
+      "stars": 51
+    },
+    {
+      "i": 18,
+      "attempt": 0,
+      "state": "end",
+      "clock": 4.341666666666672,
+      "id": "W02-09",
+      "done": 5,
+      "result": {
+        "won": true,
+        "stars": 3,
+        "seconds": 4.34,
+        "score": 1441,
+        "reason": "clear"
+      },
+      "saveRecords": 19,
+      "stars": 54
+    },
+    {
+      "i": 19,
+      "attempt": 0,
+      "state": "end",
+      "clock": 9.99166666666674,
+      "id": "W02-10",
+      "done": 3,
+      "result": {
+        "won": true,
+        "stars": 2,
+        "seconds": 9.99,
+        "score": 2072,
+        "reason": "clear"
+      },
+      "saveRecords": 20,
+      "stars": 56
+    },
+    {
+      "i": 20,
+      "attempt": 0,
+      "state": "end",
+      "clock": 1.9999999999999953,
+      "id": "W03-01",
+      "done": 3,
+      "result": {
+        "won": true,
+        "stars": 3,
+        "seconds": 2,
+        "score": 948,
+        "reason": "clear"
+      },
+      "saveRecords": 21,
+      "stars": 59
+    },
+    {
+      "i": 21,
+      "attempt": 0,
+      "state": "end",
+      "clock": 4.933333333333368,
+      "id": "W03-02",
+      "done": 2,
+      "result": {
+        "won": true,
+        "stars": 3,
+        "seconds": 4.93,
+        "score": 951,
+        "reason": "clear"
+      },
+      "saveRecords": 22,
+      "stars": 62
+    },
+    {
+      "i": 22,
+      "attempt": 0,
+      "state": "end",
+      "clock": 3.958333333333322,
+      "id": "W03-03",
+      "done": 3,
+      "result": {
+        "won": true,
+        "stars": 3,
+        "seconds": 3.96,
+        "score": 937,
+        "reason": "clear"
+      },
+      "saveRecords": 23,
+      "stars": 65
+    },
+    {
+      "i": 23,
+      "attempt": 0,
+      "state": "end",
+      "clock": 5.625000000000069,
+      "id": "W03-04",
+      "done": 2,
+      "result": {
+        "won": true,
+        "stars": 3,
+        "seconds": 5.63,
+        "score": 1022,
+        "reason": "clear"
+      },
+      "saveRecords": 24,
+      "stars": 68
+    },
+    {
+      "i": 24,
+      "attempt": 0,
+      "state": "end",
+      "clock": 9.441666666666771,
+      "id": "W03-05",
+      "done": 4,
+      "result": {
+        "won": true,
+        "stars": 3,
+        "seconds": 9.44,
+        "score": 1248,
+        "reason": "clear"
+      },
+      "saveRecords": 25,
+      "stars": 71
+    },
+    {
+      "i": 25,
+      "attempt": 0,
+      "state": "end",
+      "clock": 5.841666666666747,
+      "id": "W03-06",
+      "done": 4,
+      "result": {
+        "won": true,
+        "stars": 2,
+        "seconds": 5.84,
+        "score": 1268,
+        "reason": "clear"
+      },
+      "saveRecords": 26,
+      "stars": 73
+    },
+    {
+      "i": 26,
+      "attempt": 0,
+      "state": "end",
+      "clock": 9.216666666666784,
+      "id": "W03-07",
+      "done": 3,
+      "result": {
+        "won": true,
+        "stars": 3,
+        "seconds": 9.22,
+        "score": 1021,
+        "reason": "clear"
+      },
+      "saveRecords": 27,
+      "stars": 76
+    },
+    {
+      "i": 27,
+      "attempt": 0,
+      "state": "end",
+      "clock": 5.516666666666731,
+      "id": "W03-08",
+      "done": 3,
+      "result": {
+        "won": true,
+        "stars": 3,
+        "seconds": 5.52,
+        "score": 1155,
+        "reason": "clear"
+      },
+      "saveRecords": 28,
+      "stars": 79
+    },
+    {
+      "i": 28,
+      "attempt": 0,
+      "state": "end",
+      "clock": 10.725000000000032,
+      "id": "W03-09",
+      "done": 4,
+      "result": {
+        "won": true,
+        "stars": 3,
+        "seconds": 10.73,
+        "score": 1662,
+        "reason": "clear"
+      },
+      "saveRecords": 29,
+      "stars": 82
+    },
+    {
+      "i": 29,
+      "attempt": 0,
+      "state": "end",
+      "clock": 10.80833333333336,
+      "id": "W03-10",
+      "done": 3,
+      "result": {
+        "won": true,
+        "stars": 2,
+        "seconds": 10.81,
+        "score": 2082,
+        "reason": "clear"
+      },
+      "saveRecords": 30,
+      "stars": 84
+    },
+    {
+      "i": 30,
+      "attempt": 0,
+      "state": "end",
+      "clock": 2.3583333333333276,
+      "id": "W04-01",
+      "done": 3,
+      "result": {
+        "won": true,
+        "stars": 3,
+        "seconds": 2.36,
+        "score": 926,
+        "reason": "clear"
+      },
+      "saveRecords": 31,
+      "stars": 87
+    },
+    {
+      "i": 31,
+      "attempt": 0,
+      "state": "end",
+      "clock": 2.974999999999992,
+      "id": "W04-02",
+      "done": 3,
+      "result": {
+        "won": true,
+        "stars": 3,
+        "seconds": 2.97,
+        "score": 900,
+        "reason": "clear"
+      },
+      "saveRecords": 32,
+      "stars": 90
+    },
+    {
+      "i": 32,
+      "attempt": 0,
+      "state": "end",
+      "clock": 7.133333333333478,
+      "id": "W04-03",
+      "done": 2,
+      "result": {
+        "won": true,
+        "stars": 3,
+        "seconds": 7.13,
+        "score": 1088,
+        "reason": "clear"
+      },
+      "saveRecords": 33,
+      "stars": 93
+    },
+    {
+      "i": 33,
+      "attempt": 0,
+      "state": "end",
+      "clock": 6.2500000000001,
+      "id": "W04-04",
+      "done": 4,
+      "result": {
+        "won": true,
+        "stars": 3,
+        "seconds": 6.25,
+        "score": 1195,
+        "reason": "clear"
+      },
+      "saveRecords": 34,
+      "stars": 96
+    },
+    {
+      "i": 34,
+      "attempt": 0,
+      "state": "end",
+      "clock": 5.6500000000000705,
+      "id": "W04-05",
+      "done": 3,
+      "result": {
+        "won": true,
+        "stars": 3,
+        "seconds": 5.65,
+        "score": 1475,
+        "reason": "clear"
+      },
+      "saveRecords": 35,
+      "stars": 99
+    },
+    {
+      "i": 35,
+      "attempt": 0,
+      "state": "end",
+      "clock": 9.541666666666766,
+      "id": "W04-06",
+      "done": 3,
+      "result": {
+        "won": true,
+        "stars": 2,
+        "seconds": 9.54,
+        "score": 1086,
+        "reason": "clear"
+      },
+      "saveRecords": 36,
+      "stars": 101
+    },
+    {
+      "i": 36,
+      "attempt": 0,
+      "state": "end",
+      "clock": 8.18333333333351,
+      "id": "W04-07",
+      "done": 4,
+      "result": {
+        "won": true,
+        "stars": 2,
+        "seconds": 8.18,
+        "score": 1142,
+        "reason": "clear"
+      },
+      "saveRecords": 37,
+      "stars": 103
+    },
+    {
+      "i": 37,
+      "attempt": 0,
+      "state": "end",
+      "clock": 6.7750000000001265,
+      "id": "W04-08",
+      "done": 3,
+      "result": {
+        "won": true,
+        "stars": 3,
+        "seconds": 6.78,
+        "score": 1297,
+        "reason": "clear"
+      },
+      "saveRecords": 38,
+      "stars": 106
+    },
+    {
+      "i": 38,
+      "attempt": 0,
+      "state": "end",
+      "clock": 8.233333333333507,
+      "id": "W04-09",
+      "done": 4,
+      "result": {
+        "won": true,
+        "stars": 3,
+        "seconds": 8.23,
+        "score": 1467,
+        "reason": "clear"
+      },
+      "saveRecords": 39,
+      "stars": 109
+    },
+    {
+      "i": 39,
+      "attempt": 0,
+      "state": "end",
+      "clock": 16.174999999999724,
+      "id": "W04-10",
+      "done": 2,
+      "result": {
+        "won": false,
+        "stars": 0,
+        "seconds": 16.17,
+        "score": 460,
+        "reason": "wreck"
+      },
+      "saveRecords": 39,
+      "stars": 109
+    },
+    {
+      "i": 39,
+      "attempt": 1,
+      "state": "end",
+      "clock": 12.808333333333247,
+      "id": "W04-10",
+      "done": 3,
+      "result": {
+        "won": true,
+        "stars": 2,
+        "seconds": 12.81,
+        "score": 2240,
+        "reason": "clear"
+      },
+      "saveRecords": 40,
+      "stars": 111
+    },
+    {
+      "i": 40,
+      "attempt": 0,
+      "state": "end",
+      "clock": 3.416666666666657,
+      "id": "W05-01",
+      "done": 4,
+      "result": {
+        "won": true,
+        "stars": 3,
+        "seconds": 3.42,
+        "score": 1091,
+        "reason": "clear"
+      },
+      "saveRecords": 41,
+      "stars": 114
+    },
+    {
+      "i": 41,
+      "attempt": 0,
+      "state": "end",
+      "clock": 5.950000000000085,
+      "id": "W05-02",
+      "done": 2,
+      "result": {
+        "won": true,
+        "stars": 3,
+        "seconds": 5.95,
+        "score": 1207,
+        "reason": "clear"
+      },
+      "saveRecords": 42,
+      "stars": 117
+    },
+    {
+      "i": 42,
+      "attempt": 0,
+      "state": "end",
+      "clock": 5.525000000000064,
+      "id": "W05-03",
+      "done": 2,
+      "result": {
+        "won": true,
+        "stars": 3,
+        "seconds": 5.53,
+        "score": 1072,
+        "reason": "clear"
+      },
+      "saveRecords": 43,
+      "stars": 120
+    },
+    {
+      "i": 43,
+      "attempt": 0,
+      "state": "end",
+      "clock": 5.033333333333373,
+      "id": "W05-04",
+      "done": 3,
+      "result": {
+        "won": true,
+        "stars": 3,
+        "seconds": 5.03,
+        "score": 1077,
+        "reason": "clear"
+      },
+      "saveRecords": 44,
+      "stars": 123
+    },
+    {
+      "i": 44,
+      "attempt": 0,
+      "state": "end",
+      "clock": 18.333333333332934,
+      "id": "W05-05",
+      "done": 4,
+      "result": {
+        "won": true,
+        "stars": 2,
+        "seconds": 18.33,
+        "score": 1276,
+        "reason": "clear"
+      },
+      "saveRecords": 45,
+      "stars": 125
+    },
+    {
+      "i": 45,
+      "attempt": 0,
+      "state": "end",
+      "clock": 7.041666666666806,
+      "id": "W05-06",
+      "done": 4,
+      "result": {
+        "won": true,
+        "stars": 2,
+        "seconds": 7.04,
+        "score": 1158,
+        "reason": "clear"
+      },
+      "saveRecords": 46,
+      "stars": 127
+    },
+    {
+      "i": 46,
+      "attempt": 0,
+      "state": "end",
+      "clock": 6.591666666666784,
+      "id": "W05-07",
+      "done": 3,
+      "result": {
+        "won": true,
+        "stars": 3,
+        "seconds": 6.59,
+        "score": 1340,
+        "reason": "clear"
+      },
+      "saveRecords": 47,
+      "stars": 130
+    },
+    {
+      "i": 47,
+      "attempt": 0,
+      "state": "end",
+      "clock": 10.941666666666686,
+      "id": "W05-08",
+      "done": 3,
+      "result": {
+        "won": true,
+        "stars": 2,
+        "seconds": 10.94,
+        "score": 1122,
+        "reason": "clear"
+      },
+      "saveRecords": 48,
+      "stars": 132
+    },
+    {
+      "i": 48,
+      "attempt": 0,
+      "state": "end",
+      "clock": 17.224999999999664,
+      "id": "W05-09",
+      "done": 5,
+      "result": {
+        "won": true,
+        "stars": 2,
+        "seconds": 17.22,
+        "score": 1728,
+        "reason": "clear"
+      },
+      "saveRecords": 49,
+      "stars": 134
+    },
+    {
+      "i": 49,
+      "attempt": 0,
+      "state": "end",
+      "clock": 21.049999999999446,
+      "id": "W05-10",
+      "done": 2,
+      "result": {
+        "won": false,
+        "stars": 0,
+        "seconds": 21.05,
+        "score": 360,
+        "reason": "wreck"
+      },
+      "saveRecords": 49,
+      "stars": 134
+    },
+    {
+      "i": 49,
+      "attempt": 1,
+      "state": "end",
+      "clock": 12.96666666666657,
+      "id": "W05-10",
+      "done": 3,
+      "result": {
+        "won": true,
+        "stars": 2,
+        "seconds": 12.97,
+        "score": 2054,
+        "reason": "clear"
+      },
+      "saveRecords": 50,
+      "stars": 136
+    },
+    {
+      "i": 50,
+      "attempt": 0,
+      "state": "end",
+      "clock": 3.2333333333333245,
+      "id": "W06-01",
+      "done": 3,
+      "result": {
+        "won": true,
+        "stars": 3,
+        "seconds": 3.23,
+        "score": 951,
+        "reason": "clear"
+      },
+      "saveRecords": 51,
+      "stars": 139
+    },
+    {
+      "i": 51,
+      "attempt": 0,
+      "state": "end",
+      "clock": 2.5249999999999937,
+      "id": "W06-02",
+      "done": 3,
+      "result": {
+        "won": true,
+        "stars": 3,
+        "seconds": 2.52,
+        "score": 962,
+        "reason": "clear"
+      },
+      "saveRecords": 52,
+      "stars": 142
+    },
+    {
+      "i": 52,
+      "attempt": 0,
+      "state": "end",
+      "clock": 5.825000000000079,
+      "id": "W06-03",
+      "done": 3,
+      "result": {
+        "won": true,
+        "stars": 3,
+        "seconds": 5.83,
+        "score": 1210,
+        "reason": "clear"
+      },
+      "saveRecords": 53,
+      "stars": 145
+    },
+    {
+      "i": 53,
+      "attempt": 0,
+      "state": "end",
+      "clock": 6.8416666666667965,
+      "id": "W06-04",
+      "done": 3,
+      "result": {
+        "won": true,
+        "stars": 2,
+        "seconds": 6.84,
+        "score": 1302,
+        "reason": "clear"
+      },
+      "saveRecords": 54,
+      "stars": 147
+    },
+    {
+      "i": 54,
+      "attempt": 0,
+      "state": "end",
+      "clock": 7.241666666666816,
+      "id": "W06-05",
+      "done": 3,
+      "result": {
+        "won": true,
+        "stars": 3,
+        "seconds": 7.24,
+        "score": 1029,
+        "reason": "clear"
+      },
+      "saveRecords": 55,
+      "stars": 150
+    },
+    {
+      "i": 55,
+      "attempt": 0,
+      "state": "end",
+      "clock": 6.725000000000124,
+      "id": "W06-06",
+      "done": 4,
+      "result": {
+        "won": true,
+        "stars": 3,
+        "seconds": 6.73,
+        "score": 1354,
+        "reason": "clear"
+      },
+      "saveRecords": 56,
+      "stars": 153
+    },
+    {
+      "i": 56,
+      "attempt": 0,
+      "state": "end",
+      "clock": 6.350000000000105,
+      "id": "W06-07",
+      "done": 4,
+      "result": {
+        "won": true,
+        "stars": 3,
+        "seconds": 6.35,
+        "score": 1352,
+        "reason": "clear"
+      },
+      "saveRecords": 57,
+      "stars": 156
+    },
+    {
+      "i": 57,
+      "attempt": 0,
+      "state": "end",
+      "clock": 14.74166666666647,
+      "id": "W06-08",
+      "done": 4,
+      "result": {
+        "won": true,
+        "stars": 2,
+        "seconds": 14.74,
+        "score": 1186,
+        "reason": "clear"
+      },
+      "saveRecords": 58,
+      "stars": 158
+    },
+    {
+      "i": 58,
+      "attempt": 0,
+      "state": "end",
+      "clock": 5.900000000000083,
+      "id": "W06-09",
+      "done": 4,
+      "result": {
+        "won": true,
+        "stars": 2,
+        "seconds": 5.9,
+        "score": 1521,
+        "reason": "clear"
+      },
+      "saveRecords": 59,
+      "stars": 160
+    },
+    {
+      "i": 59,
+      "attempt": 0,
+      "state": "end",
+      "clock": 10.608333333333372,
+      "id": "W06-10",
+      "done": 3,
+      "result": {
+        "won": true,
+        "stars": 2,
+        "seconds": 10.61,
+        "score": 2011,
+        "reason": "clear"
+      },
+      "saveRecords": 60,
+      "stars": 162
+    },
+    {
+      "i": 60,
+      "attempt": 0,
+      "state": "end",
+      "clock": 2.64166666666666,
+      "id": "W07-01",
+      "done": 3,
+      "result": {
+        "won": true,
+        "stars": 3,
+        "seconds": 2.64,
+        "score": 958,
+        "reason": "clear"
+      },
+      "saveRecords": 61,
+      "stars": 165
+    },
+    {
+      "i": 61,
+      "attempt": 0,
+      "state": "end",
+      "clock": 6.291666666666769,
+      "id": "W07-02",
+      "done": 3,
+      "result": {
+        "won": true,
+        "stars": 3,
+        "seconds": 6.29,
+        "score": 1184,
+        "reason": "clear"
+      },
+      "saveRecords": 62,
+      "stars": 168
+    },
+    {
+      "i": 62,
+      "attempt": 0,
+      "state": "end",
+      "clock": 6.041666666666757,
+      "id": "W07-03",
+      "done": 4,
+      "result": {
+        "won": true,
+        "stars": 2,
+        "seconds": 6.04,
+        "score": 1324,
+        "reason": "clear"
+      },
+      "saveRecords": 63,
+      "stars": 170
+    },
+    {
+      "i": 63,
+      "attempt": 0,
+      "state": "end",
+      "clock": 4.600000000000018,
+      "id": "W07-04",
+      "done": 3,
+      "result": {
+        "won": true,
+        "stars": 3,
+        "seconds": 4.6,
+        "score": 1043,
+        "reason": "clear"
+      },
+      "saveRecords": 64,
+      "stars": 173
+    },
+    {
+      "i": 64,
+      "attempt": 0,
+      "state": "end",
+      "clock": 9.325000000000111,
+      "id": "W07-05",
+      "done": 4,
+      "result": {
+        "won": true,
+        "stars": 2,
+        "seconds": 9.33,
+        "score": 1233,
+        "reason": "clear"
+      },
+      "saveRecords": 65,
+      "stars": 175
+    },
+    {
+      "i": 65,
+      "attempt": 0,
+      "state": "end",
+      "clock": 6.333333333333438,
+      "id": "W07-06",
+      "done": 2,
+      "result": {
+        "won": true,
+        "stars": 2,
+        "seconds": 6.33,
+        "score": 1017,
+        "reason": "clear"
+      },
+      "saveRecords": 66,
+      "stars": 177
+    },
+    {
+      "i": 66,
+      "attempt": 0,
+      "state": "end",
+      "clock": 12.549999999999928,
+      "id": "W07-07",
+      "done": 4,
+      "result": {
+        "won": true,
+        "stars": 2,
+        "seconds": 12.55,
+        "score": 1196,
+        "reason": "clear"
+      },
+      "saveRecords": 67,
+      "stars": 179
+    },
+    {
+      "i": 67,
+      "attempt": 0,
+      "state": "end",
+      "clock": 9.941666666666743,
+      "id": "W07-08",
+      "done": 3,
+      "result": {
+        "won": true,
+        "stars": 2,
+        "seconds": 9.94,
+        "score": 1214,
+        "reason": "clear"
+      },
+      "saveRecords": 68,
+      "stars": 181
+    },
+    {
+      "i": 68,
+      "attempt": 0,
+      "state": "end",
+      "clock": 10.000000000000073,
+      "id": "W07-09",
+      "done": 5,
+      "result": {
+        "won": true,
+        "stars": 3,
+        "seconds": 10,
+        "score": 1551,
+        "reason": "clear"
+      },
+      "saveRecords": 69,
+      "stars": 184
+    },
+    {
+      "i": 69,
+      "attempt": 0,
+      "state": "end",
+      "clock": 23.6499999999993,
+      "id": "W07-10",
+      "done": 4,
+      "result": {
+        "won": true,
+        "stars": 2,
+        "seconds": 23.65,
+        "score": 2228,
+        "reason": "clear"
+      },
+      "saveRecords": 70,
+      "stars": 186
+    },
+    {
+      "i": 70,
+      "attempt": 0,
+      "state": "end",
+      "clock": 1.8999999999999957,
+      "id": "W08-01",
+      "done": 3,
+      "result": {
+        "won": true,
+        "stars": 3,
+        "seconds": 1.9,
+        "score": 913,
+        "reason": "clear"
+      },
+      "saveRecords": 71,
+      "stars": 189
+    },
+    {
+      "i": 71,
+      "attempt": 0,
+      "state": "end",
+      "clock": 7.866666666666847,
+      "id": "W08-02",
+      "done": 3,
+      "result": {
+        "won": true,
+        "stars": 3,
+        "seconds": 7.87,
+        "score": 1260,
+        "reason": "clear"
+      },
+      "saveRecords": 72,
+      "stars": 192
+    },
+    {
+      "i": 72,
+      "attempt": 0,
+      "state": "end",
+      "clock": 9.29166666666678,
+      "id": "W08-03",
+      "done": 3,
+      "result": {
+        "won": true,
+        "stars": 2,
+        "seconds": 9.29,
+        "score": 992,
+        "reason": "clear"
+      },
+      "saveRecords": 73,
+      "stars": 194
+    },
+    {
+      "i": 73,
+      "attempt": 0,
+      "state": "end",
+      "clock": 11.466666666666656,
+      "id": "W08-04",
+      "done": 3,
+      "result": {
+        "won": true,
+        "stars": 2,
+        "seconds": 11.47,
+        "score": 937,
+        "reason": "clear"
+      },
+      "saveRecords": 74,
+      "stars": 196
+    },
+    {
+      "i": 74,
+      "attempt": 0,
+      "state": "end",
+      "clock": 6.05000000000009,
+      "id": "W08-05",
+      "done": 4,
+      "result": {
+        "won": true,
+        "stars": 2,
+        "seconds": 6.05,
+        "score": 1275,
+        "reason": "clear"
+      },
+      "saveRecords": 75,
+      "stars": 198
+    },
+    {
+      "i": 75,
+      "attempt": 0,
+      "state": "end",
+      "clock": 7.133333333333478,
+      "id": "W08-06",
+      "done": 4,
+      "result": {
+        "won": true,
+        "stars": 3,
+        "seconds": 7.13,
+        "score": 1174,
+        "reason": "clear"
+      },
+      "saveRecords": 76,
+      "stars": 201
+    },
+    {
+      "i": 76,
+      "attempt": 0,
+      "state": "end",
+      "clock": 9.883333333333413,
+      "id": "W08-07",
+      "done": 3,
+      "result": {
+        "won": true,
+        "stars": 3,
+        "seconds": 9.88,
+        "score": 1277,
+        "reason": "clear"
+      },
+      "saveRecords": 77,
+      "stars": 204
+    },
+    {
+      "i": 77,
+      "attempt": 0,
+      "state": "end",
+      "clock": 14.733333333333137,
+      "id": "W08-08",
+      "done": 4,
+      "result": {
+        "won": true,
+        "stars": 2,
+        "seconds": 14.73,
+        "score": 1282,
+        "reason": "clear"
+      },
+      "saveRecords": 78,
+      "stars": 206
+    },
+    {
+      "i": 78,
+      "attempt": 0,
+      "state": "end",
+      "clock": 16.324999999999715,
+      "id": "W08-09",
+      "done": 4,
+      "result": {
+        "won": true,
+        "stars": 3,
+        "seconds": 16.32,
+        "score": 1537,
+        "reason": "clear"
+      },
+      "saveRecords": 79,
+      "stars": 209
+    },
+    {
+      "i": 79,
+      "attempt": 0,
+      "state": "end",
+      "clock": 19.066666666666226,
+      "id": "W08-10",
+      "done": 2,
+      "result": {
+        "won": false,
+        "stars": 0,
+        "seconds": 19.07,
+        "score": 310,
+        "reason": "wreck"
+      },
+      "saveRecords": 79,
+      "stars": 209
+    },
+    {
+      "i": 79,
+      "attempt": 1,
+      "state": "end",
+      "clock": 12.69999999999992,
+      "id": "W08-10",
+      "done": 3,
+      "result": {
+        "won": true,
+        "stars": 2,
+        "seconds": 12.7,
+        "score": 2092,
+        "reason": "clear"
+      },
+      "saveRecords": 80,
+      "stars": 211
+    },
+    {
+      "i": 80,
+      "attempt": 0,
+      "state": "end",
+      "clock": 4.15833333333333,
+      "id": "W09-01",
+      "done": 3,
+      "result": {
+        "won": true,
+        "stars": 3,
+        "seconds": 4.16,
+        "score": 1012,
+        "reason": "clear"
+      },
+      "saveRecords": 81,
+      "stars": 214
+    },
+    {
+      "i": 81,
+      "attempt": 0,
+      "state": "end",
+      "clock": 6.691666666666789,
+      "id": "W09-02",
+      "done": 3,
+      "result": {
+        "won": true,
+        "stars": 2,
+        "seconds": 6.69,
+        "score": 1268,
+        "reason": "clear"
+      },
+      "saveRecords": 82,
+      "stars": 216
+    },
+    {
+      "i": 82,
+      "attempt": 0,
+      "state": "end",
+      "clock": 10.466666666666713,
+      "id": "W09-03",
+      "done": 3,
+      "result": {
+        "won": true,
+        "stars": 2,
+        "seconds": 10.47,
+        "score": 1097,
+        "reason": "clear"
+      },
+      "saveRecords": 83,
+      "stars": 218
+    },
+    {
+      "i": 83,
+      "attempt": 0,
+      "state": "end",
+      "clock": 10.45833333333338,
+      "id": "W09-04",
+      "done": 4,
+      "result": {
+        "won": true,
+        "stars": 2,
+        "seconds": 10.46,
+        "score": 1170,
+        "reason": "clear"
+      },
+      "saveRecords": 84,
+      "stars": 220
+    },
+    {
+      "i": 84,
+      "attempt": 0,
+      "state": "end",
+      "clock": 5.591666666666734,
+      "id": "W09-05",
+      "done": 3,
+      "result": {
+        "won": true,
+        "stars": 2,
+        "seconds": 5.59,
+        "score": 1167,
+        "reason": "clear"
+      },
+      "saveRecords": 85,
+      "stars": 222
+    },
+    {
+      "i": 85,
+      "attempt": 0,
+      "state": "end",
+      "clock": 20.199999999999495,
+      "id": "W09-06",
+      "done": 4,
+      "result": {
+        "won": true,
+        "stars": 2,
+        "seconds": 20.2,
+        "score": 1161,
+        "reason": "clear"
+      },
+      "saveRecords": 86,
+      "stars": 224
+    },
+    {
+      "i": 86,
+      "attempt": 0,
+      "state": "end",
+      "clock": 5.575000000000067,
+      "id": "W09-07",
+      "done": 5,
+      "result": {
+        "won": true,
+        "stars": 3,
+        "seconds": 5.58,
+        "score": 1418,
+        "reason": "clear"
+      },
+      "saveRecords": 87,
+      "stars": 227
+    },
+    {
+      "i": 87,
+      "attempt": 0,
+      "state": "end",
+      "clock": 9.833333333333416,
+      "id": "W09-08",
+      "done": 4,
+      "result": {
+        "won": true,
+        "stars": 2,
+        "seconds": 9.83,
+        "score": 1631,
+        "reason": "clear"
+      },
+      "saveRecords": 88,
+      "stars": 229
+    },
+    {
+      "i": 88,
+      "attempt": 0,
+      "state": "end",
+      "clock": 17.35833333333299,
+      "id": "W09-09",
+      "done": 5,
+      "result": {
+        "won": true,
+        "stars": 2,
+        "seconds": 17.36,
+        "score": 1379,
+        "reason": "clear"
+      },
+      "saveRecords": 89,
+      "stars": 231
+    },
+    {
+      "i": 89,
+      "attempt": 0,
+      "state": "end",
+      "clock": 14.949999999999791,
+      "id": "W09-10",
+      "done": 3,
+      "result": {
+        "won": false,
+        "stars": 0,
+        "seconds": 14.95,
+        "score": 460,
+        "reason": "wreck"
+      },
+      "saveRecords": 89,
+      "stars": 231
+    },
+    {
+      "i": 89,
+      "attempt": 1,
+      "state": "end",
+      "clock": 15.391666666666433,
+      "id": "W09-10",
+      "done": 3,
+      "result": {
+        "won": false,
+        "stars": 0,
+        "seconds": 15.39,
+        "score": 470,
+        "reason": "wreck"
+      },
+      "saveRecords": 89,
+      "stars": 231
+    },
+    {
+      "i": 89,
+      "attempt": 2,
+      "state": "end",
+      "clock": 15.9666666666664,
+      "id": "W09-10",
+      "done": 4,
+      "result": {
+        "won": true,
+        "stars": 2,
+        "seconds": 15.97,
+        "score": 2230,
+        "reason": "clear"
+      },
+      "saveRecords": 90,
+      "stars": 233
+    },
+    {
+      "i": 90,
+      "attempt": 0,
+      "state": "end",
+      "clock": 2.758333333333326,
+      "id": "W10-01",
+      "done": 3,
+      "result": {
+        "won": true,
+        "stars": 3,
+        "seconds": 2.76,
+        "score": 967,
+        "reason": "clear"
+      },
+      "saveRecords": 91,
+      "stars": 236
+    },
+    {
+      "i": 91,
+      "attempt": 0,
+      "state": "end",
+      "clock": 6.425000000000109,
+      "id": "W10-02",
+      "done": 4,
+      "result": {
+        "won": true,
+        "stars": 3,
+        "seconds": 6.43,
+        "score": 1525,
+        "reason": "clear"
+      },
+      "saveRecords": 92,
+      "stars": 239
+    },
+    {
+      "i": 92,
+      "attempt": 0,
+      "state": "end",
+      "clock": 3.991666666666655,
+      "id": "W10-03",
+      "done": 4,
+      "result": {
+        "won": true,
+        "stars": 3,
+        "seconds": 3.99,
+        "score": 1176,
+        "reason": "clear"
+      },
+      "saveRecords": 93,
+      "stars": 242
+    },
+    {
+      "i": 93,
+      "attempt": 0,
+      "state": "end",
+      "clock": 10.57500000000004,
+      "id": "W10-04",
+      "done": 4,
+      "result": {
+        "won": true,
+        "stars": 2,
+        "seconds": 10.58,
+        "score": 1256,
+        "reason": "clear"
+      },
+      "saveRecords": 94,
+      "stars": 244
+    },
+    {
+      "i": 94,
+      "attempt": 0,
+      "state": "end",
+      "clock": 8.050000000000184,
+      "id": "W10-05",
+      "done": 4,
+      "result": {
+        "won": true,
+        "stars": 2,
+        "seconds": 8.05,
+        "score": 1384,
+        "reason": "clear"
+      },
+      "saveRecords": 95,
+      "stars": 246
+    },
+    {
+      "i": 95,
+      "attempt": 0,
+      "state": "end",
+      "clock": 9.46666666666677,
+      "id": "W10-06",
+      "done": 4,
+      "result": {
+        "won": true,
+        "stars": 2,
+        "seconds": 9.47,
+        "score": 1360,
+        "reason": "clear"
+      },
+      "saveRecords": 96,
+      "stars": 248
+    },
+    {
+      "i": 96,
+      "attempt": 0,
+      "state": "end",
+      "clock": 15.924999999999736,
+      "id": "W10-07",
+      "done": 4,
+      "result": {
+        "won": true,
+        "stars": 2,
+        "seconds": 15.92,
+        "score": 1298,
+        "reason": "clear"
+      },
+      "saveRecords": 97,
+      "stars": 250
+    },
+    {
+      "i": 97,
+      "attempt": 0,
+      "state": "end",
+      "clock": 12.11666666666662,
+      "id": "W10-08",
+      "done": 5,
+      "result": {
+        "won": true,
+        "stars": 3,
+        "seconds": 12.12,
+        "score": 1726,
+        "reason": "clear"
+      },
+      "saveRecords": 98,
+      "stars": 253
+    },
+    {
+      "i": 98,
+      "attempt": 0,
+      "state": "end",
+      "clock": 14.308333333333161,
+      "id": "W10-09",
+      "done": 6,
+      "result": {
+        "won": true,
+        "stars": 3,
+        "seconds": 14.31,
+        "score": 1971,
+        "reason": "clear"
+      },
+      "saveRecords": 99,
+      "stars": 256
+    },
+    {
+      "i": 99,
+      "attempt": 0,
+      "state": "end",
+      "clock": 21.591666666666082,
+      "id": "W10-10",
+      "done": 3,
+      "result": {
+        "won": false,
+        "stars": 0,
+        "seconds": 21.59,
+        "score": 680,
+        "reason": "wreck"
+      },
+      "saveRecords": 99,
+      "stars": 256
+    },
+    {
+      "i": 99,
+      "attempt": 1,
+      "state": "end",
+      "clock": 24.924999999999226,
+      "id": "W10-10",
+      "done": 4,
+      "result": {
+        "won": true,
+        "stars": 2,
+        "seconds": 24.92,
+        "score": 2395,
+        "reason": "clear"
+      },
+      "saveRecords": 100,
+      "stars": 258
+    }
+  ],
+  "errors": []
+}
